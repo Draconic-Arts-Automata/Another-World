@@ -1,0 +1,1 @@
+{ "at": "building", "provides": "guild", "weight": 1.5, "skills": { "strength": 0.3, "agility": 0.3 }, "traits": { "brave": 1.5, "shy": -0.5 } }

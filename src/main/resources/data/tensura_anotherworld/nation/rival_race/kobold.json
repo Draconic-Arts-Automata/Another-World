@@ -1,0 +1,5 @@
+{ "race": "tensura_anotherworld:wild_kobold", "weight": 1, "title": "Warren", "aggression": 0.1,
+  "offers": [ { "item": "minecraft:glowstone_dust", "count": 12 }, { "item": "tensura:low_quality_magic_crystal", "count": 2 }, { "item": "minecraft:cocoa_beans", "count": 16 }, { "item": "minecraft:ender_pearl", "count": 1 } ],
+  "wants": [ { "item": "minecraft:leather", "count": 8 }, { "item": "minecraft:cooked_beef", "count": 12 }, { "item": "minecraft:string", "count": 24 }, { "item": "tensura:monster_leather_d", "count": 4 } ],
+  "membership": { "words": "tensura_anotherworld.allegiance", "entrance": "tensura_anotherworld:gift", "leaders": true,
+    "ranks": [ { "id": "newcomer" }, { "id": "resident", "contribution": 10 }, { "id": "trusted", "contribution": 40, "realm": 3 }, { "id": "elder", "contribution": 100, "realm": 15 } ] } }

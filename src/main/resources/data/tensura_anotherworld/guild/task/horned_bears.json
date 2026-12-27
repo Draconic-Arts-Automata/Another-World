@@ -1,0 +1,11 @@
+{
+  "kind": "kill",
+  "target": "tensura:horned_bear",
+  "count": 4,
+  "rank": "C",
+  "reward": {
+    "id": "tensura:silver_coin",
+    "count": 3
+  },
+  "renown": 1.5
+}

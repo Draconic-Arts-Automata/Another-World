@@ -1,0 +1,33 @@
+{
+  "body": "tensura:lizardman",
+  "skin_tones": [
+    "#4E7A4A",
+    "#3E6A5A",
+    "#6A8A3A",
+    "#5A6A8A"
+  ],
+  "hair_colors": [
+    "#2A3A1A",
+    "#1B2B3B"
+  ],
+  "eye_colors": [
+    "#C9A227",
+    "#E07A2A"
+  ],
+  "male_names": [
+    "Ssark",
+    "Kesh",
+    "Vorak",
+    "Thessk",
+    "Raszk",
+    "Ulgrim"
+  ],
+  "female_names": [
+    "Soka",
+    "Mika",
+    "Tora",
+    "Shiki",
+    "Naga",
+    "Riku"
+  ]
+}

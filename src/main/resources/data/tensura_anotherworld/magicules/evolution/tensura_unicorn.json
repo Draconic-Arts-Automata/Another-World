@@ -1,0 +1,5 @@
+{
+ "from": "tensura:unicorn",
+ "to": "tensura:pegacorn",
+ "min_density": 25000
+}

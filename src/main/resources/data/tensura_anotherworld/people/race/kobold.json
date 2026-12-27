@@ -1,0 +1,43 @@
+{
+ "body": "tensura_anotherworld:kobold",
+ "male_names": [
+  "Rufus",
+  "Barko",
+  "Tobb",
+  "Wolle",
+  "Fennick",
+  "Pip",
+  "Garrow",
+  "Snuffle"
+ ],
+ "female_names": [
+  "Nissa",
+  "Koko",
+  "Brindle",
+  "Tansy",
+  "Mira",
+  "Fen"
+ ],
+ "family_names": [
+  "Longtrail",
+  "Saltpaw",
+  "Brightnose",
+  "Wanderwell",
+  "Dustcoat"
+ ],
+ "skin_tones": [
+  "#8A6A4A",
+  "#A07850",
+  "#6E5038",
+  "#C8A878"
+ ],
+ "hair_colors": [
+  "#4A3020",
+  "#7A5A3A",
+  "#D8C8A8"
+ ],
+ "eye_colors": [
+  "#2A1A10",
+  "#C9A227"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "tensura:magic_ore",
+      "required": false
+    },
+    {
+      "id": "tensura:deepslate_magic_ore",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{ "replace": {
+    "minecraft:oak_planks": "minecraft:white_terracotta",
+    "minecraft:spruce_planks": "minecraft:oak_planks",
+    "minecraft:birch_planks": "minecraft:oak_planks",
+    "minecraft:dark_oak_planks": "minecraft:spruce_planks",
+    "minecraft:dark_oak_log": "minecraft:stripped_oak_log",
+    "minecraft:oak_log": "minecraft:stripped_oak_log",
+    "minecraft:cobblestone": "minecraft:stone_bricks",
+    "minecraft:mossy_cobblestone": "minecraft:stone_bricks",
+    "minecraft:mossy_stone_bricks": "minecraft:stone_bricks",
+    "minecraft:spruce_door": "minecraft:oak_door",
+    "minecraft:birch_door": "minecraft:oak_door",
+    "minecraft:dark_oak_door": "minecraft:oak_door"
+} }

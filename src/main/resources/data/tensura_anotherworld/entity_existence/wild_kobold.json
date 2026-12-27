@@ -1,0 +1,8 @@
+{
+  "type": "tensura_anotherworld:wild_kobold",
+  "min_magicule": 489,
+  "max_magicule": 910,
+  "min_aura": 122,
+  "max_aura": 227,
+  "spiritualHealth": 44
+}

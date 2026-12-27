@@ -1,0 +1,111 @@
+{
+ "zone": "town",
+ "job": "tensura_anotherworld:adventurer",
+ "workers": 3,
+ "provides": {
+  "guild": 1
+ },
+ "priority": 1,
+ "key": {
+  "F": "minecraft:spruce_planks",
+  "S": "minecraft:stone_bricks",
+  "P": "minecraft:oak_planks",
+  "L": "minecraft:dark_oak_log",
+  "R": "minecraft:dark_oak_planks",
+  "G": "minecraft:glass_pane",
+  "T": "minecraft:lantern",
+  "H": "minecraft:lantern[hanging=true]",
+  "A": "minecraft:air",
+  "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+  "E": "minecraft:spruce_door[half=lower,facing=south,hinge=right]",
+  "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+  "e": "minecraft:spruce_door[half=upper,facing=south,hinge=right]",
+  "B": "esicore:task_board",
+  "C": "minecraft:barrel[facing=up]",
+  "O": "minecraft:oak_fence",
+  "Y": "minecraft:oak_stairs[facing=west]",
+  "Z": "minecraft:oak_stairs[facing=east]",
+  "W": "minecraft:red_carpet",
+  "X": "minecraft:bookshelf",
+  "V": "minecraft:grindstone[face=floor,facing=south]"
+ },
+ "layers": [
+  [
+   "FFFFFFFFFFF",
+   "FFFFFFFFFFF",
+   "FFFFFFFFFFF",
+   "FFFFFFFFFFF",
+   "FFFFFFFFFFF",
+   "FFFFFFFFFFF",
+   "FFFFFFFFFFF",
+   "FFFFFFFFFFF",
+   "FFFFFFFFFFF"
+  ],
+  [
+   "LSSSSSSSSSL",
+   "SXXABBBACCS",
+   "SAAAAAAAACS",
+   "SAAAAWAAAAS",
+   "SZOYAWAZOYS",
+   "SAAAAWAAAAS",
+   "SAAAAWAAAAS",
+   "SVAAAWAAATS",
+   "LSSSSDESSSL"
+  ],
+  [
+   "LPPPPPPPPPL",
+   "PXXABBBAAAP",
+   "PAAAAAAAAAP",
+   "GAAAAAAAAAG",
+   "PATAAAAATAP",
+   "GAAAAAAAAAG",
+   "PAAAAAAAAAP",
+   "PAAAAAAAAAP",
+   "LPGPPdePGPL"
+  ],
+  [
+   "LPPPPPPPPPL",
+   "PAAAAAAAAAP",
+   "PAAAAAAAAAP",
+   "GAAAAAAAAAG",
+   "PAAAAAAAAAP",
+   "GAAAAAAAAAG",
+   "PAAAAAAAAAP",
+   "PAAAAAAAAAP",
+   "LPGPPPPPGPL"
+  ],
+  [
+   "LPPPPPPPPPL",
+   "PAAAAAAAAAP",
+   "PAAAAAAAAAP",
+   "PAAAHAHAAAP",
+   "PAAAAAAAAAP",
+   "PAAAHAHAAAP",
+   "PAAAAAAAAAP",
+   "PAAAAAAAAAP",
+   "LPPPPPPPPPL"
+  ],
+  [
+   "RRRRRRRRRRR",
+   "RRRRRRRRRRR",
+   "RRRRRRRRRRR",
+   "RRRRRRRRRRR",
+   "RRRRRRRRRRR",
+   "RRRRRRRRRRR",
+   "RRRRRRRRRRR",
+   "RRRRRRRRRRR",
+   "RRRRRRRRRRR"
+  ],
+  [
+   "           ",
+   " RRRRRRRRR ",
+   " RRRRRRRRR ",
+   " RRRRRRRRR ",
+   " RRRRRRRRR ",
+   " RRRRRRRRR ",
+   " RRRRRRRRR ",
+   " RRRRRRRRR ",
+   "           "
+  ]
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "tensura_anotherworld:hell_thorn_depths",
+    "tensura_anotherworld:hell_abyss"
+  ],
+  "remove": [
+    "tensura:underworld_spikes"
+  ]
+}

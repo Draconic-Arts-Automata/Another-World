@@ -1,0 +1,79 @@
+{
+    "zone":  "town",
+    "job":  "cook",
+    "workers":  2,
+    "priority":  5,
+    "key":  {
+                "F":  "minecraft:bricks",
+                "P":  "minecraft:bricks",
+                "L":  "minecraft:stone_bricks",
+                "R":  "minecraft:spruce_planks",
+                "G":  "minecraft:glass_pane",
+                "T":  "minecraft:lantern",
+                "A":  "minecraft:air",
+                "D":  "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+                "E":  "minecraft:spruce_door[half=lower,facing=south,hinge=right]",
+                "d":  "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+                "e":  "minecraft:spruce_door[half=upper,facing=south,hinge=right]",
+                "X":  "minecraft:smoker[facing=south]",
+                "Y":  "minecraft:furnace[facing=south]",
+                "Z":  "minecraft:crafting_table",
+                "W":  "minecraft:barrel[facing=up]"
+            },
+    "layers":  [
+                   [
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAXXYAZWP",
+                       "PAAAAAAWP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAATP",
+                       "LPPPDEPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPdePPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPPPPPL"
+                   ],
+                   [
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR"
+                   ]
+               ]
+}

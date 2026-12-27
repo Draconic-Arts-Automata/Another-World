@@ -1,0 +1,30 @@
+{
+  "zone": "farm",
+  "job": "farmer",
+  "workers": 2,
+  "beds": 2,
+  "key": {
+    "P": "minecraft:spruce_planks",
+    "L": "minecraft:stripped_spruce_log",
+    "R": "minecraft:dark_oak_planks",
+    "G": "minecraft:glass_pane",
+    "H": "minecraft:yellow_bed[part=head,facing=north]",
+    "F": "minecraft:yellow_bed[part=foot,facing=north]",
+    "C": "minecraft:composter",
+    "B": "minecraft:barrel[facing=up]",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+    "E": "minecraft:spruce_door[half=lower,facing=south,hinge=right]",
+    "e": "minecraft:spruce_door[half=upper,facing=south,hinge=right]",
+    "T": "minecraft:lantern",
+    "A": "minecraft:air"
+  },
+  "layers": [
+    ["PPPPPPPPP", "PPPPPPPPP", "PPPPPPPPP", "PPPPPPPPP", "PPPPPPPPP", "PPPPPPPPP", "PPPPPPPPP"],
+    ["LPPPPPPPL", "PHAAAAAHP", "PFAAAAAFP", "PAAAAAAAP", "PCAATAABP", "PAAAAAAAP", "LPPDEPPPL"],
+    ["LPGPPPGPL", "PAAAAAAAP", "PAAAAAAAP", "GAAAAAAAG", "PAAAAAAAP", "PAAAAAAAP", "LPPdePPPL"],
+    ["LPPPPPPPL", "PAAAAAAAP", "PAAAAAAAP", "GAAAAAAAG", "PAAAAAAAP", "PAAAAAAAP", "LPPAAPPPL"],
+    ["LPPPPPPPL", "PAAAAAAAP", "PAAAAAAAP", "PAAAAAAAP", "PAAAAAAAP", "PAAAAAAAP", "LPPPPPPPL"],
+    ["RRRRRRRRR", "RRRRRRRRR", "RRRRRRRRR", "RRRRRRRRR", "RRRRRRRRR", "RRRRRRRRR", "RRRRRRRRR"]
+  ]
+}

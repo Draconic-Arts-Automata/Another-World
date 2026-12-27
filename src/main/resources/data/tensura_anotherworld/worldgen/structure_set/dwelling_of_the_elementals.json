@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "tensura_anotherworld:dwelling_of_the_elementals",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 64,
+  "separation": 24,
+  "salt": 1162037
+ }
+}

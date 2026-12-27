@@ -1,0 +1,37 @@
+// what they say when there is nothing to do: who | from beat | before beat (or -) | line. "* question" gives a topic.
+wick | first_tool | founded | The trick with a bell is to ring it before you need something.
+wick | first_tool | founded | Ore that's sat in magicules long enough isn't ore any more. Same with people, if you ask me.
+wick | founded | wick_lost | Bought a goat today. Sold a goat today. I think it was the same goat.
+wick | founded | wick_lost | The tavern's a good idea. People will tell you anything, if there's soup.
+wick | founded | wick_lost | {nation}. I like saying it. It has a good shape.
+wick | register | wick_lost | Tamsin's put me in her machine. Four of me! She says none of them are to sell her anything.
+wick_lost | wick_lost | ending | Hello again! You came by before, didn't you? I liked that.
+wick_lost | wick_lost | ending | A lady with a hammer brought me soup. She was very cross about it.
+wick_lost | wick_lost | ending | I've been looking at this bell. Somebody must have been fond of it.
+wick | ending | - | Two hundred and fourteen customers! The twins had twins.
+wick | ending | - | Long, short, long. No reason. I just like that I know it.
+dunmara | dunmara_meets | plan | If it wobbles, it's wrong. That's all of smithing. The rest is noise.
+dunmara | dunmara_meets | plan | Your foundry could be hotter. Everything could be hotter.
+dunmara | oszra_meets | plan | That captain sharpens her own blade. I approve of that woman.
+dunmara | register | plan | The librarian explained the machine to me again. I nodded in the right places.
+dunmara | plan | ending | I took the beast some soup. Don't make a thing of it.
+dunmara | ending | - | Corrin. It says Corrin. It was right there the whole time, the ink never moved.
+dunmara | ending | - | I've written back. Four pages. Mostly about how to hold tongs.
+oszra | oszra_meets | wick_lost | The wall is quiet. I don't care for the word any more, but it is.
+oszra | oszra_meets | wick_lost | Feed your guards twice a day. An army can march on its stomach, but it stands on it, too.
+oszra | vell_return | wick_lost | I read the roster every night. All forty lines. The blank ones as well.
+oszra | wick_lost | ending | Eleven at muster this morning. I'd got used to being grateful for eleven.
+oszra | ending | - | Forty at muster. Two were late. I have never been so pleased to shout at anybody.
+oszra | ending | - | They want to go home and mend the roofs. I told them there's no hurry. Vell has waited, and the soup here is better.
+tamsin | tamsin_meets | wick_lost | You have no idea how many people here file things under "misc".
+tamsin | tamsin_meets | wick_lost | I miss tea. I miss the smell of the returns trolley. I don't miss the steps.
+tamsin | register | wick_lost | All present and correct. I check every hour. It's not a job, I just like the hum.
+tamsin | wick_lost | ending | Four copies of him in the network, and he still doesn't know. A record isn't the same as a person. I did know that.
+tamsin | ending | - | Everything's come back. Three hundred years overdue. I've waived the fine.
+tamsin | ending | - | I could try to find a way home, I suppose. I'd have to stop finding things to catalogue first.
+sedge | sedge_meets | wick_lost | Don't stand on the moss. It's thinking.
+sedge | sedge_meets | wick_lost | He sang when he planted me. Badly. I've grown a little crooked on that side.
+sedge | wick_lost | ending | The little merchant sits with me in the afternoons. He asks what I am. I tell him, and he's delighted, every time.
+sedge | ending | - | ?named By the gate, there's a green thing two fingers high. It leans a little. It's been sung to.
+sedge | ending | - | ?struck I had a word, and I lost it. I hum the tune instead. The tune is still there.
+sedge | ending | - | Ten thousand names he carried. You could stand to share a few of yours, you know.

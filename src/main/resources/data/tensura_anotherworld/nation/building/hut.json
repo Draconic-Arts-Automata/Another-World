@@ -1,0 +1,26 @@
+{
+  "zone": "home",
+  "beds": 2,
+  "key": {
+    "P": "minecraft:oak_planks",
+    "L": "minecraft:oak_log",
+    "R": "minecraft:spruce_planks",
+    "G": "minecraft:glass_pane",
+    "H": "minecraft:red_bed[part=head,facing=north]",
+    "F": "minecraft:red_bed[part=foot,facing=north]",
+    "D": "minecraft:oak_door[half=lower,facing=south,hinge=left]",
+    "d": "minecraft:oak_door[half=upper,facing=south,hinge=left]",
+    "E": "minecraft:oak_door[half=lower,facing=south,hinge=right]",
+    "e": "minecraft:oak_door[half=upper,facing=south,hinge=right]",
+    "T": "minecraft:torch",
+    "A": "minecraft:air"
+  },
+  "layers": [
+    ["PPPPPPP", "PPPPPPP", "PPPPPPP", "PPPPPPP", "PPPPPPP", "PPPPPPP", "PPPPPPP"],
+    ["LPPPPPL", "PHAAAHP", "PFAAAFP", "PAAAAAP", "PAATAAP", "PAAAAAP", "LPDEPPL"],
+    ["LPGPGPL", "PAAAAAP", "PAAAAAP", "GAAAAAG", "PAAAAAP", "PAAAAAP", "LPdePPL"],
+    ["LPPPPPL", "PAAAAAP", "PAAAAAP", "GAAAAAG", "PAAAAAP", "PAAAAAP", "LPAAPPL"],
+    ["LPPPPPL", "PAAAAAP", "PAAAAAP", "PAAAAAP", "PAAAAAP", "PAAAAAP", "LPPPPPL"],
+    ["RRRRRRR", "RRRRRRR", "RRRRRRR", "RRRRRRR", "RRRRRRR", "RRRRRRR", "RRRRRRR"]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "adventurer",
+  "entity": "nations:person",
+  "weight": 2,
+  "renown": 10,
+  "stay_days": [1, 3],
+  "pays": [
+    {"item": "tensura:bronze_coin", "count": [4, 12]} ],
+  "sells": [
+    {"item": "tensura:monster_leather_c", "count": 2, "price": {"item": "tensura:bronze_coin", "count": 16}, "stock": 2},
+    {"item": "tensura:low_quality_magic_crystal", "count": 6, "price": {"item": "tensura:bronze_coin", "count": 16}, "stock": 2} ],
+  "wishes": [
+    {"item": "tensura:low_potion", "count": 2, "reward": {"item": "tensura:bronze_coin", "count": 24}, "content": 15},
+    {"item": "minecraft:cooked_beef", "count": 8, "reward": {"item": "tensura:bronze_coin", "count": 10}, "content": 10} ] }

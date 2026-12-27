@@ -1,0 +1,9 @@
+{
+ "values": [
+  "#minecraft:is_savanna",
+  "minecraft:plains",
+  "#minecraft:is_badlands",
+  "#minecraft:is_taiga",
+  "minecraft:desert"
+ ]
+}

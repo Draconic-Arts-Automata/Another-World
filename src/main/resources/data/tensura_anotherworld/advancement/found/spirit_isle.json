@@ -1,0 +1,28 @@
+{
+ "criteria": {
+  "found": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structures": [
+         "tensura_anotherworld:spirit_isle_darkness",
+         "tensura_anotherworld:spirit_isle_earth",
+         "tensura_anotherworld:spirit_isle_flame",
+         "tensura_anotherworld:spirit_isle_light",
+         "tensura_anotherworld:spirit_isle_space",
+         "tensura_anotherworld:spirit_isle_water",
+         "tensura_anotherworld:spirit_isle_wind"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}

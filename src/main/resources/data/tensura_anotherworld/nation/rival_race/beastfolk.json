@@ -1,0 +1,5 @@
+{ "race": "tensura_anotherworld:beastfolk", "weight": 1, "title": "Clan", "aggression": 0.4,
+  "offers": [ { "item": "minecraft:mutton", "count": 12 }, { "item": "tensura:monster_leather_c", "count": 2 }, { "item": "minecraft:rabbit_hide", "count": 10 }, { "item": "tensura:raw_blade_tiger_meat", "count": 4 } ],
+  "wants": [ { "item": "minecraft:bread", "count": 16 }, { "item": "minecraft:iron_ingot", "count": 6 }, { "item": "tensura:low_potion", "count": 2 } ],
+  "membership": { "words": "tensura_anotherworld.allegiance", "entrance": "tensura_anotherworld:strength", "leaders": true,
+    "ranks": [ { "id": "newcomer" }, { "id": "resident", "contribution": 10 }, { "id": "trusted", "contribution": 40, "realm": 3 }, { "id": "elder", "contribution": 100, "realm": 15 } ] } }

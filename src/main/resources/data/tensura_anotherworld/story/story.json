@@ -1,0 +1,2081 @@
+{
+ "beats": [
+  {
+   "id": "voice",
+   "chapter": 1,
+   "chapter_title": "A New Life",
+   "title": "A Voice in the Dark",
+   "who": "voice",
+   "when": "auto",
+   "goals": [],
+   "recap": "In the dark between two lives, somebody held your hand and asked your name."
+  },
+  {
+   "id": "wick_meets",
+   "chapter": 1,
+   "chapter_title": "A New Life",
+   "title": "The Peddler",
+   "who": "wick",
+   "when": "come",
+   "goals": [],
+   "give": "minecraft:bread 8, minecraft:lantern 1",
+   "journal": "Somebody with a bell is coming your way. Talk to him.",
+   "recap": "Wick, a kobold peddler, was the first to greet you. He gave you bread and a light, and called it an investment."
+  },
+  {
+   "id": "first_tool",
+   "chapter": 1,
+   "chapter_title": "A New Life",
+   "title": "A Tool of Your Own",
+   "who": "wick",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Forge a pickaxe from a head, a binding and a handle",
+     "any": [
+      {
+       "kind": "item",
+       "id": "toolforge:pickaxe"
+      }
+     ]
+    },
+    {
+     "title": "Smelt a silver ingot for Wick's bell",
+     "any": [
+      {
+       "kind": "item",
+       "id": "tensura:silver_ingot"
+      }
+     ]
+    }
+   ],
+   "journal": "Wick says people here build their tools from parts. His bell needs silver.",
+   "hint": "Head, binding, handle. Make the patterns from paper and two sticks. And don't forget my bell!",
+   "recap": "You made a tool from its parts and mended Wick's bell. Your ring is long, short, long.",
+   "hint_who": "wick"
+  },
+  {
+   "id": "first_name",
+   "chapter": 1,
+   "chapter_title": "A New Life",
+   "title": "The First Name",
+   "who": "wick",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Name a monster",
+     "any": [
+      {
+       "kind": "advancement",
+       "id": "tensura:name_a_mob"
+      }
+     ]
+    }
+   ],
+   "journal": "A monster without a name is nobody's friend. Give one a name.",
+   "hint": "Found anyone you like yet? Something small to start with. A goblin. A slime, if you want an easy life.",
+   "recap": "You gave a monster a name, and a bit of yourself with it. Wick told you of the Quiet: people who no longer know who they are.",
+   "hint_who": "wick"
+  },
+  {
+   "id": "founded",
+   "chapter": 2,
+   "chapter_title": "A Place on the Map",
+   "title": "A Dot on the Map",
+   "who": "wick",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Place a Nation Core",
+     "any": [
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:nation/founded"
+      }
+     ]
+    }
+   ],
+   "journal": "Wick has seen towns fall silent on his round. One person with one friend is a campfire. Found a nation.",
+   "hint": "The core, {player}! The stone that says \"we live here\". I've got the ink out and everything.",
+   "recap": "You founded {nation}. Wick drew it on his map in ink, and stayed.",
+   "hint_who": "wick"
+  },
+  {
+   "id": "dunmara_meets",
+   "chapter": 2,
+   "chapter_title": "A Place on the Map",
+   "title": "The Unsigned Letter",
+   "who": "dunmara",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Have your citizens work a farm",
+     "any": [
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:nation/farm"
+      }
+     ]
+    },
+    {
+     "title": "Have your citizens build something",
+     "any": [
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:nation/built"
+      }
+     ]
+    }
+   ],
+   "journal": "Your people need bread and roofs. A smith is on her way.",
+   "hint": "A farm zone with a chest, then a construction zone. They know what to do. Mostly.",
+   "recap": "Dunmara Kettleblack, a smith, has a letter from her apprentice and can't read the name at the bottom.",
+   "hint_who": "wick"
+  },
+  {
+   "id": "oszra_meets",
+   "chapter": 3,
+   "chapter_title": "The Silent Town",
+   "title": "Forty Lines",
+   "who": "oszra",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Lead ten citizens",
+     "any": [
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:nation/citizens_10"
+      }
+     ]
+    },
+    {
+     "title": "Make low magisteel",
+     "any": [
+      {
+       "kind": "item",
+       "id": "tensura:low_magisteel_ingot"
+      }
+     ]
+    }
+   ],
+   "give": "vell_map",
+   "journal": "Dunmara's apprentice wrote to her, and she can't read the name under the letter. Make the nation strong enough to do something about it.",
+   "hint": "Ten names that stick, I said. And magisteel. I can count to ten, and I can tell iron from magisteel.",
+   "recap": "Captain Oszra of Vell came with eleven soldiers and a roster of forty lines. The rest of her people have become Hollow.",
+   "hint_who": "dunmara"
+  },
+  {
+   "id": "tamsin_meets",
+   "chapter": 3,
+   "chapter_title": "The Silent Town",
+   "title": "The Register of Vell",
+   "who": "tamsin",
+   "when": "here",
+   "goals": [
+    {
+     "title": "Find Vell",
+     "any": [
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:story/found_vell"
+      }
+     ]
+    },
+    {
+     "title": "Take the Register of Vell",
+     "any": [
+      {
+       "kind": "item",
+       "id": "tensura_anotherworld:register_of_vell"
+      }
+     ]
+    }
+   ],
+   "journal": "Captain Oszra's town, Vell, has fallen silent. Follow her map, get past the Hollow, and take the register from its stand in the town hall's cellar.",
+   "hint": "The map leads to Vell. The register is in the hall's cellar, under the bell. Lost the map? Ask, and I'll draw you another.",
+   "recap": "In Vell's cellar you found the register, and Tamsin Vale, a librarian from another world. The first name in the book was scratched out.",
+   "hint_who": "oszra"
+  },
+  {
+   "id": "vell_return",
+   "chapter": 3,
+   "chapter_title": "The Silent Town",
+   "title": "A Loan",
+   "who": "oszra",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Go back to your nation",
+     "any": [
+      {
+       "kind": "event",
+       "id": "home"
+      }
+     ]
+    }
+   ],
+   "hint": "After you. I'll carry the apples.",
+   "journal": "Bring the register home and talk to Captain Oszra.",
+   "recap": "The names aren't destroyed. Somebody has taken them, and what is taken can be given back.",
+   "hint_who": "tamsin"
+  },
+  {
+   "id": "register",
+   "chapter": 4,
+   "chapter_title": "The Register",
+   "title": "Four Places at Once",
+   "who": "tamsin",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Make a steel casing",
+     "any": [
+      {
+       "kind": "item",
+       "id": "mekanism:steel_casing"
+      }
+     ]
+    },
+    {
+     "title": "Make an ME Controller",
+     "any": [
+      {
+       "kind": "item",
+       "id": "ae2:controller"
+      }
+     ]
+    }
+   ],
+   "journal": "The names aren't destroyed, only taken. Tamsin wants to keep yours in a network that notices when one goes missing.",
+   "hint": "Steel casing, network controller. I'm on my third coffee substitute. It's made of acorns. Don't tell anyone who minds about acorns.",
+   "recap": "Tamsin put every name in {nation} into a network. The scratched-out name in five towns was Avarel, and nobody can hold on to it.",
+   "hint_who": "tamsin"
+  },
+  {
+   "id": "noble",
+   "chapter": 4,
+   "chapter_title": "The Register",
+   "title": "Metal That Remembers",
+   "who": "dunmara",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Make mithril or orichalcum",
+     "any": [
+      {
+       "kind": "item",
+       "id": "tensura:mithril_ingot"
+      },
+      {
+       "kind": "item",
+       "id": "tensura:orichalcum_ingot"
+      }
+     ]
+    }
+   ],
+   "journal": "The first name in five towns was Avarel, and it won't stay in anyone's head. Dunmara wants to try it on a metal soaked in magicules.",
+   "hint": "Mithril or orichalcum. Noble metal. You start from high magisteel, and you don't rush it.",
+   "recap": "Noble metal remembers. A lantern made of it could hold a name for ever.",
+   "hint_who": "dunmara"
+  },
+  {
+   "id": "sedge_meets",
+   "chapter": 5,
+   "chapter_title": "The Man Who Gave Names",
+   "title": "An Acorn in a Coat",
+   "who": "sedge",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Take up a school of magic: a source gem, an Arcane Anvil, a golden bowl, a Tensura spell or a spirit's contract",
+     "any": [
+      {
+       "kind": "item",
+       "id": "ars_nouveau:source_gem"
+      },
+      {
+       "kind": "item",
+       "id": "irons_spellbooks:arcane_anvil"
+      },
+      {
+       "kind": "item",
+       "id": "occultism:golden_sacrificial_bowl"
+      },
+      {
+       "kind": "advancement",
+       "id": "tensura:youre_a_wizard"
+      },
+      {
+       "kind": "advancement",
+       "id": "tensura:elementalist"
+      }
+     ]
+    },
+    {
+     "title": "Stand in the Nether",
+     "any": [
+      {
+       "kind": "dimension",
+       "id": "minecraft:the_nether"
+      }
+     ]
+    }
+   ],
+   "journal": "A smith can make a vessel for a name, but not keep it burning. Learn some magic, see the Nether, and somebody very old will want to talk to you.",
+   "hint": "Magic! Any of it. And the Nether, and then she'll come. She's very old, so be polite. Older than that. More polite than that.",
+   "recap": "Sedge told you about Avarel, who named ten thousand people and paid for the last child's life with his own name. He takes names to see if one fits.",
+   "hint_who": "wick"
+  },
+  {
+   "id": "neighbours",
+   "chapter": 5,
+   "chapter_title": "The Man Who Gave Names",
+   "title": "Fires on the Hills",
+   "who": "oszra",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Find another nation",
+     "any": [
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:nation/rival"
+      }
+     ]
+    },
+    {
+     "title": "Make them listen: trade, make peace, ally, join them or win a war",
+     "any": [
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:nation/trade"
+      },
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:nation/peace"
+      },
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:nation/alliance"
+      },
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:nation/victory"
+      },
+      {
+       "kind": "advancement",
+       "id": "tensura_anotherworld:nation/joined"
+      }
+     ]
+    }
+   ],
+   "journal": "Avarel gave everything he had to save his people, his own name last of all. He'll come for the names in your nation. Warn the neighbours.",
+   "hint": "The Rivals tab of your core shows who's out there. Trade with them, ally with them or beat them. I only need them to listen.",
+   "recap": "Your neighbours have silent streets of their own. They lit fires on the hills to show which road he takes.",
+   "hint_who": "oszra"
+  },
+  {
+   "id": "wick_lost",
+   "chapter": 6,
+   "chapter_title": "The Night Without Names",
+   "title": "Long, Short, Long",
+   "who": "wick",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Hold your town through the night",
+     "any": [
+      {
+       "kind": "event",
+       "id": "siege"
+      }
+     ]
+    }
+   ],
+   "journal": "They will come at night. When you are ready, talk to Captain Oszra near the heart of your town, and she'll sound the horn.",
+   "hint_who": "oszra",
+   "hint_scene": "horn",
+   "recap": "The town stood through the night, but Wick lent a tall, tired stranger his name. He doesn't know you any more."
+  },
+  {
+   "id": "plan",
+   "chapter": 6,
+   "chapter_title": "The Night Without Names",
+   "title": "Angry Won't Hold",
+   "who": "dunmara",
+   "when": "come",
+   "goals": [],
+   "journal": "The town stood, but Wick lost his name. Talk to Dunmara.",
+   "recap": "Dunmara will build the Lantern of Names, and she'll make it warm."
+  },
+  {
+   "id": "lantern",
+   "chapter": 7,
+   "chapter_title": "The Lantern",
+   "title": "The Lantern of Names",
+   "who": "dunmara",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Craft the Lantern of Names",
+     "any": [
+      {
+       "kind": "item",
+       "id": "tensura_anotherworld:name_lantern"
+      }
+     ]
+    }
+   ],
+   "journal": "A vessel for a name: noble metal to remember it, a part of the network to write it down, and pure magisteel for the wick.",
+   "hint": "Mithril, orichalcum, pure magisteel, and a piece of that network. Look the Lantern of Names up, the recipe is all there.",
+   "recap": "The lantern is ready. It says your name back to you and doesn't stop.",
+   "hint_who": "dunmara"
+  },
+  {
+   "id": "avarel_kneels",
+   "chapter": 7,
+   "chapter_title": "The Lantern",
+   "title": "What Was Your Name?",
+   "who": "avarel",
+   "when": "auto",
+   "goals": [
+    {
+     "title": "Light the Lantern of Names at night, and face the one who comes",
+     "any": [
+      {
+       "kind": "event",
+       "id": "duel"
+      }
+     ]
+    }
+   ],
+   "journal": "Go to the middle of your town after dark and light the lantern. Wear him down until he can stand still, and then choose your words.",
+   "hint": "After dark, in the middle of town. Light it and hold your ground. And eat something first.",
+   "recap": "You faced Avarel under the light of the lantern, and the names went home.",
+   "hint_who": "dunmara"
+  },
+  {
+   "id": "ending",
+   "chapter": 7,
+   "chapter_title": "The Lantern",
+   "title": "In Ink",
+   "who": "wick",
+   "when": "come",
+   "goals": [],
+   "journal": "Somebody is ringing a bell. Long, short, long.",
+   "recap": "Wick rang for you. Long, short, long."
+  },
+  {
+   "id": "crown",
+   "chapter": 8,
+   "chapter_title": "Afterword",
+   "title": "Afterword: Room for Other Hands",
+   "who": "wick",
+   "when": "come",
+   "goals": [
+    {
+     "title": "Craft the Crown of Nations",
+     "any": [
+      {
+       "kind": "item",
+       "id": "tensura_anotherworld:crown_of_nations"
+      }
+     ]
+    }
+   ],
+   "journal": "The story is told. If you ever finish the Crown of Nations, your friends would like to see it.",
+   "hint": "No hurry. I'm only selling pots. A crown, now that would be something. No hurry at all.",
+   "recap": "You put on the Crown of Nations, and there was room in it for other people's hands.",
+   "hint_who": "wick"
+  }
+ ],
+ "idle": [
+  {
+   "who": "wick",
+   "from": "first_tool",
+   "until": "founded",
+   "text": "The trick with a bell is to ring it before you need something."
+  },
+  {
+   "who": "wick",
+   "from": "first_tool",
+   "until": "founded",
+   "text": "Ore that's sat in magicules long enough isn't ore any more. Same with people, if you ask me."
+  },
+  {
+   "who": "wick",
+   "from": "founded",
+   "until": "wick_lost",
+   "text": "Bought a goat today. Sold a goat today. I think it was the same goat."
+  },
+  {
+   "who": "wick",
+   "from": "founded",
+   "until": "wick_lost",
+   "text": "The tavern's a good idea. People will tell you anything, if there's soup."
+  },
+  {
+   "who": "wick",
+   "from": "founded",
+   "until": "wick_lost",
+   "text": "{nation}. I like saying it. It has a good shape."
+  },
+  {
+   "who": "wick",
+   "from": "register",
+   "until": "wick_lost",
+   "text": "Tamsin's put me in her machine. Four of me! She says none of them are to sell her anything."
+  },
+  {
+   "who": "wick_lost",
+   "from": "wick_lost",
+   "until": "ending",
+   "text": "Hello again! You came by before, didn't you? I liked that."
+  },
+  {
+   "who": "wick_lost",
+   "from": "wick_lost",
+   "until": "ending",
+   "text": "A lady with a hammer brought me soup. She was very cross about it."
+  },
+  {
+   "who": "wick_lost",
+   "from": "wick_lost",
+   "until": "ending",
+   "text": "I've been looking at this bell. Somebody must have been fond of it."
+  },
+  {
+   "who": "wick",
+   "from": "ending",
+   "text": "Two hundred and fourteen customers! The twins had twins."
+  },
+  {
+   "who": "wick",
+   "from": "ending",
+   "text": "Long, short, long. No reason. I just like that I know it."
+  },
+  {
+   "who": "dunmara",
+   "from": "dunmara_meets",
+   "until": "plan",
+   "text": "If it wobbles, it's wrong. That's all of smithing. The rest is noise."
+  },
+  {
+   "who": "dunmara",
+   "from": "dunmara_meets",
+   "until": "plan",
+   "text": "Your foundry could be hotter. Everything could be hotter."
+  },
+  {
+   "who": "dunmara",
+   "from": "oszra_meets",
+   "until": "plan",
+   "text": "That captain sharpens her own blade. I approve of that woman."
+  },
+  {
+   "who": "dunmara",
+   "from": "register",
+   "until": "plan",
+   "text": "The librarian explained the machine to me again. I nodded in the right places."
+  },
+  {
+   "who": "dunmara",
+   "from": "plan",
+   "until": "ending",
+   "text": "I took the beast some soup. Don't make a thing of it."
+  },
+  {
+   "who": "dunmara",
+   "from": "ending",
+   "text": "Corrin. It says Corrin. It was right there the whole time, the ink never moved."
+  },
+  {
+   "who": "dunmara",
+   "from": "ending",
+   "text": "I've written back. Four pages. Mostly about how to hold tongs."
+  },
+  {
+   "who": "oszra",
+   "from": "oszra_meets",
+   "until": "wick_lost",
+   "text": "The wall is quiet. I don't care for the word any more, but it is."
+  },
+  {
+   "who": "oszra",
+   "from": "oszra_meets",
+   "until": "wick_lost",
+   "text": "Feed your guards twice a day. An army can march on its stomach, but it stands on it, too."
+  },
+  {
+   "who": "oszra",
+   "from": "vell_return",
+   "until": "wick_lost",
+   "text": "I read the roster every night. All forty lines. The blank ones as well."
+  },
+  {
+   "who": "oszra",
+   "from": "wick_lost",
+   "until": "ending",
+   "text": "Eleven at muster this morning. I'd got used to being grateful for eleven."
+  },
+  {
+   "who": "oszra",
+   "from": "ending",
+   "text": "Forty at muster. Two were late. I have never been so pleased to shout at anybody."
+  },
+  {
+   "who": "oszra",
+   "from": "ending",
+   "text": "They want to go home and mend the roofs. I told them there's no hurry. Vell has waited, and the soup here is better."
+  },
+  {
+   "who": "tamsin",
+   "from": "tamsin_meets",
+   "until": "wick_lost",
+   "text": "You have no idea how many people here file things under \"misc\"."
+  },
+  {
+   "who": "tamsin",
+   "from": "tamsin_meets",
+   "until": "wick_lost",
+   "text": "I miss tea. I miss the smell of the returns trolley. I don't miss the steps."
+  },
+  {
+   "who": "tamsin",
+   "from": "register",
+   "until": "wick_lost",
+   "text": "All present and correct. I check every hour. It's not a job, I just like the hum."
+  },
+  {
+   "who": "tamsin",
+   "from": "wick_lost",
+   "until": "ending",
+   "text": "Four copies of him in the network, and he still doesn't know. A record isn't the same as a person. I did know that."
+  },
+  {
+   "who": "tamsin",
+   "from": "ending",
+   "text": "Everything's come back. Three hundred years overdue. I've waived the fine."
+  },
+  {
+   "who": "tamsin",
+   "from": "ending",
+   "text": "I could try to find a way home, I suppose. I'd have to stop finding things to catalogue first."
+  },
+  {
+   "who": "sedge",
+   "from": "sedge_meets",
+   "until": "wick_lost",
+   "text": "Don't stand on the moss. It's thinking."
+  },
+  {
+   "who": "sedge",
+   "from": "sedge_meets",
+   "until": "wick_lost",
+   "text": "He sang when he planted me. Badly. I've grown a little crooked on that side."
+  },
+  {
+   "who": "sedge",
+   "from": "wick_lost",
+   "until": "ending",
+   "text": "The little merchant sits with me in the afternoons. He asks what I am. I tell him, and he's delighted, every time."
+  },
+  {
+   "who": "sedge",
+   "from": "ending",
+   "if": "named",
+   "text": "By the gate, there's a green thing two fingers high. It leans a little. It's been sung to."
+  },
+  {
+   "who": "sedge",
+   "from": "ending",
+   "if": "struck",
+   "text": "I had a word, and I lost it. I hum the tune instead. The tune is still there."
+  },
+  {
+   "who": "sedge",
+   "from": "ending",
+   "text": "Ten thousand names he carried. You could stand to share a few of yours, you know."
+  }
+ ],
+ "scenes": {
+  "voice": [
+   {
+    "text": "Dark. No up, no down. You remember a street, a noise, and then not remembering anything at all."
+   },
+   {
+    "text": "Another one. Come closer, I can't see you well.",
+    "who": "voice"
+   },
+   {
+    "text": "You had a life. It's gone, and I'm sorry. I see they've found you a body. Give it time. Nobody likes theirs on the first day.",
+    "who": "voice"
+   },
+   {
+    "text": "Before you go through. What was your name?",
+    "who": "voice"
+   },
+   {
+    "replies": [
+     {
+      "text": "{player}.",
+      "lines": [
+       {
+        "text": "{player}. ... No. No, that isn't it either.",
+        "who": "voice"
+       },
+       {
+        "text": "It's a good one, though. Keep hold of it.",
+        "who": "voice"
+       }
+      ]
+     },
+     {
+      "text": "Why do you want to know?",
+      "lines": [
+       {
+        "text": "I ask everybody. One of them is bound to get it right.",
+        "who": "voice"
+       }
+      ]
+     },
+     {
+      "text": "I don't remember.",
+      "lines": [
+       {
+        "text": "Yes, you do. Look again. It's {player}. It's right there, on the top.",
+        "who": "voice"
+       },
+       {
+        "text": "You've no idea how lucky you are.",
+        "who": "voice"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "Go on. You're letting the light in.",
+    "who": "voice"
+   },
+   {
+    "text": "Something lets go of your hand. You hadn't noticed it was holding on."
+   }
+  ],
+  "wick_meets": [
+   {
+    "text": "A bell jingles, stops, and jingles again somewhat nearer."
+   },
+   {
+    "text": "Don't bite! I'm a merchant. Biting a merchant is bad luck, it's practically law.",
+    "who": "wick"
+   },
+   {
+    "text": "Oh, you're new. No, no, don't look at your hands like that, they're very nice hands. Everyone does that on the first day.",
+    "who": "wick"
+   },
+   {
+    "replies": [
+     {
+      "text": "Where am I?",
+      "lines": [
+       {
+        "text": "East of the river and west of anything worth buying. I'm mapping it as I go.",
+        "who": "wick"
+       }
+      ]
+     },
+     {
+      "text": "Did you hear a voice, before?",
+      "lines": [
+       {
+        "text": "Me? I was born here, the ordinary way. But newcomers all say it. Somebody in the dark who asks your name.",
+        "who": "wick"
+       },
+       {
+        "text": "I used to think it was a nice touch.",
+        "who": "wick"
+       }
+      ]
+     },
+     {
+      "text": "What are you?",
+      "lines": [
+       {
+        "text": "A kobold! Finest merchants under the sky, and we'll tell you so ourselves.",
+        "who": "wick"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "Wick's my name. Peddler. I sell pots, news and good advice, and the advice is free because nobody pays for it.",
+    "who": "wick"
+   },
+   {
+    "text": "And you're... {player}. Good. Say it out loud now and then. Names matter here more than wherever you came from.",
+    "who": "wick"
+   },
+   {
+    "text": "Here, bread and a light. Call it an investment. You look like somebody who's going to need a great many pots one day.",
+    "who": "wick"
+   },
+   {
+    "text": "You'll want a proper tool before dark. Folk here don't make them whole, they make the parts: a head, a binding, a handle. And if you find silver, show me. My bell's gone sour.",
+    "who": "wick"
+   }
+  ],
+  "first_tool": [
+   {
+    "text": "Let me see. Head, binding, handle... and it stayed together! You'd be surprised how many don't.",
+    "who": "wick"
+   },
+   {
+    "text": "And silver! Hold the bell. No, by the handle. There.",
+    "who": "wick"
+   },
+   {
+    "text": "He rubs the silver along the rim until it rings clear."
+   },
+   {
+    "text": "Every customer gets their own ring, you know. Two short for the widow at Marl. One long for the twins. I never forget a customer.",
+    "who": "wick"
+   },
+   {
+    "replies": [
+     {
+      "text": "What's mine?",
+      "lines": [
+       {
+        "text": "Yours? Hm. Long, short, long. There. Now you're in the book.",
+        "who": "wick"
+       }
+      ]
+     },
+     {
+      "text": "How many customers do you have?",
+      "lines": [
+       {
+        "text": "Two hundred and twelve. Well... it was two hundred and twelve. I'll come to that.",
+        "who": "wick"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "Now, business. You'll want company. There are monsters all over these woods who have no names, and they are nobody's friend and nobody's neighbour.",
+    "who": "wick"
+   },
+   {
+    "text": "Give one a name and that changes. It'll grow, it'll stand by you, it'll know who it is. But it isn't free. The name comes out of you, a bit of your own strength each time.",
+    "who": "wick"
+   },
+   {
+    "text": "So pick one you like. And don't go handing them out like sweets. I've heard stories about a man who did.",
+    "who": "wick"
+   }
+  ],
+  "first_name": [
+   {
+    "text": "Well, look at that. Standing up straight and everything. That's what a name does.",
+    "who": "wick"
+   },
+   {
+    "text": "How do you feel?",
+    "who": "wick"
+   },
+   {
+    "replies": [
+     {
+      "text": "Tired.",
+      "lines": [
+       {
+        "text": "You should. You gave away something real. It grows back, if you leave it time.",
+        "who": "wick"
+       }
+      ]
+     },
+     {
+      "text": "Like I made a promise.",
+      "lines": [
+       {
+        "text": "Ha! That's exactly what it is. Most people need years to work that out.",
+        "who": "wick"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "Listen. I said two hundred and twelve customers. I went round in spring and rang at every door.",
+    "who": "wick"
+   },
+   {
+    "text": "At nineteen of them, somebody opened and looked at the bell, and at me, and didn't know what either of us was for.",
+    "who": "wick"
+   },
+   {
+    "text": "Not ill. Not hurt. I asked the widow at Marl her name, and she thought about it, politely, for the whole time it took me to leave.",
+    "who": "wick"
+   },
+   {
+    "text": "On the road they call it the Quiet. It's been moving this way.",
+    "who": "wick"
+   },
+   {
+    "replies": [
+     {
+      "text": "What causes it?",
+      "lines": [
+       {
+        "text": "If I knew, I'd sell it to somebody and be rid of it.",
+        "who": "wick"
+       }
+      ]
+     },
+     {
+      "text": "Then we should be ready.",
+      "lines": [
+       {
+        "text": "\"We.\" You see, that's why I gave you the bread.",
+        "who": "wick"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "One person with one friend is a campfire. You need walls and beds and too many people to forget all at once. You need a nation, and there's a stone for that. Craft a Nation Core and put it down somewhere you'd mind losing.",
+    "who": "wick"
+   }
+  ],
+  "founded": [
+   {
+    "text": "{nation}! I've put it on the map. In ink. I don't use ink for just anybody.",
+    "who": "wick"
+   },
+   {
+    "text": "He turns the map round. There is a small, careful dot, and beside it a kobold drawn waving."
+   },
+   {
+    "text": "I thought I might stay a while. My feet hurt, and you'll need someone who knows what things cost.",
+    "who": "wick"
+   },
+   {
+    "replies": [
+     {
+      "text": "You're the first citizen.",
+      "lines": [
+       {
+        "text": "Oh. Well. I have something in my eye. It's the ink.",
+        "who": "wick"
+       }
+      ]
+     },
+     {
+      "text": "You'll pay for your own bread.",
+      "lines": [
+       {
+        "text": "Naturally! I'll take it out of what you owe me for the first lot.",
+        "who": "wick"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "Now. People need feeding and people need roofs, in that order. A farm zone with a chest next to it, then a construction zone. Get your people working and stand back.",
+    "who": "wick"
+   },
+   {
+    "text": "And I've rung for a friend. She's a smith, she's rude, and she's the best there is.",
+    "who": "wick"
+   }
+  ],
+  "dunmara_meets": [
+   {
+    "text": "A dwarf is hitting one of your walls with a hammer. Not angrily. She listens after each blow."
+   },
+   {
+    "text": "Who laid this?",
+    "who": "dunmara"
+   },
+   {
+    "replies": [
+     {
+      "text": "My people did.",
+      "lines": [
+       {
+        "text": "Hm. Tell them it's straight. Don't tell them I said so.",
+        "who": "dunmara"
+       }
+      ]
+     },
+     {
+      "text": "Who are you?",
+      "lines": [
+       {
+        "text": "I asked first. It's straight, is all. You don't often see straight.",
+        "who": "dunmara"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "Dunmara Kettleblack. Wick rang for me. Three times round the forge, that beast, until I put my boots on.",
+    "who": "dunmara"
+   },
+   {
+    "text": "I'll be plain. I don't need a town, I've had four. I need somewhere the post still arrives.",
+    "who": "dunmara"
+   },
+   {
+    "text": "She takes out a letter that has been folded and unfolded until it is soft as cloth."
+   },
+   {
+    "text": "This came from my apprentice. Eleven years under my roof. I taught that child to hold tongs. It's all in here, how the new shop's doing, the baby, the lot.",
+    "who": "dunmara"
+   },
+   {
+    "text": "And down there, where it's signed, I can see the ink. I can see it's a word. I can't read it.",
+    "who": "dunmara"
+   },
+   {
+    "text": "I remember the burnt thumb and the terrible singing. I can't find the name.",
+    "who": "dunmara"
+   },
+   {
+    "replies": [
+     {
+      "text": "I'm sorry.",
+      "lines": [
+       {
+        "text": "Don't be sorry. Be useful.",
+        "who": "dunmara"
+       }
+      ]
+     },
+     {
+      "text": "The Quiet did that?",
+      "lines": [
+       {
+        "text": "That's what the beast calls it. I call it theft.",
+        "who": "dunmara"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "So I'm staying where somebody means to do something about it. You'll have a proper forge out of me. Bring this place up to ten names that stick, and I'll believe you're serious.",
+    "who": "dunmara"
+   },
+   {
+    "text": "And get some magisteel made. Low grade will do. Iron doesn't frighten anything that matters.",
+    "who": "dunmara"
+   }
+  ],
+  "oszra_meets": [
+   {
+    "text": "She comes to the edge of your land and stops exactly on the border, as if there were a line drawn there. She is very large, and she has slept in her armour."
+   },
+   {
+    "text": "I ask leave to enter. Captain Oszra, of the watch of Vell. I have eleven soldiers in the trees behind me. They won't come out unless you say so.",
+    "who": "oszra"
+   },
+   {
+    "replies": [
+     {
+      "text": "Come in. All of you.",
+      "lines": [
+       {
+        "text": "You didn't ask what we want.",
+        "who": "oszra"
+       },
+       {
+        "text": "... Thank you. It's been some time since a gate opened.",
+        "who": "oszra"
+       }
+      ]
+     },
+     {
+      "text": "What do you want here?",
+      "lines": [
+       {
+        "text": "Good. You should ask that. I'd have asked it.",
+        "who": "oszra"
+       },
+       {
+        "text": "Bread for eleven. A wall to stand on. We'll earn both.",
+        "who": "oszra"
+       }
+      ],
+      "flag": "wary"
+     }
+    ]
+   },
+   {
+    "text": "This is the roster of my watch. Forty lines. I wrote every one of them myself.",
+    "who": "oszra"
+   },
+   {
+    "text": "Eleven names. Twenty-nine lines on which there is ink, and your eye slides off it."
+   },
+   {
+    "text": "I ordered a full muster, and eleven came, and I thought: that's right, eleven. It took me a day to count the beds.",
+    "who": "oszra"
+   },
+   {
+    "text": "The rest are still at Vell. They stand in the streets. They don't eat. If you come near them, they put out their hands and reach for your face.",
+    "who": "oszra"
+   },
+   {
+    "text": "We called them the Hollow. I shouldn't. They're my people.",
+    "who": "oszra"
+   },
+   {
+    "replies": [
+     {
+      "text": "Can they be helped?",
+      "lines": [
+       {
+        "text": "I don't know. Nobody who stayed to find out came back to tell me.",
+        "who": "oszra"
+       }
+      ]
+     },
+     {
+      "text": "We'll go to Vell.",
+      "lines": [
+       {
+        "text": "I hoped you'd say that. I'd have gone alone, and that would have been the end of the roster.",
+        "who": "oszra"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "Here's a map. I've marked the town hall. The Register of Vell is kept in there, every name since the founding. If anything in that town still remembers, it's that book.",
+    "who": "oszra"
+   },
+   {
+    "text": "Go armed. And if you must strike them down, do it. They come apart like smoke. I've seen the same ones standing there the next evening.",
+    "who": "oszra"
+   }
+  ],
+  "tamsin_meets": [
+   {
+    "text": "You lift the book off its stand. Behind you, very quietly, someone cocks a crossbow."
+   },
+   {
+    "text": "Say your name. Right now, please, no thinking.",
+    "who": "tamsin"
+   },
+   {
+    "replies": [
+     {
+      "text": "{player}!",
+      "lines": [
+       {
+        "text": "Oh, thank God. Sorry. Sorry. They can't, you see. It's the only test that works.",
+        "who": "tamsin"
+       }
+      ]
+     },
+     {
+      "text": "You first.",
+      "lines": [
+       {
+        "text": "... That'll do. They never argue. It's one of the sad things about them.",
+        "who": "tamsin"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "Tamsin Vale. I've been in this cellar nine days with a sack of apples and that book.",
+    "who": "tamsin"
+   },
+   {
+    "text": "You're new here too, aren't you? You've got the look. I was a night librarian, in Leeds, in 1994. Then there were some icy steps, and a voice in the dark that asked my name. I thought, typical, there's a form.",
+    "who": "tamsin"
+   },
+   {
+    "replies": [
+     {
+      "text": "What's a Leeds?",
+      "lines": [
+       {
+        "text": "Never mind. It rains there.",
+        "who": "tamsin"
+       }
+      ]
+     },
+     {
+      "text": "It asked me as well.",
+      "lines": [
+       {
+        "text": "It asks everybody. I've started to find that interesting.",
+        "who": "tamsin"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "So. The register. Look, not at the names, at the *paper*. They fade in order. Not by street, not by age. By the order they were written down.",
+    "who": "tamsin"
+   },
+   {
+    "text": "And the first line in the book isn't faded at all. Somebody's scratched it out. With a fingernail, by the looks of it. Over and over.",
+    "who": "tamsin"
+   },
+   {
+    "replies": [
+     {
+      "text": "Whose name was it?",
+      "lines": [
+       {
+        "text": "That's the question, isn't it? The town's three hundred years old. Whoever stood on line one is who all of this started with.",
+        "who": "tamsin"
+       }
+      ]
+     },
+     {
+      "text": "So it begins with one person.",
+      "lines": [
+       {
+        "text": "It nearly always does. I could show you a whole shelf of them.",
+        "who": "tamsin"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "Take me to your town, would you? And bring the book. I've a horrible idea, and I need a smith, and a lot of electricity.",
+    "who": "tamsin"
+   }
+  ],
+  "vell_return": [
+   {
+    "text": "Captain Oszra holds the Register of Vell in both hands. She reads the twenty-nine blank lines as slowly as the rest."
+   },
+   {
+    "text": "You met them.",
+    "who": "oszra"
+   },
+   {
+    "replies": [
+     {
+      "text": "I fought them.",
+      "lines": [
+       {
+        "text": "Then you gave them a night's rest. I choose to see it like that.",
+        "who": "oszra"
+       }
+      ]
+     },
+     {
+      "text": "They tried to hold on to me.",
+      "lines": [
+       {
+        "text": "Yes. They're not hunting. They're asking.",
+        "who": "oszra"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "That's what I wanted to say, actually. The names aren't destroyed. I've seen burnt books, and this isn't that. This is a *loan*. Somebody took them out and hasn't brought them back.",
+    "who": "tamsin"
+   },
+   {
+    "text": "Then they can be returned.",
+    "who": "oszra"
+   },
+   {
+    "text": "Everything can be returned. You'd be amazed what turns up.",
+    "who": "tamsin"
+   },
+   {
+    "text": "The captain closes the book. It takes her a moment to let go of it."
+   },
+   {
+    "text": "My eleven will stand your wall. Not for the bread. Find me whoever has my people, {player}, and I'll walk in front of you when you go to ask for them.",
+    "who": "oszra"
+   },
+   {
+    "text": "And I need that machine of yours. Steel casings, and one of those network controllers. He's eaten names off paper, off stone, and out of people's heads. I'd like to see him try a catalogue.",
+    "who": "tamsin"
+   }
+  ],
+  "register": [
+   {
+    "text": "It's beautiful. It hums. Right: every name in {nation}, in the network, in four places at once, checked against each other every second.",
+    "who": "tamsin"
+   },
+   {
+    "text": "It's a cupboard that counts.",
+    "who": "dunmara"
+   },
+   {
+    "text": "It's a cupboard that *notices*. If one goes missing, the other three know what it was.",
+    "who": "tamsin"
+   },
+   {
+    "text": "She has pinned five sheets to the wall. Five town registers, copied by hand. On each, the first line is a black scratch."
+   },
+   {
+    "text": "Wick got me these. Five towns, a hundred miles apart, all founded within ten years. All with the same first citizen, and all scratched out the same way.",
+    "who": "tamsin"
+   },
+   {
+    "text": "But he was in a hurry. He only ruined the ink. You can still feel the pen. Give me your finger. Here.",
+    "who": "tamsin"
+   },
+   {
+    "replies": [
+     {
+      "text": "A... V... A...",
+      "lines": [
+       {
+        "text": "R, E, L. Avarel.",
+        "who": "tamsin"
+       }
+      ]
+     },
+     {
+      "text": "I can't make it out.",
+      "lines": [
+       {
+        "text": "Neither could I, for a week. A, V, A, R, E, L. Avarel.",
+        "who": "tamsin"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "The lamp dips. Every bell on Wick's pack rings, once, together."
+   },
+   {
+    "text": "Nobody say that again until I've made something to put it in.",
+    "who": "dunmara"
+   },
+   {
+    "text": "It didn't stick, did you notice? I've written it down, and I'm already having to look at the paper to remember it. It's like holding water.",
+    "who": "tamsin"
+   },
+   {
+    "text": "Because there's nothing holding it. Iron won't. Low steel won't. My old master used to say there were metals so soaked in magicules they'd remember who last touched them. Mithril. Orichalcum. Bring me either. I want to try something.",
+    "who": "dunmara"
+   }
+  ],
+  "noble": [
+   {
+    "text": "Shh. Listen.",
+    "who": "dunmara"
+   },
+   {
+    "text": "She taps the ingot and says a word to it under her breath. For a while afterwards, the metal goes on saying it."
+   },
+   {
+    "text": "Four breaths. Iron doesn't manage one. It's *possible*, then. A vessel that holds a name on its own, with nobody there to remember it.",
+    "who": "dunmara"
+   },
+   {
+    "replies": [
+     {
+      "text": "What did you say to it?",
+      "lines": [
+       {
+        "text": "My own. I'm not a fool. I know where that one is.",
+        "who": "dunmara"
+       }
+      ]
+     },
+     {
+      "text": "How long would we need?",
+      "lines": [
+       {
+        "text": "For ever would be good.",
+        "who": "dunmara"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "But I'm a smith. I can make the lantern. I don't know what makes a name *stay* lit in it. That's root and leaf and moonlight, and I've no patience with any of it.",
+    "who": "dunmara"
+   },
+   {
+    "text": "You need someone old. And I mean trees-old. So pick up some proper magic, any school, I don't care which. And go and stand in the Nether for a bit. Things there burn without being used up. I want you to have seen it.",
+    "who": "dunmara"
+   },
+   {
+    "text": "I know somebody who's trees-old! I'll ring. It may take a while. She doesn't run.",
+    "who": "wick"
+   }
+  ],
+  "sedge_meets": [
+   {
+    "text": "You didn't see her arrive. There was a tree by the path, and you have a feeling that yesterday there wasn't."
+   },
+   {
+    "text": "You smell of somewhere that burns. Good. Sit. I'm going to tell you something long, and you'll want to interrupt.",
+    "who": "sedge"
+   },
+   {
+    "text": "I'm called Sedge. I was an acorn in a man's coat pocket. He planted me the winter his people stopped dying, so there'd be something to show for it.",
+    "who": "sedge"
+   },
+   {
+    "replies": [
+     {
+      "text": "Avarel's people.",
+      "lines": [
+       {
+        "text": "Ah. You've found it. Say it again, would you? I like to hear it. I lose it by evening.",
+        "who": "sedge"
+       }
+      ]
+     },
+     {
+      "text": "Whose coat?",
+      "lines": [
+       {
+        "text": "You know whose. The librarian made you feel it with your finger.",
+        "who": "sedge"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "He woke up here as you did, in the wrong body, with nothing. He gave a goblin a name because it was cold and he was lonely. Then he gave another. He built the first nation of monsters there ever was.",
+    "who": "sedge"
+   },
+   {
+    "text": "Ten thousand, he named. Every one himself. He said a clerk could do it, but then it would be a clerk's name.",
+    "who": "sedge"
+   },
+   {
+    "text": "Then came a winter with a sickness in it. The nameless die of such things. The named have something to hold on to. So he sat in the snow and gave out names, day and night, until he'd nothing left in him to pay with.",
+    "who": "sedge"
+   },
+   {
+    "text": "And there was one more child.",
+    "who": "sedge"
+   },
+   {
+    "replies": [
+     {
+      "text": "He used his own.",
+      "lines": [
+       {
+        "text": "He used his own. He gave the last thing he had. And she lived.",
+        "who": "sedge"
+       }
+      ]
+     },
+     {
+      "text": "What happened?",
+      "lines": [
+       {
+        "text": "He looked for something to pay with, and there was one thing left. It was his own name. He gave it. And she lived.",
+        "who": "sedge"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "In the morning ten thousand people woke up well, and a stranger was sitting in the snow. They were kind to him. They gave him soup. They asked him who he was.",
+    "who": "sedge"
+   },
+   {
+    "text": "The leaves above you move, though there is no wind."
+   },
+   {
+    "text": "He takes names to try them on, child. That's all it is. Three hundred years of trying them on, and not one has ever fitted. He doesn't know he's breaking anything.",
+    "who": "sedge"
+   },
+   {
+    "text": "He stands at the door where your kind come in, and he asks every one of you. I think he hopes that one day somebody will say it.",
+    "who": "sedge"
+   },
+   {
+    "replies": [
+     {
+      "text": "The voice in the dark.",
+      "lines": [
+       {
+        "text": "Yes. He held your hand, I expect. He was always good with the frightened ones.",
+        "who": "sedge"
+       }
+      ]
+     },
+     {
+      "text": "Then we tell him his name.",
+      "lines": [
+       {
+        "text": "With what? It runs out of you like water. It would run out of him, too. You need the lantern, and he must be standing still.",
+        "who": "sedge"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "He'll come here. You have so many names in one place now, and you've lit them up so prettily. Warn your neighbours. If yours go, theirs are next.",
+    "who": "sedge"
+   }
+  ],
+  "neighbours": [
+   {
+    "text": "I've had riders from three borders. They know you now. Some of them even like you.",
+    "who": "oszra"
+   },
+   {
+    "text": "They've all got a street where nobody answers. Every one of them thought it was only theirs, and was ashamed of it.",
+    "who": "oszra"
+   },
+   {
+    "replies": [
+     {
+      "text": "Will they stand with us?",
+      "lines": [
+       {
+        "text": "They'll light fires when they see him, so we'll know which road he takes. It's more than they've ever done for each other.",
+        "who": "oszra"
+       }
+      ]
+     },
+     {
+      "text": "It doesn't change what we have to do.",
+      "lines": [
+       {
+        "text": "No. But I've stood on walls alone, and I've stood on walls with fires on the hills. The second is better.",
+        "who": "oszra"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "As she says it, there is a light on the furthest hill. Then on the next one."
+   },
+   {
+    "text": "... That's early.",
+    "who": "oszra"
+   },
+   {
+    "text": "Listen to me. They'll come at night, the Hollow, in front of him, the way leaves come before a storm. Stand near the heart of the town. Don't let them put their hands on your face.",
+    "who": "oszra"
+   },
+   {
+    "text": "Tell me when you're ready, and I'll sound the horn. Get your guards fed, get your people in, and don't be proud about armour.",
+    "who": "oszra"
+   }
+  ],
+  "horn": [
+   {
+    "text": "Fires on four hills now. Say the word, and I'll sound the horn.",
+    "who": "oszra"
+   },
+   {
+    "replies": [
+     {
+      "text": "Sound it.",
+      "lines": [
+       {
+        "text": "Stay by me. If you hear someone asking your name tonight, don't answer.",
+        "who": "oszra"
+       }
+      ],
+      "do": "siege"
+     },
+     {
+      "text": "Not yet.",
+      "lines": [
+       {
+        "text": "Then don't be long. They won't be.",
+        "who": "oszra"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "wick_lost": [
+   {
+    "text": "It's almost light. People are calling to each other from door to door, just names, back and forth. You count them. You find Wick sitting on his pack by the wall."
+   },
+   {
+    "text": "Good morning! Are you looking for someone?",
+    "who": "wick_lost"
+   },
+   {
+    "replies": [
+     {
+      "text": "Wick. It's me.",
+      "lines": [
+       {
+        "text": "I'm afraid I don't... Is that a person? It's a nice sound. Short.",
+        "who": "wick_lost"
+       }
+      ]
+     },
+     {
+      "text": "Are you hurt?",
+      "lines": [
+       {
+        "text": "I don't believe so. It's kind of you to ask.",
+        "who": "wick_lost"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "I seem to have rather a lot of pots. I was wondering if they were yours.",
+    "who": "wick_lost"
+   },
+   {
+    "text": "He is holding the bell by the wrong end. He shakes it, and nothing rings."
+   },
+   {
+    "text": "Somebody came by in the night. Very tall, very tired. He asked if he might borrow something. I said yes. He seemed to need it so badly.",
+    "who": "wick_lost"
+   },
+   {
+    "text": "Was that wrong? You've gone quiet.",
+    "who": "wick_lost"
+   },
+   {
+    "replies": [
+     {
+      "text": "No. That was like you.",
+      "lines": [
+       {
+        "text": "Was it? Oh, good.",
+        "who": "wick_lost"
+       }
+      ]
+     },
+     {
+      "text": "We're going to get it back.",
+      "lines": [
+       {
+        "text": "All right. I'll wait here, then. I don't seem to have anywhere to be.",
+        "who": "wick_lost"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "In his book, by the light of the window, two hundred and twelve customers. On the last page, in the newest ink: {player}. Long, short, long."
+   }
+  ],
+  "plan": [
+   {
+    "text": "I've been to see him. He tried to sell me a pot. He'd forgotten that was what he was doing halfway through.",
+    "who": "dunmara"
+   },
+   {
+    "text": "I've made a lot of things for money. I'm making this one angry.",
+    "who": "dunmara"
+   },
+   {
+    "text": "Make it warm, smith. Angry won't hold.",
+    "who": "sedge"
+   },
+   {
+    "text": "... Warm, then.",
+    "who": "dunmara"
+   },
+   {
+    "text": "I've worked out what goes in it. A name needs somewhere to be *written*, that's my part, the storage. Something that remembers, that's the metals. And something that burns and isn't used up.",
+    "who": "tamsin"
+   },
+   {
+    "replies": [
+     {
+      "text": "What do I bring?",
+      "lines": [
+       {
+        "text": "Mithril and orichalcum for the frame. Pure magisteel for the wick. Don't laugh. A thinking part out of that network. I'll show you how it goes together.",
+        "who": "dunmara"
+       }
+      ]
+     },
+     {
+      "text": "Will it bring Wick back?",
+      "lines": [
+       {
+        "text": "If *he* gives the names back, they'll go home by themselves. They want to. That's what names are for.",
+        "who": "sedge"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "And when it's lit, he'll see it from the other side of the world. There won't be a horn that time. It'll just be him.",
+    "who": "oszra"
+   },
+   {
+    "text": "The Lantern of Names. Craft it, and bring it to me before you go lighting anything.",
+    "who": "dunmara"
+   }
+  ],
+  "lantern": [
+   {
+    "text": "Dunmara holds the lantern up. It's not lit, and there's light in it anyway, the way there is in snow."
+   },
+   {
+    "text": "Say something to it. Go on. Something you'd mind losing.",
+    "who": "dunmara"
+   },
+   {
+    "replies": [
+     {
+      "text": "{player}.",
+      "lines": [
+       {
+        "text": "The lantern says it back in your voice, and goes on, and does not stop."
+       }
+      ]
+     },
+     {
+      "text": "Wick.",
+      "lines": [
+       {
+        "text": "The lantern says it back in your voice, and goes on, and does not stop. Somewhere down the street, a bell gives half a ring."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "... That'll do it. That'll do.",
+    "who": "dunmara"
+   },
+   {
+    "text": "He'll fight you. Not because he's wicked. Try taking a blanket off someone who's freezing.",
+    "who": "dunmara"
+   },
+   {
+    "text": "When he's tired enough to stand still, *then* say it. Not before. He won't hear you over the others.",
+    "who": "sedge"
+   },
+   {
+    "text": "I said I'd walk in front of you.",
+    "who": "oszra"
+   },
+   {
+    "replies": [
+     {
+      "text": "Walk next to me.",
+      "lines": [
+       {
+        "text": "... Next to you, then.",
+        "who": "oszra"
+       }
+      ]
+     },
+     {
+      "text": "Guard the town, Captain.",
+      "lines": [
+       {
+        "text": "Then I'll have the wall. If he gets past you, he won't get past me.",
+        "who": "oszra"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "It's written on the inside of the lid. In case it slips. A, V, A, R, E, L.",
+    "who": "tamsin"
+   },
+   {
+    "text": "Go to the middle of your town, after dark, and light it. We'll leave our doors open. He'll want to see that.",
+    "who": "dunmara"
+   }
+  ],
+  "avarel_kneels": [
+   {
+    "text": "He's on one knee in the grass. Up close he isn't tall at all. He is wearing a very old coat, and one of the pockets has been carefully sewn shut."
+   },
+   {
+    "text": "It's bright. Is it morning? I was meant to... there was one more child.",
+    "who": "avarel"
+   },
+   {
+    "text": "I'm sorry about the noise. They all talk at once. I only wanted to find mine and go home.",
+    "who": "avarel"
+   },
+   {
+    "text": "You came through my door. I remember the hand. What was your name?",
+    "who": "avarel"
+   },
+   {
+    "replies": [
+     {
+      "text": "Avarel.",
+      "lines": [
+       {
+        "text": "... No. That's not yours.",
+        "who": "avarel"
+       },
+       {
+        "text": "The lantern says it after you. And again. It doesn't fade."
+       },
+       {
+        "text": "That's...",
+        "who": "avarel"
+       },
+       {
+        "text": "That's *mine*.",
+        "who": "avarel"
+       },
+       {
+        "text": "He says it himself, very carefully, like a man putting his weight on a mended leg."
+       },
+       {
+        "text": "Avarel. I had a coat. I had an acorn in it. There was a goblin with cold feet, and I called him Pip, because he was so small. I *had* that. I had all of it.",
+        "who": "avarel_named"
+       },
+       {
+        "text": "These aren't mine. Oh. Oh, these are all somebody's. Take them. Quickly, take them home, somebody will be waiting up.",
+        "who": "avarel_named"
+       },
+       {
+        "text": "They go past you like birds, thousands of them, and each one is saying itself."
+       },
+       {
+        "text": "Did she live? The last one?",
+        "who": "avarel_named"
+       },
+       {
+        "replies": [
+         {
+          "text": "She lived.",
+          "lines": [
+           {
+            "text": "Then it was a fair price. I'd just forgotten what I'd bought.",
+            "who": "avarel_named"
+           }
+          ]
+         },
+         {
+          "text": "They all lived. They built five towns.",
+          "lines": [
+           {
+            "text": "Five! I'd only planned the one.",
+            "who": "avarel_named"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "text": "Don't do it as I did, {player}. Don't pay for everyone alone. Let them carry some.",
+        "who": "avarel_named"
+       },
+       {
+        "text": "The coat is empty before it reaches the ground. The seam on the pocket has come open."
+       }
+      ],
+      "flag": "named"
+     },
+     {
+      "text": "It's over. Let them go.",
+      "lines": [
+       {
+        "text": "I can't. If I put them down I won't be anyone.",
+        "who": "avarel"
+       },
+       {
+        "text": "You lift the lantern and strike. It isn't hard. He'd been standing up for three hundred years out of nothing but politeness."
+       },
+       {
+        "text": "Oh. It's quiet. It's... thank you. I'm sorry, I never caught your...",
+        "who": "avarel"
+       },
+       {
+        "text": "They go past you like birds, thousands of them, and each one is saying itself."
+       },
+       {
+        "text": "You listen until the last one has gone. None of them was his."
+       }
+      ],
+      "flag": "struck"
+     }
+    ]
+   },
+   {
+    "text": "Behind you, in the town, somebody is ringing a bell as if to break it. Long, short, long."
+   }
+  ],
+  "ending": [
+   {
+    "text": "LONG, SHORT, LONG! That's you! That's yours! {player}! I'm Wick! I'm *Wick!* I sell pots!",
+    "who": "wick"
+   },
+   {
+    "replies": [
+     {
+      "text": "Good morning, Wick.",
+      "lines": [
+       {
+        "text": "It's a tremendous morning! I've apologised to four people and overcharged two!",
+        "who": "wick"
+       }
+      ]
+     },
+     {
+      "text": "I missed you.",
+      "lines": [
+       {
+        "text": "I was here the whole time. I just wasn't... in. Thank you for not letting my rooms.",
+        "who": "wick"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "The widow at Marl shouted at me for ringing so early. By name! I've never been so happy to be shouted at.",
+    "who": "wick"
+   },
+   {
+    "if": "named",
+    "lines": [
+     {
+      "text": "Sedge told us about him. We've put him in the register. Line one, where he was. Nobody's going to scratch it out this time.",
+      "who": "wick"
+     },
+     {
+      "text": "And the captain found an acorn in the grass, where the coat was. We thought by the gate.",
+      "who": "wick"
+     }
+    ]
+   },
+   {
+    "if": "struck",
+    "lines": [
+     {
+      "text": "Sedge has gone quiet. She says she had a word this morning, and it's gone, and it was a good one. She isn't angry with you. She asked me to say that.",
+      "who": "wick"
+     },
+     {
+      "text": "We left line one as it was. Tamsin says a gap is a kind of record, too.",
+      "who": "wick"
+     }
+    ]
+   },
+   {
+    "text": "And you're line two. {player}, of {nation}. In ink.",
+    "who": "wick"
+   },
+   {
+    "text": "You came here with nothing but some nice hands, you know. Now look behind you.",
+    "who": "wick"
+   },
+   {
+    "text": "They've all come out. The smith with a letter she's reading for the third time. The captain, with forty soldiers, calling the roll and taking her time about it. The librarian. The tree by the path."
+   },
+   {
+    "text": "So! What are we doing tomorrow?",
+    "who": "wick"
+   },
+   {
+    "text": "THE END. Of this story, that is. The world is still yours, and so is the Lantern of Names: carry it, and your people close to you will heal."
+   }
+  ],
+  "crown": [
+   {
+    "text": "Is that... Put it on. No, wait, let me get everybody. No, put it on first!",
+    "who": "wick"
+   },
+   {
+    "text": "He walks all the way round you, twice."
+   },
+   {
+    "text": "The left side sits a hair low.",
+    "who": "dunmara"
+   },
+   {
+    "text": "It does not!",
+    "who": "wick"
+   },
+   {
+    "text": "... No. It doesn't. It's the finest thing I ever saw, and I didn't make it. I'll be sour about that for a year.",
+    "who": "dunmara"
+   },
+   {
+    "text": "Two lines in the register won't do, for a coronation. I've ordered a bigger register.",
+    "who": "tamsin"
+   },
+   {
+    "text": "The watch is drawn up, {player}. All forty. They asked if they might cheer. I told them to use their judgement.",
+    "who": "oszra"
+   },
+   {
+    "text": "Heavy, is it?",
+    "who": "sedge"
+   },
+   {
+    "replies": [
+     {
+      "text": "A little.",
+      "lines": [
+       {
+        "text": "Good. The first one never wore a crown. He thought he had to carry it all in his arms. This is better. It has room for other people's hands.",
+        "who": "sedge"
+       }
+      ]
+     },
+     {
+      "text": "Not with all of you here.",
+      "lines": [
+       {
+        "text": "No. That's the trick of it. It took him three hundred years, and it took you... well. You were quicker.",
+        "who": "sedge"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "text": "Long, short, long! Long live the... what are you, exactly? King? Queen? Slime?",
+    "who": "wick"
+   },
+   {
+    "replies": [
+     {
+      "text": "Just {player}.",
+      "lines": [
+       {
+        "text": "Just {player}. That's the best one. I'll put it in ink.",
+        "who": "wick"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

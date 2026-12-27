@@ -1,0 +1,8 @@
+{
+  "type": "tensura_anotherworld:hell_place",
+  "kind": "white_palace",
+  "biomes": "tensura_anotherworld:hell_blood_meadow",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "tensura_anotherworld:high_human",
+  "tensura_anotherworld:high_elf",
+  "tensura_anotherworld:high_dwarf",
+  "tensura_anotherworld:high_merfolk",
+  "tensura_anotherworld:wolf_lycanthrope",
+  "tensura_anotherworld:tiger_lycanthrope",
+  "tensura_anotherworld:bear_lycanthrope",
+  "tensura_anotherworld:rabbit_lycanthrope"
+ ]
+}

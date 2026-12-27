@@ -1,0 +1,35 @@
+{
+ "body": "tensura_anotherworld:pixie",
+ "male_names": [
+  "Pip",
+  "Flit",
+  "Bramble",
+  "Thistle",
+  "Wren",
+  "Sorrel"
+ ],
+ "female_names": [
+  "Lumi",
+  "Fay",
+  "Petal",
+  "Dew",
+  "Twinkle",
+  "Nixie"
+ ],
+ "skin_tones": [
+  "#F6E0D0",
+  "#E8D0F0",
+  "#D8F0E0"
+ ],
+ "hair_colors": [
+  "#F0C0E0",
+  "#A0E0F0",
+  "#F0E080",
+  "#C0F0A0"
+ ],
+ "eye_colors": [
+  "#3A7D44",
+  "#2E5E9E",
+  "#9A3AB0"
+ ]
+}

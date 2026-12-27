@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "tensura_anotherworld:high_harpy",
+  "tensura_anotherworld:greater_dragonewt",
+  "tensura_anotherworld:wasp_insectar",
+  "tensura_anotherworld:greater_wasp_insectar",
+  "tensura_anotherworld:insect_queen"
+ ]
+}

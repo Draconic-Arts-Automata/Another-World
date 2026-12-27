@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "race": {
+   "trigger": "tensura_anotherworld:race",
+   "conditions": {
+    "races": [
+     "tensura_anotherworld:beetle_insectar",
+     "tensura_anotherworld:mantis_insectar",
+     "tensura_anotherworld:wasp_insectar",
+     "tensura_anotherworld:ant_insectar",
+     "tensura_anotherworld:greater_beetle_insectar",
+     "tensura_anotherworld:greater_mantis_insectar",
+     "tensura_anotherworld:greater_wasp_insectar",
+     "tensura_anotherworld:greater_ant_insectar"
+    ]
+   }
+  }
+ }
+}

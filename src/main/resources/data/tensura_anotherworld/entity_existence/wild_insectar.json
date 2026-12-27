@@ -1,0 +1,8 @@
+{
+  "type": "tensura_anotherworld:wild_insectar",
+  "min_magicule": 2100,
+  "max_magicule": 3900,
+  "min_aura": 525,
+  "max_aura": 975,
+  "spiritualHealth": 70
+}

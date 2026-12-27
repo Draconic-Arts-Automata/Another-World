@@ -1,0 +1,22 @@
+{
+  "type": "tensura_anotherworld:hell_growth",
+  "config": {
+    "shape": "roots",
+    "blocks": [
+      {
+        "Name": "tensura_anotherworld:thornroot",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    ],
+    "min_height": 30,
+    "max_height": 80,
+    "min_width": 3,
+    "max_width": 6,
+    "lean": 0.5,
+    "tip": {
+      "Name": "tensura_anotherworld:thorn"
+    }
+  }
+}

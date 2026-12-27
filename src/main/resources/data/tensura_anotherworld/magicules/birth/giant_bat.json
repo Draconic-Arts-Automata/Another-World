@@ -1,0 +1,7 @@
+{
+ "entity": "tensura:giant_bat",
+ "min_density": 15000,
+ "weight": 8,
+ "group": 2,
+ "dark": true
+}

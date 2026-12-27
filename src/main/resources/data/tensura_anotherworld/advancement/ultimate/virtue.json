@@ -1,0 +1,23 @@
+{
+ "criteria": {
+  "ultimate": {
+   "trigger": "tensura_anotherworld:ultimate",
+   "conditions": {
+    "skills": [
+     "raphael",
+     "uriel",
+     "michael",
+     "gabriel",
+     "raguel",
+     "sariel",
+     "haniel",
+     "metatron",
+     "sandalphon",
+     "jibril",
+     "melchizedek",
+     "israfil"
+    ]
+   }
+  }
+ }
+}

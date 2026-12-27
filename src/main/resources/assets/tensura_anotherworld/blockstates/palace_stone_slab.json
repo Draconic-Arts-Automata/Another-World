@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tensura_anotherworld:block/palace_stone_slab"
+    },
+    "type=top": {
+      "model": "tensura_anotherworld:block/palace_stone_slab_top"
+    },
+    "type=double": {
+      "model": "tensura_anotherworld:block/palace_stone"
+    }
+  }
+}

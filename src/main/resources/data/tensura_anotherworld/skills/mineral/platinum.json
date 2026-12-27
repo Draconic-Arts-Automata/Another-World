@@ -1,0 +1,7 @@
+{
+  "order": 240,
+  "cost": 4,
+  "ores": [
+    { "stone": "alltheores:platinum_ore", "deepslate": "alltheores:deepslate_platinum_ore" }
+  ]
+}

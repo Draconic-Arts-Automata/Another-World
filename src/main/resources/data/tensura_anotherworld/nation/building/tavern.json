@@ -1,0 +1,111 @@
+{
+    "zone":  "town",
+    "job":  "innkeeper",
+    "workers":  1,
+    "beds":  4,
+    "large_beds":  1,
+    "provides":  {
+                     "inn":  1,
+                     "food":  32
+                 },
+    "priority":  6,
+    "key":  {
+                "F":  "minecraft:spruce_planks",
+                "P":  "minecraft:oak_planks",
+                "L":  "minecraft:dark_oak_log",
+                "R":  "minecraft:dark_oak_planks",
+                "G":  "minecraft:glass_pane",
+                "T":  "minecraft:lantern",
+                "A":  "minecraft:air",
+                "K":  "nations:large_bed[facing=north,part=head_left]",
+                "k":  "nations:large_bed[facing=north,part=head_right]",
+                "M":  "nations:large_bed[facing=north,part=middle_left]",
+                "m":  "nations:large_bed[facing=north,part=middle_right]",
+                "O":  "nations:large_bed[facing=north,part=foot_left]",
+                "o":  "nations:large_bed[facing=north,part=foot_right]",
+                "h":  "minecraft:red_bed[part=head,facing=north]",
+                "f":  "minecraft:red_bed[part=foot,facing=north]",
+                "X":  "minecraft:barrel[facing=up]",
+                "Y":  "minecraft:oak_stairs[facing=north]",
+                "Z":  "minecraft:oak_fence"
+            },
+    "layers":  [
+                   [
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PKkAAhAhP",
+                       "PMmAAfAfP",
+                       "POoAAAAAP",
+                       "PAAAYYAAP",
+                       "PhAAZZAXP",
+                       "PfAAAAAXP",
+                       "PAAAAAATP",
+                       "LPPAAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPAAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPAAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPAAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPPPPPL"
+                   ],
+                   [
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR"
+                   ]
+               ]
+}

@@ -1,0 +1,16 @@
+{
+ "structures": [
+  {
+   "structure": "tensura_anotherworld:star_lair",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:concentric_rings",
+  "distance": 34,
+  "spread": 1,
+  "count": 1,
+  "preferred_biomes": "minecraft:end_highlands",
+  "salt": 0
+ }
+}

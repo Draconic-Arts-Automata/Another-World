@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "element=flame": {
+   "model": "tensura_anotherworld:block/elemental_shrine"
+  },
+  "element=water": {
+   "model": "tensura_anotherworld:block/elemental_shrine"
+  },
+  "element=wind": {
+   "model": "tensura_anotherworld:block/elemental_shrine"
+  },
+  "element=earth": {
+   "model": "tensura_anotherworld:block/elemental_shrine"
+  },
+  "element=space": {
+   "model": "tensura_anotherworld:block/elemental_shrine"
+  },
+  "element=light": {
+   "model": "tensura_anotherworld:block/elemental_shrine"
+  },
+  "element=darkness": {
+   "model": "tensura_anotherworld:block/elemental_shrine"
+  }
+ }
+}

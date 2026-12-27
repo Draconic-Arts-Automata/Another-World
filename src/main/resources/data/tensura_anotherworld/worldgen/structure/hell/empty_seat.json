@@ -1,0 +1,8 @@
+{
+  "type": "tensura_anotherworld:hell_place",
+  "kind": "empty_seat",
+  "biomes": "tensura:underworld_barrens",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

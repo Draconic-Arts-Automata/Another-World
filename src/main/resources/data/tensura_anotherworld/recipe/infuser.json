@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "tensura_anotherworld:machine_enabled",
+   "machine": "infuser"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "I": {
+   "tag": "c:ingots/iron"
+  },
+  "S": {
+   "item": "tensura:magic_ore_shard"
+  },
+  "B": {
+   "item": "minecraft:blast_furnace"
+  }
+ },
+ "pattern": [
+  "ISI",
+  "IBI",
+  "III"
+ ],
+ "result": {
+  "id": "tensura_anotherworld:infuser"
+ }
+}

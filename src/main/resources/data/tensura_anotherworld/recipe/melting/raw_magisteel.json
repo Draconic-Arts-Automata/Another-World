@@ -1,0 +1,1 @@
+{ "type": "tensura:kiln_melting", "input": { "item": "tensura_anotherworld:raw_magisteel" }, "primary": "tensura:magisteel", "primary_count": 4, "smeltTick": 160 }

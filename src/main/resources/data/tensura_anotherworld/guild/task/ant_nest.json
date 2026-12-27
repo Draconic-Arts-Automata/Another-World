@@ -1,0 +1,11 @@
+{
+  "kind": "clear",
+  "target": "tensura:giant_ant",
+  "count": 8,
+  "rank": "D",
+  "reward": {
+    "id": "tensura:silver_coin",
+    "count": 2
+  },
+  "renown": 1
+}

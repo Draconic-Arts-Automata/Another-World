@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Character page rail</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="font-family: 'Pixelify Sans', system-ui, sans-serif; color: #dce3ee">
+<sc-if value="{{rail}}" hint-placeholder-val="{{ true }}">
+<nav aria-label="Character pages" style="width: 168px; height: 564px; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box">
+<sc-for list="{{pages}}" as="p" hint-placeholder-count="5">
+<a href="{{p.href}}" style="{{p.style}}"><canvas ref="{{p.paint}}" aria-hidden="true" style="width: 18px; height: 18px; image-rendering: pixelated; flex-shrink: 0"></canvas>{{p.label}}</a>
+</sc-for>
+<div style="flex-grow: 1"></div>
+<div style="font-size: 16px; line-height: 20px; color: #8794ab">K opens this screen</div>
+</nav>
+</sc-if>
+<sc-if value="{{seal}}" hint-placeholder-val="{{ false }}">
+<canvas ref="{{sealPaint}}" role="img" aria-label="The pack's seal: a slime in a silver frame" style="width: 30px; height: 30px; image-rendering: pixelated; display: block"></canvas>
+</sc-if>
+<sc-if value="{{sheet}}" hint-placeholder-val="{{ false }}">
+<div style="width: 1120px; box-sizing: border-box; padding: 32px; background: #0e1320; display: flex; flex-direction: column; gap: 24px">
+<div style="font-size: 28px; color: #8fe0ec">Rail icons and seal</div>
+<div style="font-size: 16px; color: #a3aec2; line-height: 22px">Two texels per GUI pixel: the icons draw 9 x 9 on the rail (18 x 18 png), the seal 15 x 15 in the header (30 x 30 png). Shown at 8x and as drawn in the mockups.</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
+<sc-for list="{{sprites}}" as="s" hint-placeholder-count="7">
+<div style="display: flex; flex-direction: column; gap: 10px; background: #141b2b; border: 2px solid #33415c; border-radius: 2px; padding: 14px">
+<canvas ref="{{s.big}}" style="width: {{s.bigW}}px; height: {{s.bigH}}px; image-rendering: pixelated; align-self: center; background: #0a0f19"></canvas>
+<div style="display: flex; align-items: center; gap: 12px"><canvas ref="{{s.one}}" style="width: {{s.w}}px; height: {{s.h}}px; image-rendering: pixelated"></canvas><span style="font-size: 16px; color: #c3ccdb">{{s.label}}</span></div>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"page":{"editor":"enum","options":["soul","form","magicules","family","subordinates","membership"],"default":"soul"},"mode":{"editor":"enum","options":["rail","seal","sheet"],"default":"rail"},"membership":{"editor":"boolean","default":false},"$preview":{"width":168,"height":564}}'>
+const SPRITES = /*SPRITES*/[
+{"name": "gui/sprites/character/icon_soul", "w": 18, "h": 18,
+ "pal": {"a": "#c2a6ff", "b": "#e6daff", "c": "#6e55b0", "w": "#ffffff"},
+ "rows": [
+"..................",
+"........a.........",
+"........aa........",
+".......aba........",
+".......abba.......",
+"......abccba..a...",
+".....abcccba.aa...",
+".....abccccbaba...",
+"....abcccccbba....",
+"....abccwccccba...",
+"...abccwwwcccba...",
+"...abccwwwwccba...",
+"...abcwwwwwccba...",
+"...abccwwwwccba...",
+"....abccwwccba....",
+".....abccccba.....",
+"......aaaaaa......",
+".................."]},
+{"name": "gui/sprites/character/icon_paths", "w": 18, "h": 18,
+ "pal": {"a": "#ff9fb6", "b": "#ffdbe4", "c": "#b0506e", "w": "#ffffff"},
+ "rows": [
+"..................",
+"........a.........",
+".......aba........",
+"......abwba.......",
+"....aabwwwbaa.....",
+"......abwba.......",
+"..a....aba....a...",
+".aba....a....aba..",
+"abwba...c...abwba.",
+".aba....c....aba..",
+"..a.....c.....a...",
+"..c.....c.....c...",
+"...cc...c...cc....",
+".....c..c..c......",
+"......ccccc.......",
+"........c.........",
+"........c.........",
+".................."]},
+{"name": "gui/sprites/character/icon_form", "w": 18, "h": 18,
+ "pal": {"a": "#6fb6ff", "b": "#bfe0ff", "c": "#2f6fb8", "w": "#ffffff", "e": "#0e1320"},
+ "rows": [
+"..................",
+"..................",
+"..................",
+"........aa........",
+".......abba.......",
+"......abwbba......",
+".....abbccbba.....",
+"....abccccccba....",
+"...abccccccccba...",
+"..acccecccceccca..",
+"..acccecccceccca..",
+"..acccccccccccca..",
+".acccccccccccccca.",
+".acccccccccccccca.",
+".aaccccccccccccaa.",
+"..aaaaaaaaaaaaaa..",
+"..................",
+".................."]},
+{"name": "gui/sprites/character/icon_magicules", "w": 18, "h": 18,
+ "pal": {"a": "#5fe3e8", "b": "#c8faff", "c": "#2a8e9a", "w": "#ffffff"},
+ "rows": [
+"..................",
+"......a...........",
+"......a...........",
+".....aba..........",
+".....aba......c...",
+"....abwba....cbc..",
+"..aabwwwbaa...c...",
+"aabbwwwwwbbaa.....",
+"..aabwwwbaa.......",
+"....abwba.........",
+".....aba.....a....",
+".....aba.....a....",
+"......a.....aba...",
+"......a...aabwbaa.",
+"............aba...",
+".............a....",
+".............a....",
+".................."]},
+{"name": "gui/sprites/character/icon_subordinates", "w": 18, "h": 18,
+ "pal": {"a": "#f0b46a", "b": "#ffe0b0", "c": "#a8692c"},
+ "rows": [
+"..................",
+"..................",
+".....aa....aa.....",
+"....abba..abba....",
+"....abca..abca....",
+"....acca..acca....",
+".aa..aa....aa..aa.",
+"abba..........abba",
+"abca..........abca",
+"acca...aaaa...acca",
+".aa...abbbba...aa.",
+".....abccccba.....",
+"....abccccccba....",
+"...abccccccccba...",
+"...acccccccccca...",
+"...acccccccccca...",
+"....aaccccccaa....",
+"......aaaaaa......"]},
+{"name": "nations:gui/sprites/character/icon_family", "w": 18, "h": 18,
+ "pal": {"a": "#e8a0b8", "b": "#f8d0de", "c": "#a05a74"},
+ "rows": [
+"..................",
+"..................",
+"...aaa......aaa...",
+"..abbba....abbba..",
+"..abbba....abbba..",
+"..abbba....abbba..",
+"...aaa......aaa...",
+"....a........a....",
+"..aabaa....aabaa..",
+".abbcbba..abbcbba.",
+"abcccccbaabcccccba",
+"acccccccaaccccccca",
+"acccccccaaccccccca",
+"acccccccaaccccccca",
+"aaaaaaaaaaaaaaaaaa",
+"..................",
+"..................",
+".................."]},
+{"name": "nations:gui/sprites/character/icon_membership", "w": 18, "h": 18,
+ "pal": {"a": "#e8c46a", "b": "#f8e2a8", "c": "#9a7a34"},
+ "rows": [
+"..................",
+"........aa........",
+"......abbbba......",
+"....aabbbbbbaa....",
+"..aabbbbbbbbbbaa..",
+"aaaaaaaaaaaaaaaaaa",
+"...cccccccccccc...",
+"...aa..cccc..aa...",
+"...aa..cbbc..aa...",
+"...aa..cbbc..aa...",
+"...aa..cbbc..aa...",
+"...aa..cbbc..aa...",
+"...aa..cbbc..aa...",
+"..aaaaaaaaaaaaaa..",
+".aaaaaaaaaaaaaaaa.",
+"..................",
+"..................",
+".................."]},
+{"name": "gui/sprites/character/seal", "w": 30, "h": 30,
+ "pal": {"s": "#c9d3e3", "t": "#7e8aa0", "d": "#16213a", "k": "#2a8e9a", "c": "#5fe3e8", "l": "#c8faff", "e": "#0e1320", "w": "#ffffff"},
+ "rows": [
+".ssssssssssssssssssssssssssss.",
+"stddddddddddddddddddddddddddts",
+"sddkkkkkkkkkkkkkkkkkkkkkkkkdds",
+"sdkddddddddddddddddddddddddkds",
+"sdkddddddddddddddddddddddddkds",
+"sdkddddddddddddddddddddddddkds",
+"sdkdddcddddddddddddddddcdddkds",
+"sdkdddddddddddkkdddddddddddkds",
+"sdkddddddddddkcckddddddddddkds",
+"sdkddddddddddkcckddddddddddkds",
+"sdkdddddddddkclcckdddddddddkds",
+"sdkddddddddkcllccckddddddddkds",
+"sdkdddddddkcwlccccckdddddddkds",
+"sdkddddddkclcccccccckddddddkds",
+"sdkddddddkcccccccccckddddddkds",
+"sdkdddddkcccecccceccckdddddkds",
+"sdkdddddkcccecccceccckdddddkds",
+"sdkdddddkcccccccccccckdddddkds",
+"sdkdddddkcccccccccccckdddddkds",
+"sdkddddddkcccccccccckddddddkds",
+"sdkddddddkkcccccccckkddddddkds",
+"sdkdddddddkkkkkkkkkkdddddddkds",
+"sdkddddddddddddddddddddddddkds",
+"sdkdddcddddddddddddddddcdddkds",
+"sdkddddddddddddddddddddddddkds",
+"sdkddddddddddddddddddddddddkds",
+"sdkddddddddddddddddddddddddkds",
+"sddkkkkkkkkkkkkkkkkkkkkkkkkdds",
+"stddddddddddddddddddddddddddts",
+".ssssssssssssssssssssssssssss."]}
+]/*END*/;
+
+function paint(el, s, k) {
+  if (!el) return;
+  el.width = s.w * k;
+  el.height = s.h * k;
+  const ctx = el.getContext('2d');
+  ctx.clearRect(0, 0, el.width, el.height);
+  for (let y = 0; y < s.h; y++) {
+    const row = s.rows[y] || '';
+    for (let x = 0; x < s.w; x++) {
+      const c = s.pal[row[x]];
+      if (!c) continue;
+      ctx.fillStyle = c;
+      ctx.fillRect(x * k, y * k, k, k);
+    }
+  }
+}
+
+function sprite(name) {
+  return SPRITES.find((s) => s.name.split('/').pop() === name);
+}
+
+function mix(a, b, t) {
+  const p = (h, i) => parseInt(h.slice(1 + i * 2, 3 + i * 2), 16);
+  const c = [0, 1, 2].map((i) => Math.round(p(a, i) + (p(b, i) - p(a, i)) * t).toString(16).padStart(2, '0'));
+  return '#' + c.join('');
+}
+
+const LACQUER = '#0e1320';
+const PAGES = [
+  { id: 'soul', label: 'Soul', icon: 'icon_soul', accent: '#c2a6ff', href: 'Main.dc.html' },
+  { id: 'form', label: 'Form', icon: 'icon_form', accent: '#6fb6ff', href: 'Form.dc.html' },
+  { id: 'magicules', label: 'Magicules', icon: 'icon_magicules', accent: '#5fe3e8', href: 'Magicules.dc.html' },
+  { id: 'family', label: 'Family', icon: 'icon_family', accent: '#e8a0b8', href: 'Family.dc.html' },
+  { id: 'subordinates', label: 'Subordinates', icon: 'icon_subordinates', accent: '#f0b46a', href: 'Subordinates.dc.html' },
+  { id: 'membership', label: 'Membership', icon: 'icon_membership', accent: '#e8c46a', href: 'Membership.dc.html' }
+];
+
+class Component extends DCLogic {
+  renderVals() {
+    const page = this.props.page ?? 'soul';
+    const mode = this.props.mode ?? 'rail';
+    const base = 'display: flex; align-items: center; gap: 14px; height: 42px; box-sizing: border-box; padding: 0 10px; text-decoration: none; font-size: 16px; border-radius: 2px; ';
+    const pages = PAGES.filter((p) => p.id !== 'membership' || this.props.membership || page === 'membership').map((p) => {
+      const on = p.id === page;
+      return {
+        label: p.label,
+        href: p.href,
+        style: base + (on ? 'background: ' + mix(LACQUER, p.accent, 0.18) + '; border: 2px solid ' + mix(LACQUER, p.accent, 0.6) + '; color: #f2f6fc'
+                          : 'border: 2px solid #26324a; color: #c3ccdb'),
+        paint: (el) => paint(el, sprite(p.icon), 1)
+      };
+    });
+    return {
+      rail: mode === 'rail',
+      seal: mode === 'seal',
+      sheet: mode === 'sheet',
+      pages,
+      sealPaint: (el) => paint(el, sprite('seal'), 1),
+      sprites: SPRITES.map((s) => ({
+        label: s.name.replace('gui/sprites/', ''),
+        w: s.w, h: s.h, bigW: s.w * 8, bigH: s.h * 8,
+        big: (el) => paint(el, s, 8),
+        one: (el) => paint(el, s, 1)
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

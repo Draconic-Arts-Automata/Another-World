@@ -1,0 +1,373 @@
+{
+ "type": "tensura_anotherworld:hamlet",
+ "biomes": "#tensura_anotherworld:has_structure/hamlet_dwarf",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "race": "tensura_anotherworld:dwarf",
+ "centre": {
+  "key": {
+   "A": "minecraft:air",
+   "C": "minecraft:cobblestone",
+   "b": "minecraft:stone_brick_slab[type=bottom]",
+   "c": "minecraft:cobblestone_wall",
+   "w": "minecraft:water"
+  },
+  "layers": [
+   [
+    "CCCCC",
+    "CCCCC",
+    "CCwCC",
+    "CCCCC",
+    "CCCCC"
+   ],
+   [
+    "     ",
+    " CCC ",
+    " CAC ",
+    " CCC ",
+    "     "
+   ],
+   [
+    "     ",
+    " c c ",
+    "     ",
+    " c c ",
+    "     "
+   ],
+   [
+    "     ",
+    " c c ",
+    "     ",
+    " c c ",
+    "     "
+   ],
+   [
+    "     ",
+    " bbb ",
+    " bbb ",
+    " bbb ",
+    "     "
+   ]
+  ]
+ },
+ "houses": [
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "C": "minecraft:cobblestone",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:red_bed[part=foot,facing=north]",
+    "G": "minecraft:iron_bars",
+    "H": "minecraft:red_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:polished_deepslate",
+    "N": "minecraft:anvil[facing=north]",
+    "O": "minecraft:polished_andesite",
+    "P": "minecraft:stone_bricks",
+    "R": "minecraft:deepslate_tiles",
+    "T": "minecraft:lantern[hanging=true]",
+    "U": "minecraft:blast_furnace[facing=south]",
+    "Y": "minecraft:smoker[facing=south]",
+    "Z": "minecraft:campfire[lit=true]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+    "r": "minecraft:deepslate_tile_slab[type=bottom]"
+   },
+   "layers": [
+    [
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO"
+    ],
+    [
+     "LPPPPPPPL",
+     "PHAAAHUYP",
+     "PFAAAFAAP",
+     "PAASASAAP",
+     "PAAAsAANP",
+     "PBAAAAAKP",
+     "PAAAAAAAP",
+     "LPPPDPPPL"
+    ],
+    [
+     "LPPGPGPPL",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "GAAAAAAAG",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "LPPPdPPPL"
+    ],
+    [
+     "LPPPPPPPL",
+     "PAAAAAAAP",
+     "PAAATAAAP",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "PAAATAAAP",
+     "PAAAAAAAP",
+     "LPPPPPPPL"
+    ],
+    [
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR"
+    ],
+    [
+     "rrrrrrrrr",
+     "rRRRRRRCr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rrrrrrrrr"
+    ],
+    [
+     "         ",
+     "       C ",
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "       Z ",
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "C": "minecraft:cobblestone",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:red_bed[part=foot,facing=north]",
+    "G": "minecraft:iron_bars",
+    "H": "minecraft:red_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:polished_deepslate",
+    "N": "minecraft:anvil[facing=north]",
+    "O": "minecraft:polished_andesite",
+    "P": "minecraft:stone_bricks",
+    "R": "minecraft:deepslate_tiles",
+    "T": "minecraft:lantern[hanging=true]",
+    "U": "minecraft:blast_furnace[facing=south]",
+    "Y": "minecraft:smoker[facing=south]",
+    "Z": "minecraft:campfire[lit=true]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+    "r": "minecraft:deepslate_tile_slab[type=bottom]"
+   },
+   "layers": [
+    [
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO"
+    ],
+    [
+     "LPPPPPPPL",
+     "PHAAAHUYP",
+     "PFAAAFAAP",
+     "PAASASAAP",
+     "PAAAsAANP",
+     "PBAAAAAKP",
+     "PAAAAAAAP",
+     "LPPPDPPPL"
+    ],
+    [
+     "LPPGPGPPL",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "GAAAAAAAG",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "LPPPdPPPL"
+    ],
+    [
+     "LPPPPPPPL",
+     "PAAAAAAAP",
+     "PAAATAAAP",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "PAAATAAAP",
+     "PAAAAAAAP",
+     "LPPPPPPPL"
+    ],
+    [
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR"
+    ],
+    [
+     "rrrrrrrrr",
+     "rRRRRRRCr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rrrrrrrrr"
+    ],
+    [
+     "         ",
+     "       C ",
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "       Z ",
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:red_bed[part=foot,facing=north]",
+    "G": "minecraft:iron_bars",
+    "H": "minecraft:red_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:polished_deepslate",
+    "N": "minecraft:anvil[facing=north]",
+    "O": "minecraft:polished_andesite",
+    "P": "minecraft:stone_bricks",
+    "R": "minecraft:deepslate_tiles",
+    "T": "minecraft:lantern[hanging=true]",
+    "U": "minecraft:blast_furnace[facing=south]",
+    "Y": "minecraft:smoker[facing=south]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+    "r": "minecraft:deepslate_tile_slab[type=bottom]"
+   },
+   "layers": [
+    [
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO",
+     "OOOOOOOOO"
+    ],
+    [
+     "LPPPPPPPL",
+     "PHAHAHAHP",
+     "PFAFAFAFP",
+     "PAAAAAAAP",
+     "PAASASAAP",
+     "PAAsAsAAP",
+     "PUAAAAANP",
+     "PYAAAAAKP",
+     "PBAAAAABP",
+     "LPPPDPPPL"
+    ],
+    [
+     "LPPGPGPPL",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "GAAAAAAAG",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "GAAAAAAAG",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "LPPPdPPPL"
+    ],
+    [
+     "LPPPPPPPL",
+     "PAAAAAAAP",
+     "PAAATAAAP",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "PAAATAAAP",
+     "PAAAAAAAP",
+     "PAAAAAAAP",
+     "LPPPPPPPL"
+    ],
+    [
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR"
+    ],
+    [
+     "rrrrrrrrr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rRRRRRRRr",
+     "rrrrrrrrr"
+    ]
+   ]
+  }
+ ],
+ "count": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 3,
+  "max_inclusive": 5
+ },
+ "radius": 12,
+ "professions": [
+  "minecraft:armorer",
+  "minecraft:weaponsmith",
+  "minecraft:toolsmith",
+  "minecraft:mason"
+ ]
+}

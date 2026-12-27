@@ -1,0 +1,12 @@
+{
+ "criteria": {
+  "ultimate": {
+   "trigger": "tensura_anotherworld:ultimate",
+   "conditions": {
+    "skills": [
+     "true_hero"
+    ]
+   }
+  }
+ }
+}

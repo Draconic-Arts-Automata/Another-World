@@ -1,0 +1,8 @@
+{
+  "kind": "festival",
+  "every_days": 28,
+  "costs": [
+    {"tag": "c:foods", "count": 64} ],
+  "visitors": 8,
+  "gives": {"mood": 10, "mood_days": 3, "renown": 5},
+  "stalls": ["tensura_anotherworld:festival_cook"] }

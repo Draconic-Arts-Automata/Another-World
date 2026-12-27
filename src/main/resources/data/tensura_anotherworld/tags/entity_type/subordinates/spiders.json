@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tensura:black_spider",
+    "tensura:knight_spider",
+    "minecraft:spider",
+    "minecraft:cave_spider"
+  ]
+}

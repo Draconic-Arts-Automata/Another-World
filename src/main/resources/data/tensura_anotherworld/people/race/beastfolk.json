@@ -1,0 +1,63 @@
+{
+  "body": "tensura:beastfolk",
+  "skin_tones": [
+    "#F6D7C3",
+    "#F1C9A5",
+    "#E0AC69",
+    "#C68642",
+    "#8D5524"
+  ],
+  "hair_colors": [
+    "#1B1B1B",
+    "#3B2416",
+    "#6A4E2A",
+    "#A0703A",
+    "#D9B46A",
+    "#E8D27A",
+    "#B03A2E",
+    "#D7D7D7"
+  ],
+  "eye_colors": [
+    "#C9A227",
+    "#3A7D44",
+    "#5B3A1E",
+    "#2E5E9E"
+  ],
+  "animals": [
+    "wolf",
+    "fox",
+    "cat",
+    "tiger",
+    "rabbit",
+    "bear"
+  ],
+  "male_names": [
+    "Garreth",
+    "Volk",
+    "Fenrik",
+    "Sorin",
+    "Kaldr",
+    "Rauk",
+    "Torvin",
+    "Brann"
+  ],
+  "female_names": [
+    "Ylva",
+    "Saffi",
+    "Rena",
+    "Kira",
+    "Mio",
+    "Yena",
+    "Tasha",
+    "Lyra"
+  ],
+  "family_names": [
+    "Fang",
+    "Mane",
+    "Claw",
+    "Swift",
+    "Howl"
+  ],
+  "traveller": 3,
+  "beard": 0.15
+}

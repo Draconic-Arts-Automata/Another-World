@@ -1,0 +1,24 @@
+{
+ "values": [
+  "minecraft:netherite_sword",
+  "tensura:netherite_short_sword",
+  "tensura:netherite_long_sword",
+  "tensura:netherite_great_sword",
+  "tensura:netherite_katana",
+  "tensura:netherite_kodachi",
+  "tensura:netherite_tachi",
+  "tensura:netherite_odachi",
+  "tensura:netherite_spear",
+  "tensura:netherite_scythe",
+  "tensura:high_magisteel_sword",
+  "tensura:high_magisteel_short_sword",
+  "tensura:high_magisteel_long_sword",
+  "tensura:high_magisteel_great_sword",
+  "tensura:high_magisteel_katana",
+  "tensura:high_magisteel_kodachi",
+  "tensura:high_magisteel_tachi",
+  "tensura:high_magisteel_odachi",
+  "tensura:high_magisteel_spear",
+  "tensura:high_magisteel_scythe"
+ ]
+}

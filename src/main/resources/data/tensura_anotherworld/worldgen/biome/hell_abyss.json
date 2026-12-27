@@ -1,0 +1,88 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.4,
+  "downfall": 0.0,
+  "effects": {
+    "fog_color": 328200,
+    "sky_color": 328200,
+    "water_color": 1708080,
+    "water_fog_color": 328200,
+    "ambient_sound": "minecraft:ambient.basalt_deltas.loop",
+    "additions_sound": {
+      "sound": "minecraft:ambient.basalt_deltas.additions",
+      "tick_chance": 0.005
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.basalt_deltas.mood",
+      "tick_delay": 3000,
+      "block_search_extent": 7,
+      "offset": 2.5
+    },
+    "music": {
+      "sound": "minecraft:music.overworld.deep_dark",
+      "min_delay": 6000,
+      "max_delay": 16000,
+      "replace_current_music": false
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:ash"
+      },
+      "probability": 0.05
+    }
+  },
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/magic_ore"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "spawn_costs": {
+    "tensura:lesser_daemon": {
+      "charge": 3.0,
+      "energy_budget": 2.7
+    },
+    "tensura:greater_daemon": {
+      "charge": 7.5,
+      "energy_budget": 6.75
+    }
+  },
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": [],
+    "monster": [
+      {
+        "type": "tensura:lesser_daemon",
+        "weight": 27,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "tensura:greater_daemon",
+        "weight": 4,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ]
+  }
+}

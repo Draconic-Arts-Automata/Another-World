@@ -1,0 +1,11 @@
+{
+  "kind": "deliver",
+  "target": "tensura:low_quality_magic_crystal",
+  "count": 12,
+  "rank": "D",
+  "reward": {
+    "id": "tensura:silver_coin",
+    "count": 1
+  },
+  "renown": 1
+}

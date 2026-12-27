@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "STS",
+  "TCT",
+  "STS"
+ ],
+ "key": {
+  "S": {
+   "item": "tensura_anotherworld:spirit_stone"
+  },
+  "T": {
+   "item": "minecraft:sculk"
+  },
+  "C": {
+   "item": "tensura:element_core_empty"
+  }
+ },
+ "result": {
+  "id": "tensura_anotherworld:element_core_darkness",
+  "count": 1
+ }
+}

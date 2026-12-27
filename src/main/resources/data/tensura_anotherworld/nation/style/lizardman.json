@@ -1,0 +1,21 @@
+{ "replace": {
+    "minecraft:oak_planks": "minecraft:mangrove_planks",
+    "minecraft:spruce_planks": "minecraft:mangrove_planks",
+    "minecraft:birch_planks": "minecraft:mangrove_planks",
+    "minecraft:dark_oak_planks": "minecraft:bamboo_mosaic",
+    "minecraft:dark_oak_log": "minecraft:mangrove_log",
+    "minecraft:oak_log": "minecraft:mangrove_log",
+    "minecraft:stripped_oak_log": "minecraft:stripped_mangrove_log",
+    "minecraft:stripped_spruce_log": "minecraft:stripped_mangrove_log",
+    "minecraft:stripped_birch_log": "minecraft:stripped_mangrove_log",
+    "minecraft:stone_bricks": "minecraft:mud_bricks",
+    "minecraft:cobblestone": "minecraft:packed_mud",
+    "minecraft:chiseled_stone_bricks": "minecraft:mud_bricks",
+    "minecraft:oak_fence": "minecraft:mangrove_fence",
+    "minecraft:stone_brick_wall": "minecraft:mud_brick_wall",
+    "minecraft:oak_stairs": "minecraft:mangrove_stairs",
+    "minecraft:spruce_door": "minecraft:mangrove_door",
+    "minecraft:oak_door": "minecraft:mangrove_door",
+    "minecraft:birch_door": "minecraft:mangrove_door",
+    "minecraft:dark_oak_door": "minecraft:mangrove_door"
+} }

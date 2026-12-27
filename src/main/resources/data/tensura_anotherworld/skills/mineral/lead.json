@@ -1,0 +1,8 @@
+{
+  "order": 100,
+  "cost": 1,
+  "ores": [
+    { "stone": "alltheores:lead_ore", "deepslate": "alltheores:deepslate_lead_ore" },
+    { "stone": "mekanism:lead_ore", "deepslate": "mekanism:deepslate_lead_ore" }
+  ]
+}

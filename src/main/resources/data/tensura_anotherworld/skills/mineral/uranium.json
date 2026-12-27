@@ -1,0 +1,8 @@
+{
+  "order": 190,
+  "cost": 3,
+  "ores": [
+    { "stone": "alltheores:uranium_ore", "deepslate": "alltheores:deepslate_uranium_ore" },
+    { "stone": "mekanism:uranium_ore", "deepslate": "mekanism:deepslate_uranium_ore" }
+  ]
+}

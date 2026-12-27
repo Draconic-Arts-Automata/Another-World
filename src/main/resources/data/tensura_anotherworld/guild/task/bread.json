@@ -1,0 +1,11 @@
+{
+  "kind": "deliver",
+  "target": "minecraft:bread",
+  "count": 16,
+  "rank": "F",
+  "reward": {
+    "id": "tensura:bronze_coin",
+    "count": 6
+  },
+  "renown": 0.5
+}

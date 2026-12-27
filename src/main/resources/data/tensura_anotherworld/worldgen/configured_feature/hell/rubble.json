@@ -1,0 +1,22 @@
+{
+  "type": "tensura_anotherworld:hell_growth",
+  "config": {
+    "shape": "rubble",
+    "blocks": [
+      {
+        "Name": "tensura_anotherworld:fluted_column",
+        "Properties": {
+          "axis": "y"
+        }
+      },
+      {
+        "Name": "tensura_anotherworld:palace_stone"
+      }
+    ],
+    "min_height": 100,
+    "max_height": 170,
+    "min_width": 1,
+    "max_width": 3,
+    "lean": 0.2
+  }
+}

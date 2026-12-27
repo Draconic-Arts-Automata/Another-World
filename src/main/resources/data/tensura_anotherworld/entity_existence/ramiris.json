@@ -1,0 +1,8 @@
+{
+  "type": "tensura_anotherworld:ramiris",
+  "min_magicule": 2800,
+  "max_magicule": 2800,
+  "min_aura": 700,
+  "max_aura": 700,
+  "spiritualHealth": 100
+}

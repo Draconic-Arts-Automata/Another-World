@@ -1,0 +1,103 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.7,
+  "downfall": 0.7,
+  "effects": {
+    "fog_color": 805446,
+    "sky_color": 805446,
+    "water_color": 1866352,
+    "water_fog_color": 336929,
+    "ambient_sound": "minecraft:ambient.basalt_deltas.loop",
+    "additions_sound": {
+      "sound": "minecraft:ambient.warped_forest.additions",
+      "tick_chance": 0.01
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 3600,
+      "block_search_extent": 7,
+      "offset": 2.5
+    },
+    "music": {
+      "sound": "minecraft:music.nether.warped_forest",
+      "min_delay": 9000,
+      "max_delay": 19000,
+      "replace_current_music": false
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:warped_spore"
+      },
+      "probability": 0.02
+    }
+  },
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/thorn_towers",
+      "tensura_anotherworld:hell/thorn_arches"
+    ],
+    [],
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/magic_ore"
+    ],
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/thorns"
+    ],
+    []
+  ],
+  "spawn_costs": {
+    "tensura:lesser_daemon": {
+      "charge": 3.0,
+      "energy_budget": 2.55
+    },
+    "tensura:greater_daemon": {
+      "charge": 7.5,
+      "energy_budget": 6.375
+    },
+    "minecraft:cave_spider": {
+      "charge": 1.0,
+      "energy_budget": 0.85
+    }
+  },
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": [],
+    "monster": [
+      {
+        "type": "tensura:lesser_daemon",
+        "weight": 32,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "tensura:greater_daemon",
+        "weight": 4,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "minecraft:cave_spider",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ]
+  }
+}

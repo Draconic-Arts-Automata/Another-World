@@ -1,0 +1,180 @@
+{
+ "values": [
+  {
+   "id": "tensura:aqua_frog",
+   "required": false
+  },
+  {
+   "id": "tensura:armorsaurus",
+   "required": false
+  },
+  {
+   "id": "tensura:army_wasp",
+   "required": false
+  },
+  {
+   "id": "tensura:barghest",
+   "required": false
+  },
+  {
+   "id": "tensura:basilisk",
+   "required": false
+  },
+  {
+   "id": "tensura:beast_gnome",
+   "required": false
+  },
+  {
+   "id": "tensura:black_spider",
+   "required": false
+  },
+  {
+   "id": "tensura:blade_tiger",
+   "required": false
+  },
+  {
+   "id": "tensura:cattledeer",
+   "required": false
+  },
+  {
+   "id": "tensura:direwolf",
+   "required": false
+  },
+  {
+   "id": "tensura:dragon_peacock",
+   "required": false
+  },
+  {
+   "id": "tensura:evil_centipede",
+   "required": false
+  },
+  {
+   "id": "tensura:feathered_serpent",
+   "required": false
+  },
+  {
+   "id": "tensura:giant_ant",
+   "required": false
+  },
+  {
+   "id": "tensura:giant_bat",
+   "required": false
+  },
+  {
+   "id": "tensura:giant_bear",
+   "required": false
+  },
+  {
+   "id": "tensura:giant_cod",
+   "required": false
+  },
+  {
+   "id": "tensura:giant_salmon",
+   "required": false
+  },
+  {
+   "id": "tensura:goblin",
+   "required": false
+  },
+  {
+   "id": "tensura:hell_caterpillar",
+   "required": false
+  },
+  {
+   "id": "tensura:hell_moth",
+   "required": false
+  },
+  {
+   "id": "tensura:horned_bear",
+   "required": false
+  },
+  {
+   "id": "tensura:horned_rabbit",
+   "required": false
+  },
+  {
+   "id": "tensura:hound_dog",
+   "required": false
+  },
+  {
+   "id": "tensura:hover_lizard",
+   "required": false
+  },
+  {
+   "id": "tensura:knight_spider",
+   "required": false
+  },
+  {
+   "id": "tensura:landfish",
+   "required": false
+  },
+  {
+   "id": "tensura:leech_lizard",
+   "required": false
+  },
+  {
+   "id": "tensura:lizardman",
+   "required": false
+  },
+  {
+   "id": "tensura:megalodon",
+   "required": false
+  },
+  {
+   "id": "tensura:metal_slime",
+   "required": false
+  },
+  {
+   "id": "tensura:one_eyed_owl",
+   "required": false
+  },
+  {
+   "id": "tensura:orc",
+   "required": false
+  },
+  {
+   "id": "tensura:pegacorn",
+   "required": false
+  },
+  {
+   "id": "tensura:pegasus",
+   "required": false
+  },
+  {
+   "id": "tensura:phantaspore",
+   "required": false
+  },
+  {
+   "id": "tensura:salamander",
+   "required": false
+  },
+  {
+   "id": "tensura:skeleton",
+   "required": false
+  },
+  {
+   "id": "tensura:slime",
+   "required": false
+  },
+  {
+   "id": "tensura:spear_toro",
+   "required": false
+  },
+  {
+   "id": "tensura:tempest_serpent",
+   "required": false
+  },
+  {
+   "id": "tensura:unicorn",
+   "required": false
+  },
+  {
+   "id": "tensura:winged_cat",
+   "required": false
+  },
+  {
+   "id": "tensura:zombie",
+   "required": false
+  }
+ ]
+}

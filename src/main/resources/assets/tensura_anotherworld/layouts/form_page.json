@@ -1,0 +1,5 @@
+{
+  "_comment": "The Character screen's Form page (forms.client.FormTab): the body card and the shape card side by side (top.h tall), the shifts card under them. accent: the rail icon's colour, the pressed shape and the shift buttons. Doc 26.",
+  "accent": "#6FB6FF",
+  "top": { "h": 140 }
+}

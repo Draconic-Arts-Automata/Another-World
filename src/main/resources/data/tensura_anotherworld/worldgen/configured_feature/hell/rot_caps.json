@@ -1,0 +1,22 @@
+{
+  "type": "tensura_anotherworld:hell_growth",
+  "config": {
+    "shape": "cap",
+    "blocks": [
+      {
+        "Name": "tensura_anotherworld:thornroot",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    ],
+    "min_height": 8,
+    "max_height": 26,
+    "min_width": 4,
+    "max_width": 9,
+    "lean": 0.25,
+    "tip": {
+      "Name": "tensura_anotherworld:rot_cap"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+ "type": "tensura_anotherworld:spirit_world",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "tensura_anotherworld:spirit_world",
+  "biome_source": {
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "tensura_anotherworld:spirit_flame",
+     "parameters": {
+      "temperature": 0.55,
+      "humidity": 0.0,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "weirdness": 0.0,
+      "depth": 0.0,
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "tensura_anotherworld:spirit_water",
+     "parameters": {
+      "temperature": 0.343,
+      "humidity": 0.43,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "weirdness": 0.0,
+      "depth": 0.0,
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "tensura_anotherworld:spirit_wind",
+     "parameters": {
+      "temperature": -0.122,
+      "humidity": 0.536,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "weirdness": 0.0,
+      "depth": 0.0,
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "tensura_anotherworld:spirit_earth",
+     "parameters": {
+      "temperature": -0.496,
+      "humidity": 0.239,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "weirdness": 0.0,
+      "depth": 0.0,
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "tensura_anotherworld:spirit_space",
+     "parameters": {
+      "temperature": -0.496,
+      "humidity": -0.239,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "weirdness": 0.0,
+      "depth": 0.0,
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "tensura_anotherworld:spirit_light",
+     "parameters": {
+      "temperature": -0.122,
+      "humidity": -0.536,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "weirdness": 0.0,
+      "depth": 0.0,
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "tensura_anotherworld:spirit_darkness",
+     "parameters": {
+      "temperature": 0.343,
+      "humidity": -0.43,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "weirdness": 0.0,
+      "depth": 0.0,
+      "offset": 0.0
+     }
+    }
+   ]
+  }
+ }
+}

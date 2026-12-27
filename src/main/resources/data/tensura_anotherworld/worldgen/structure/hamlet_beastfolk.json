@@ -1,0 +1,340 @@
+{
+ "type": "tensura_anotherworld:hamlet",
+ "biomes": "#tensura_anotherworld:has_structure/hamlet_beastfolk",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "race": "tensura_anotherworld:beastfolk",
+ "centre": {
+  "key": {
+   "C": "minecraft:cobblestone",
+   "Z": "minecraft:campfire[lit=true]",
+   "e": "minecraft:stripped_spruce_log[axis=z]",
+   "h": "minecraft:hay_block[axis=y]",
+   "l": "minecraft:stripped_spruce_log[axis=x]"
+  },
+  "layers": [
+   [
+    "CCCCCCC",
+    "CCCCCCC",
+    "CCCCCCC",
+    "CCCCCCC",
+    "CCCCCCC",
+    "CCCCCCC",
+    "CCCCCCC"
+   ],
+   [
+    "h     h",
+    "  lll  ",
+    " e   e ",
+    " e Z e ",
+    " e   e ",
+    "  lll  ",
+    "h     h"
+   ]
+  ]
+ },
+ "houses": [
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:brown_bed[part=foot,facing=north]",
+    "G": "minecraft:spruce_fence",
+    "H": "minecraft:brown_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:spruce_log[axis=y]",
+    "P": "minecraft:spruce_planks",
+    "R": "minecraft:hay_block[axis=y]",
+    "T": "minecraft:lantern[hanging=true]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+    "u": "minecraft:brown_carpet"
+   },
+   "layers": [
+    [
+     "         ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     "         "
+    ],
+    [
+     "         ",
+     " LPPPPPL ",
+     " PHAAAHP ",
+     " PFAuAFP ",
+     " PASuSAP ",
+     " PAusuAP ",
+     " PBAuAKP ",
+     " LPPDPPL ",
+     "         "
+    ],
+    [
+     "         ",
+     " LPGPGPL ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " GAAAAAG ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " LPPdPPL ",
+     "         "
+    ],
+    [
+     "RRRRRRRRR",
+     "RLPPPPPLR",
+     "RPAAAAAPR",
+     "RPAAAAAPR",
+     "RPAATAAPR",
+     "RPAAAAAPR",
+     "RPAAAAAPR",
+     "RLPPPPPLR",
+     "RRRRRRRRR"
+    ],
+    [
+     "         ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "   RRR   ",
+     "   RRR   ",
+     "   RRR   ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:brown_bed[part=foot,facing=north]",
+    "G": "minecraft:spruce_fence",
+    "H": "minecraft:brown_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:spruce_log[axis=y]",
+    "P": "minecraft:spruce_planks",
+    "R": "minecraft:hay_block[axis=y]",
+    "T": "minecraft:lantern[hanging=true]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+    "u": "minecraft:brown_carpet"
+   },
+   "layers": [
+    [
+     "         ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     "         "
+    ],
+    [
+     "         ",
+     " LPPPPPL ",
+     " PHAAAHP ",
+     " PFAuAFP ",
+     " PASuSAP ",
+     " PAusuAP ",
+     " PBAuAKP ",
+     " LPPDPPL ",
+     "         "
+    ],
+    [
+     "         ",
+     " LPGPGPL ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " GAAAAAG ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " LPPdPPL ",
+     "         "
+    ],
+    [
+     "RRRRRRRRR",
+     "RLPPPPPLR",
+     "RPAAAAAPR",
+     "RPAAAAAPR",
+     "RPAATAAPR",
+     "RPAAAAAPR",
+     "RPAAAAAPR",
+     "RLPPPPPLR",
+     "RRRRRRRRR"
+    ],
+    [
+     "         ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "   RRR   ",
+     "   RRR   ",
+     "   RRR   ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:brown_bed[part=foot,facing=north]",
+    "G": "minecraft:spruce_fence",
+    "H": "minecraft:brown_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:spruce_log[axis=y]",
+    "P": "minecraft:spruce_planks",
+    "R": "minecraft:hay_block[axis=y]",
+    "T": "minecraft:lantern[hanging=true]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+    "y": "minecraft:yellow_carpet"
+   },
+   "layers": [
+    [
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP "
+    ],
+    [
+     " LPPPPPL ",
+     " PHAAAHP ",
+     " PFAyAFP ",
+     " PAyyyAP ",
+     " PHSySAP ",
+     " PFysyAP ",
+     " PAAsAAP ",
+     " PBAAAKP ",
+     " LPPDPPL "
+    ],
+    [
+     " LPGPGPL ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " GAAAAAG ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " GAAAAAG ",
+     " PAAAAAP ",
+     " LPPdPPL "
+    ],
+    [
+     "RLPPPPPLR",
+     "RPAAAAAPR",
+     "RPAATAAPR",
+     "RPAAAAAPR",
+     "RPAAAAAPR",
+     "RPAAAAAPR",
+     "RPAATAAPR",
+     "RPAAAAAPR",
+     "RLPPPPPLR"
+    ],
+    [
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR "
+    ],
+    [
+     "         ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "   RRR   ",
+     "   RRR   ",
+     "   RRR   ",
+     "   RRR   ",
+     "   RRR   ",
+     "         ",
+     "         "
+    ]
+   ]
+  }
+ ],
+ "count": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 3,
+  "max_inclusive": 6
+ },
+ "radius": 12,
+ "professions": [
+  "minecraft:farmer",
+  "minecraft:butcher",
+  "minecraft:leatherworker",
+  "minecraft:shepherd",
+  "minecraft:fisherman"
+ ]
+}

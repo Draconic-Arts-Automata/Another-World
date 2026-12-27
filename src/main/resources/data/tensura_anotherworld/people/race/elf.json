@@ -1,0 +1,48 @@
+{
+  "body": "tensura:elf",
+  "skin_tones": [
+    "#F6E3D3",
+    "#F1D2BB",
+    "#E7C3A3"
+  ],
+  "hair_colors": [
+    "#F2E6A0",
+    "#E8D27A",
+    "#D7D7D7",
+    "#8FB36A",
+    "#C9A0DC"
+  ],
+  "eye_colors": [
+    "#3A7D44",
+    "#5CB8B2",
+    "#7FA6D9"
+  ],
+  "male_names": [
+    "Aelir",
+    "Thalion",
+    "Erevan",
+    "Faelar",
+    "Ilyndor",
+    "Soveliss",
+    "Aerendil",
+    "Galinndan"
+  ],
+  "female_names": [
+    "Aerith",
+    "Elaria",
+    "Lianne",
+    "Sylwen",
+    "Naivara",
+    "Thessa",
+    "Ielenia",
+    "Quelenna"
+  ],
+  "family_names": [
+    "Amakiir",
+    "Galanodel",
+    "Liadon",
+    "Siannodel",
+    "Xiloscient"
+  ],
+  "traveller": 2
+}

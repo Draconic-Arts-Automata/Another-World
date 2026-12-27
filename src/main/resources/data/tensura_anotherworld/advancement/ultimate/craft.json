@@ -1,0 +1,20 @@
+{
+ "criteria": {
+  "ultimate": {
+   "trigger": "tensura_anotherworld:ultimate",
+   "conditions": {
+    "skills": [
+     "mood_maker",
+     "world_map",
+     "multiple_weapons",
+     "orpheus",
+     "faust",
+     "agastya",
+     "azi_dahaka",
+     "fortuna",
+     "yog_sothoth"
+    ]
+   }
+  }
+ }
+}

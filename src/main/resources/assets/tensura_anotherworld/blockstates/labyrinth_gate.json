@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "way=in": {
+   "model": "tensura_anotherworld:block/labyrinth_gate"
+  },
+  "way=out": {
+   "model": "tensura_anotherworld:block/labyrinth_out"
+  },
+  "way=down": {
+   "model": "tensura_anotherworld:block/labyrinth_down"
+  }
+ }
+}

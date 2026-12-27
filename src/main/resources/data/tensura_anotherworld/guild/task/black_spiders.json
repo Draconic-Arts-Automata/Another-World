@@ -1,0 +1,11 @@
+{
+  "kind": "kill",
+  "target": "tensura:black_spider",
+  "count": 4,
+  "rank": "D",
+  "reward": {
+    "id": "tensura:silver_coin",
+    "count": 1
+  },
+  "renown": 1
+}

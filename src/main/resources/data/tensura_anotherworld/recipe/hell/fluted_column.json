@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": {
+      "item": "tensura_anotherworld:palace_stone"
+    }
+  },
+  "result": {
+    "id": "tensura_anotherworld:fluted_column",
+    "count": 2
+  }
+}

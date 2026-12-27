@@ -1,0 +1,23 @@
+{ "replace": {
+    "minecraft:oak_planks": "minecraft:spruce_planks",
+    "minecraft:birch_planks": "minecraft:spruce_planks",
+    "minecraft:spruce_planks": "minecraft:hay_block",
+    "minecraft:dark_oak_planks": "minecraft:hay_block",
+    "minecraft:oak_log": "minecraft:spruce_log",
+    "minecraft:dark_oak_log": "minecraft:spruce_log",
+    "minecraft:stripped_oak_log": "minecraft:stripped_spruce_log",
+    "minecraft:stripped_birch_log": "minecraft:stripped_spruce_log",
+    "minecraft:mossy_cobblestone": "minecraft:cobblestone",
+    "minecraft:cobbled_deepslate": "minecraft:cobblestone",
+    "minecraft:stone_bricks": "minecraft:packed_mud",
+    "minecraft:mossy_stone_bricks": "minecraft:packed_mud",
+    "minecraft:chiseled_stone_bricks": "minecraft:packed_mud",
+    "minecraft:deepslate_bricks": "minecraft:packed_mud",
+    "minecraft:deepslate_tiles": "minecraft:hay_block",
+    "minecraft:bricks": "minecraft:packed_mud",
+    "minecraft:oak_fence": "minecraft:spruce_fence",
+    "minecraft:oak_stairs": "minecraft:spruce_stairs",
+    "minecraft:oak_door": "minecraft:spruce_door",
+    "minecraft:birch_door": "minecraft:spruce_door",
+    "minecraft:dark_oak_door": "minecraft:spruce_door"
+} }

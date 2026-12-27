@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "tensura_anotherworld:block/rot_cap",
+        "y": 0
+      },
+      {
+        "model": "tensura_anotherworld:block/rot_cap",
+        "y": 90
+      },
+      {
+        "model": "tensura_anotherworld:block/rot_cap",
+        "y": 180
+      },
+      {
+        "model": "tensura_anotherworld:block/rot_cap",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "kill",
+  "target": "tensura:armorsaurus",
+  "count": 3,
+  "rank": "B",
+  "reward": {
+    "id": "tensura:silver_coin",
+    "count": 8
+  },
+  "renown": 2
+}

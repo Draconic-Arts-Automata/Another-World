@@ -1,0 +1,112 @@
+{
+ "kind": "contest",
+ "hours": [
+  2,
+  15
+ ],
+ "notice_days": 1,
+ "rest_days": 7,
+ "every_days": 28,
+ "costs": [
+  {
+   "item": "minecraft:glass_bottle",
+   "count": 16
+  }
+ ],
+ "visitors": 6,
+ "gives": {
+  "mood": 5,
+  "mood_days": 2,
+  "renown": 3
+ },
+ "stalls": [
+  "tensura_anotherworld:elf_herbalist"
+ ],
+ "sign_up": {
+  "from": [
+   "player"
+  ],
+  "least": 1,
+  "most": 12,
+  "team": [
+   1,
+   1
+  ]
+ },
+ "prizes": [
+  {
+   "place": 1,
+   "items": [
+    {
+     "item": "tensura:silver_coin",
+     "count": 4
+    }
+   ],
+   "renown": 2
+  },
+  {
+   "place": 2,
+   "items": [
+    {
+     "item": "tensura:silver_coin",
+     "count": 2
+    }
+   ],
+   "renown": 1
+  },
+  {
+   "place": 3,
+   "items": [
+    {
+     "item": "tensura:bronze_coin",
+     "count": 40
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "minutes": 10,
+  "reach": 48,
+  "best": 3,
+  "fill": 6,
+  "level": [
+   0.25,
+   0.8
+  ],
+  "themes": [
+   {
+    "id": "tensura_anotherworld:draughts",
+    "jobs": [
+     "healer",
+     "scholar"
+    ],
+    "pieces": [
+     {
+      "item": "tensura:low_potion",
+      "points": 5
+     },
+     {
+      "item": "tensura:high_potion",
+      "points": 11
+     },
+     {
+      "item": "tensura:full_potion",
+      "points": 20
+     },
+     {
+      "item": "tensura:low_arcane_potion",
+      "points": 5
+     },
+     {
+      "item": "tensura:medium_arcane_potion",
+      "points": 11
+     },
+     {
+      "item": "tensura:high_arcane_potion",
+      "points": 18
+     }
+    ]
+   }
+  ]
+ }
+}

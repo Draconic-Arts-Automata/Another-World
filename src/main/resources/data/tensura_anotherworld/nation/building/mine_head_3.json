@@ -1,0 +1,91 @@
+{
+    "zone":  "mine",
+    "job":  "miner",
+    "workers":  4,
+    "beds":  8,
+    "tier":  3,
+    "key":  {
+                "F":  "minecraft:deepslate_tiles",
+                "P":  "minecraft:cobbled_deepslate",
+                "L":  "minecraft:deepslate_bricks",
+                "R":  "minecraft:dark_oak_planks",
+                "G":  "minecraft:glass_pane",
+                "T":  "minecraft:lantern",
+                "A":  "minecraft:air",
+                "D":  "minecraft:dark_oak_door[half=lower,facing=south,hinge=left]",
+                "E":  "minecraft:dark_oak_door[half=lower,facing=south,hinge=right]",
+                "d":  "minecraft:dark_oak_door[half=upper,facing=south,hinge=left]",
+                "e":  "minecraft:dark_oak_door[half=upper,facing=south,hinge=right]",
+                "h":  "minecraft:black_bed[part=head,facing=north]",
+                "f":  "minecraft:black_bed[part=foot,facing=north]",
+                "X":  "minecraft:barrel[facing=up]"
+            },
+    "layers":  [
+                   [
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PhAhAhAhP",
+                       "PfAfAfAfP",
+                       "PAAAAAAAP",
+                       "PhAhAhAhP",
+                       "PfAfAfAfP",
+                       "PAAAAAAAP",
+                       "PXAAAAATP",
+                       "LPPPDEPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPdePPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPPPPPL"
+                   ],
+                   [
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR"
+                   ]
+               ]
+}

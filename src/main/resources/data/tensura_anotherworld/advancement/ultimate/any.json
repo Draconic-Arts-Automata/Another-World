@@ -1,0 +1,8 @@
+{
+ "criteria": {
+  "ultimate": {
+   "trigger": "tensura_anotherworld:ultimate",
+   "conditions": {}
+  }
+ }
+}

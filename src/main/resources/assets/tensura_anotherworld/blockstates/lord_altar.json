@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "element=flame": {
+   "model": "tensura_anotherworld:block/lord_altar"
+  },
+  "element=water": {
+   "model": "tensura_anotherworld:block/lord_altar"
+  },
+  "element=wind": {
+   "model": "tensura_anotherworld:block/lord_altar"
+  },
+  "element=earth": {
+   "model": "tensura_anotherworld:block/lord_altar"
+  },
+  "element=space": {
+   "model": "tensura_anotherworld:block/lord_altar"
+  },
+  "element=light": {
+   "model": "tensura_anotherworld:block/lord_altar"
+  },
+  "element=darkness": {
+   "model": "tensura_anotherworld:block/lord_altar"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "tensura_anotherworld:hell/broken_throne",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 18,
+    "separation": 7,
+    "salt": 91100319
+  }
+}

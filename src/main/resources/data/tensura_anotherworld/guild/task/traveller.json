@@ -1,0 +1,13 @@
+{
+  "kind": "escort",
+  "target": "nations:person",
+  "count": 1,
+  "rank": "E",
+  "reward": {
+    "id": "tensura:bronze_coin",
+    "count": 24
+  },
+  "renown": 0.75,
+  "foe": "minecraft:zombie",
+  "foes": 2
+}

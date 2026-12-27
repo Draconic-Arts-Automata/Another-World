@@ -1,0 +1,48 @@
+{
+ "offers": [
+  {
+   "price": {
+    "item": "minecraft:sunflower",
+    "count": 12
+   },
+   "ware": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "uses": 8
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "ware": {
+    "item": "minecraft:glowstone",
+    "count": 4
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "ware": {
+    "item": "minecraft:end_rod",
+    "count": 4
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 3
+   },
+   "ware": {
+    "item": "minecraft:golden_apple",
+    "count": 1
+   },
+   "uses": 4
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "_comment": "The Character screen's Subordinates page (subordinates.client.SubordinatesTab): the orders card (orders.h tall) over the table. table: a row's height, the name and race columns' widths, where the EP column ends and the preset chip starts (from the card's padding), Tell / Open's width. accent: the rail icon's colour, Broadcast and the preset chips. Doc 26.",
+  "accent": "#F0B46A",
+  "orders": { "h": 34 },
+  "table": { "row_h": 20, "name_w": 96, "race_w": 104, "ep_right": 270, "preset_x": 280, "button_w": 38 }
+}

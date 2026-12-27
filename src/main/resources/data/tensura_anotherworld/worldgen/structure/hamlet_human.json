@@ -1,0 +1,447 @@
+{
+ "type": "tensura_anotherworld:hamlet",
+ "biomes": "#tensura_anotherworld:has_structure/hamlet_human",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "race": "tensura_anotherworld:human",
+ "centre": {
+  "key": {
+   "A": "minecraft:air",
+   "B": "minecraft:barrel[facing=up]",
+   "C": "minecraft:stone_bricks",
+   "f": "minecraft:oak_fence",
+   "g": "minecraft:gravel",
+   "h": "minecraft:hay_block[axis=y]",
+   "r": "minecraft:brick_slab[type=bottom]",
+   "w": "minecraft:water"
+  },
+  "layers": [
+   [
+    "ggggggg",
+    "gCCCCCg",
+    "gCCCCCg",
+    "gCCwCCg",
+    "gCCCCCg",
+    "gCCCCCg",
+    "ggggggg"
+   ],
+   [
+    "h     h",
+    "       ",
+    "  CCC  ",
+    "  CAC  ",
+    "  CCC  ",
+    "       ",
+    "h     B"
+   ],
+   [
+    "       ",
+    "       ",
+    "  f f  ",
+    "       ",
+    "  f f  ",
+    "       ",
+    "       "
+   ],
+   [
+    "       ",
+    "       ",
+    "  f f  ",
+    "       ",
+    "  f f  ",
+    "       ",
+    "       "
+   ],
+   [
+    "       ",
+    "       ",
+    "  rrr  ",
+    "  rrr  ",
+    "  rrr  ",
+    "       ",
+    "       "
+   ]
+  ]
+ },
+ "houses": [
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "C": "minecraft:stone_bricks",
+    "D": "minecraft:oak_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:blue_bed[part=foot,facing=north]",
+    "G": "minecraft:glass_pane",
+    "H": "minecraft:blue_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:oak_log[axis=y]",
+    "P": "minecraft:oak_planks",
+    "T": "minecraft:lantern[hanging=true]",
+    "W": "minecraft:white_terracotta",
+    "^": "minecraft:brick_stairs[facing=north,half=bottom,shape=straight]",
+    "d": "minecraft:oak_door[half=upper,facing=south,hinge=left]",
+    "k": "minecraft:bookshelf",
+    "l": "minecraft:stripped_oak_log[axis=x]",
+    "r": "minecraft:brick_slab[type=bottom]",
+    "v": "minecraft:brick_stairs[facing=south,half=bottom,shape=straight]"
+   },
+   "layers": [
+    [
+     "         ",
+     " CCCCCCC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CCCCCCC ",
+     "         "
+    ],
+    [
+     "         ",
+     " LCCCCCL ",
+     " CHAkAHC ",
+     " CFAAAFC ",
+     " CASASAC ",
+     " CAAsAAC ",
+     " CBAAAKC ",
+     " LCCDCCL ",
+     "         "
+    ],
+    [
+     "         ",
+     " LWGWGWL ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " GAAAAAG ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " LGWdWGL ",
+     "         "
+    ],
+    [
+     "vvvvvvvvv",
+     " LWWWWWL ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAATAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " LWWWWWL ",
+     "^^^^^^^^^"
+    ],
+    [
+     "         ",
+     "vvvvvvvvv",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WlllllW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     "^^^^^^^^^",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "vvvvvvvvv",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     "^^^^^^^^^",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "vvvvvvvvv",
+     " WAAAAAW ",
+     "^^^^^^^^^",
+     "         ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "rrrrrrrrr",
+     "         ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "C": "minecraft:stone_bricks",
+    "D": "minecraft:oak_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:blue_bed[part=foot,facing=north]",
+    "G": "minecraft:glass_pane",
+    "H": "minecraft:blue_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:oak_log[axis=y]",
+    "P": "minecraft:oak_planks",
+    "T": "minecraft:lantern[hanging=true]",
+    "W": "minecraft:white_terracotta",
+    "^": "minecraft:brick_stairs[facing=north,half=bottom,shape=straight]",
+    "d": "minecraft:oak_door[half=upper,facing=south,hinge=left]",
+    "k": "minecraft:bookshelf",
+    "l": "minecraft:stripped_oak_log[axis=x]",
+    "r": "minecraft:brick_slab[type=bottom]",
+    "v": "minecraft:brick_stairs[facing=south,half=bottom,shape=straight]"
+   },
+   "layers": [
+    [
+     "         ",
+     " CCCCCCC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CCCCCCC ",
+     "         "
+    ],
+    [
+     "         ",
+     " LCCCCCL ",
+     " CHAkAHC ",
+     " CFAAAFC ",
+     " CASASAC ",
+     " CAAsAAC ",
+     " CBAAAKC ",
+     " LCCDCCL ",
+     "         "
+    ],
+    [
+     "         ",
+     " LWGWGWL ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " GAAAAAG ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " LGWdWGL ",
+     "         "
+    ],
+    [
+     "vvvvvvvvv",
+     " LWWWWWL ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAATAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " LWWWWWL ",
+     "^^^^^^^^^"
+    ],
+    [
+     "         ",
+     "vvvvvvvvv",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WlllllW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     "^^^^^^^^^",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "vvvvvvvvv",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     "^^^^^^^^^",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "vvvvvvvvv",
+     " WAAAAAW ",
+     "^^^^^^^^^",
+     "         ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "rrrrrrrrr",
+     "         ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "C": "minecraft:stone_bricks",
+    "D": "minecraft:oak_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:blue_bed[part=foot,facing=north]",
+    "G": "minecraft:glass_pane",
+    "H": "minecraft:blue_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:oak_log[axis=y]",
+    "P": "minecraft:oak_planks",
+    "T": "minecraft:lantern[hanging=true]",
+    "W": "minecraft:white_terracotta",
+    "Y": "minecraft:furnace[facing=south]",
+    "^": "minecraft:brick_stairs[facing=north,half=bottom,shape=straight]",
+    "d": "minecraft:oak_door[half=upper,facing=south,hinge=left]",
+    "l": "minecraft:stripped_oak_log[axis=x]",
+    "r": "minecraft:brick_slab[type=bottom]",
+    "v": "minecraft:brick_stairs[facing=south,half=bottom,shape=straight]"
+   },
+   "layers": [
+    [
+     "         ",
+     " CCCCCCC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CPPPPPC ",
+     " CCCCCCC ",
+     "         "
+    ],
+    [
+     "         ",
+     " LCCCCCL ",
+     " CHAYAHC ",
+     " CFAAAFC ",
+     " CASASAC ",
+     " CHAsAHC ",
+     " CFAAAFC ",
+     " CAAsAAC ",
+     " CBAAAKC ",
+     " LCCDCCL ",
+     "         "
+    ],
+    [
+     "         ",
+     " LWWWWWL ",
+     " WAAAAAW ",
+     " GAAAAAG ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " GAAAAAG ",
+     " WAAAAAW ",
+     " LGWdWGL ",
+     "         "
+    ],
+    [
+     "vvvvvvvvv",
+     " LWWWWWL ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAATAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " LWWWWWL ",
+     "^^^^^^^^^"
+    ],
+    [
+     "         ",
+     "vvvvvvvvv",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WlllllW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     "^^^^^^^^^",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "vvvvvvvvv",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     "^^^^^^^^^",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "vvvvvvvvv",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     " WAAAAAW ",
+     "^^^^^^^^^",
+     "         ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "vvvvvvvvv",
+     " WAAAAAW ",
+     "^^^^^^^^^",
+     "         ",
+     "         ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "rrrrrrrrr",
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  }
+ ],
+ "count": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 3,
+  "max_inclusive": 6
+ },
+ "radius": 13,
+ "professions": [
+  "minecraft:farmer",
+  "minecraft:librarian",
+  "minecraft:mason",
+  "minecraft:shepherd",
+  "minecraft:toolsmith"
+ ]
+}

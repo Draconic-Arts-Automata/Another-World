@@ -1,0 +1,15 @@
+{
+  "kind": "merchant",
+  "entity": "nations:person",
+  "weight": 3,
+  "stay_days": [1, 2],
+  "pays": [
+    {"item": "tensura:bronze_coin", "count": [1, 6]} ],
+  "sells": [
+    {"item": "minecraft:candle", "count": 8, "price": {"item": "tensura:bronze_coin", "count": 4}, "stock": 4},
+    {"item": "minecraft:book", "count": 2, "price": {"item": "tensura:bronze_coin", "count": 5}, "stock": 4},
+    {"item": "minecraft:white_wool", "count": 8, "price": {"item": "tensura:bronze_coin", "count": 4}, "stock": 4},
+    {"item": "minecraft:name_tag", "count": 1, "price": {"item": "tensura:silver_coin", "count": 1}, "stock": 1} ],
+  "buys": [
+    {"item": "minecraft:wheat", "count": 16, "price": {"item": "tensura:bronze_coin", "count": 4}, "stock": 6},
+    {"item": "minecraft:oak_log", "count": 16, "price": {"item": "tensura:bronze_coin", "count": 4}, "stock": 6} ] }

@@ -1,0 +1,11 @@
+{
+  "kind": "kill",
+  "target": "minecraft:spider",
+  "count": 6,
+  "rank": "F",
+  "reward": {
+    "id": "tensura:bronze_coin",
+    "count": 8
+  },
+  "renown": 0.5
+}

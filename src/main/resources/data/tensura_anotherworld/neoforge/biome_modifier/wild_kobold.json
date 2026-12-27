@@ -1,0 +1,10 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#tensura_anotherworld:has_wild_kobold",
+ "spawners": {
+  "type": "tensura_anotherworld:wild_kobold",
+  "weight": 3,
+  "minCount": 2,
+  "maxCount": 4
+ }
+}

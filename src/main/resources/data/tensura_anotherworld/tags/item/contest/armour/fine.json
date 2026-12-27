@@ -1,0 +1,12 @@
+{
+ "values": [
+  "minecraft:diamond_helmet",
+  "minecraft:diamond_chestplate",
+  "minecraft:diamond_leggings",
+  "minecraft:diamond_boots",
+  "tensura:low_magisteel_helmet",
+  "tensura:low_magisteel_chestplate",
+  "tensura:low_magisteel_leggings",
+  "tensura:low_magisteel_boots"
+ ]
+}

@@ -1,0 +1,1 @@
+{ "type": "tensura_anotherworld:infusion", "input": { "item": "tensura:magic_ore_block" }, "result": { "id": "tensura_anotherworld:magisteel_ore" }, "min_density": 40000, "time": 4800 }

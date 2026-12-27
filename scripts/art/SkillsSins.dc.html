@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ultimate skills: the Sins</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#d8b4ff}a:hover{color:#efdcff}
+</style>
+</helmet>
+<div style="width: 1400px; box-sizing: border-box; padding: 48px; background: #1b1a22; color: #e6e2d6; font-family: 'Segoe UI', system-ui, sans-serif; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h1 style="margin: 0; font-size: 40px; font-weight: 600; letter-spacing: 0.5px">Ultimate skills: the Sins</h1>
+<p style="margin: 0; font-size: 15px; color: #b9b4a6">The seven lords of the deadly sins, on crimson: Pride's fallen wings and crown, Wrath's burning horned skull, Envy's sea serpent, Greed's clutched coin over its hoard, Lust's heart half life and half death, Sloth's puppet strings, Gluttony's winged maw. Every icon: Tensura's 32x32 skill-icon frame (2px, rounded corners) in the ultimate colours, cream and violet with gold corner studs, a banded backdrop and one emblem outlined dark. Each card: 6x, then 1x and 2x on a slot.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px">
+<sc-for list="{{sprites}}" as="s" hint-placeholder-count="6">
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 12px; background: #24232e; border-radius: 6px">
+<canvas ref="{{s.big}}" style="width: 192px; height: 192px; image-rendering: pixelated; background: #2e2d3a; align-self: center"></canvas>
+<div style="display: flex; gap: 10px; align-items: center; justify-content: center">
+<div style="width: 40px; height: 40px; background: #8b8b8b; border: 2px solid #373737; border-right-color: #ffffff; border-bottom-color: #ffffff; display: flex; align-items: center; justify-content: center; box-sizing: border-box"><canvas ref="{{s.one}}" style="width: 32px; height: 32px; image-rendering: pixelated"></canvas></div>
+<div style="width: 72px; height: 72px; background: #8b8b8b; border: 2px solid #373737; border-right-color: #ffffff; border-bottom-color: #ffffff; display: flex; align-items: center; justify-content: center; box-sizing: border-box"><canvas ref="{{s.two}}" style="width: 64px; height: 64px; image-rendering: pixelated"></canvas></div>
+</div>
+<div style="font-size: 13px; color: #d8d3c4; text-align: center; word-break: break-all">{{s.label}}</div>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1400,"height":866}}'>
+const SPRITES = /*SPRITES*/[
+{"name": "skill/lucifer", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "0": "#6a1426", "1": "#4c0e1c", "2": "#320812", "3": "#1c040a", "k": "#160c1a", "w": "#ffffff", "l": "#dcd6e8", "m": "#9c92b0", "d": "#5a5070", "y": "#fff07a", "Y": "#f2b830", "O": "#a8640e", "r": "#ff6a5a", "R": "#d0202e"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222222222222223333VW",
+"WV3332222222211111122222222333VW",
+"WV3322222211k11k11k11122222233VW",
+"WV332222211kykkykkyk1112222233VW",
+"WV322222111kyykykyyk1111222223VW",
+"WV222k21111kYyyYyyYk11111k2222VW",
+"WV22kdk1111kYrYYYrYk1111kdk222VW",
+"WV22kddk1110kOOOOOk0011kddk222VW",
+"WV22kmddk1000kkkkk0000kddmk222VW",
+"WV22klmddk00000k00000kddmlk222VW",
+"WV222klmddk000kRk000kddmlk1222VW",
+"WV22kdlmmddk0kRrRk0kddmmldk222VW",
+"WV222kdllmddkkRwRkkddmlldk1222VW",
+"WV2221kdlmmddkRrRkddmmldk11222VW",
+"WV222kddllmmddkRkddmmllddk1222VW",
+"WV2222kddlllmddkddmlllddk12222VW",
+"WV22221kdddllmdddmlldddk112222VW",
+"WV222211kdddlmmdmmldddk1112222VW",
+"WV2222211kkdddmdmdddkk11122222VW",
+"WV322222111kkdddddkk1111222223VW",
+"WV33222221111kkkkk111112222233VW",
+"WV3322222211111111111122222233VW",
+"WV3332222222211111122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/satanael", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "0": "#6a1426", "1": "#4c0e1c", "2": "#320812", "3": "#1c040a", "k": "#160c1a", "z": "#05030a", "w": "#ffffff", "l": "#dcd6e8", "m": "#9c92b0", "y": "#fff07a", "r": "#ff6a5a", "R": "#d0202e", "o": "#ff9c3a"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222222222222223333VW",
+"WV333k2222222111111222222k2333VW",
+"WV33kok22211111111111122kok233VW",
+"WV33klok2111111k1111111kolk233VW",
+"WV322klk111111kok111111klk2223VW",
+"WV222klmk1111koyok0111kmlk2222VW",
+"WV2222klmk11koyyyok01kmlk12222VW",
+"WV2222klmmkkRooyooRkkmmlk12222VW",
+"WV22221klmlllllllllllmlk112222VW",
+"WV222111klwwwwwwwwwwwlk1111222VW",
+"WV22211klwwwwwwwwwwwwwlk111222VW",
+"WV22211klwwzzzwwwzzzwwlk111222VW",
+"WV22211klwzRrzzwzzrRzwlk111222VW",
+"WV22211klwzrRzzwzzRrzwlk111222VW",
+"WV22211klwwzzzwwwzzzwwlk111222VW",
+"WV222211klwwwwwzwwwwwlk1112222VW",
+"WV2222111klwwwwzwwwwlk11112222VW",
+"WV2222111kllwwwwwwwllk11112222VW",
+"WV22222111kwzwzwzwzwk111122222VW",
+"WV32222211klwzwzwzwlk111222223VW",
+"WV332222211klllllllk1112222233VW",
+"WV3322222211kkkkkkk11122222233VW",
+"WV3332222222211111122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/leviathan", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "0": "#6a1426", "1": "#4c0e1c", "2": "#320812", "3": "#1c040a", "k": "#160c1a", "z": "#05030a", "w": "#ffffff", "y": "#fff07a", "R": "#d0202e", "b": "#9ce4ff", "B": "#3c8ce6", "N": "#1d3f94", "C": "#36d2c6", "g": "#b4f07a", "E": "#46a83a", "e": "#1d5c26"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV333322k2222k2222222222223333VW",
+"WV33322kCk22kCk111122222222333VW",
+"WV33222kCCkkCCk111111122222233VW",
+"WV3322kCCCCCCCekk1111112222233VW",
+"WV3222keCEEEEEEeekk11111222223VW",
+"WV222keEEEEEEEEEEeek1111122222VW",
+"WV222keEEgggEEEyzEEekkk1112222VW",
+"WV22keEEgggEEEEyyEEEEeekk12222VW",
+"WV22keEEEEEEEEEEEEEEEEEEek2222VW",
+"WV22keEEEEEEEEEEEEEEEEEEEek222VW",
+"WV222keEEEEEEeeeeeeeeeeeeek222VW",
+"WV222keEEEEEeRwRwRwRwRkkkk1222VW",
+"WV2221keEEEEeRRRRRRRRRkk111222VW",
+"WV2221keEEEEeeeewewewewek11222VW",
+"WV22211keEEEEEEEEEEEEEEek11222VW",
+"WV22221keEEEEeeeeeeeeeek112222VW",
+"WV222211keEEEekkkkkkkkk1112222VW",
+"WV2222kk1keEEek00kBBk111kk2222VW",
+"WV222kBBk1keEEekkBbbBk1kBBk222VW",
+"WV32kBbbBkkeEEeBBBBBBBkBbbBk23VW",
+"WV33kBBBBBBBeEEeBBBBBBBBBBBk33VW",
+"WV33kNNNNNNNNNNNNNNNNNNNNNNk33VW",
+"WV333kkkkkkkkkkkkkkkkkkkkkk333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/mammon", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "0": "#6a1426", "1": "#4c0e1c", "2": "#320812", "3": "#1c040a", "k": "#160c1a", "l": "#dcd6e8", "m": "#9c92b0", "d": "#5a5070", "y": "#fff07a", "Y": "#f2b830", "O": "#a8640e"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV33332222222kkkkkk22222223333VW",
+"WV333222222kkYYYYYYkk222222333VW",
+"WV33222222kYYyyyyyyYYk22222233VW",
+"WV332222kkYyyYYYYYYyyYkk222233VW",
+"WV32222kdYyYYyyyyyyYYyYdk22223VW",
+"WV2222kdmYyYyYYOOYYyYyYmdk2222VW",
+"WV222kdmkYYyYYOyyOYYyYYkmdk222VW",
+"WV22kdmlkYYyYOyYYyOYyYYklmdk22VW",
+"WV22kdmkkYYyYOyYYyOYyYYkkmdk22VW",
+"WV22kdmlkYYyYYOyyOYYyYYklmdk22VW",
+"WV222kdmkYYYyYYOOYYyYYYkmdk222VW",
+"WV2221kdmlYYYyYYYYyYYYlmdk1222VW",
+"WV22211kdmmYYYyyyyYYYmmdk11222VW",
+"WV222111kddmmYYYYYYmmddk111222VW",
+"WV2221111kkdddmmmmdddkk1111222VW",
+"WV222211110kkddddddkk011112222VW",
+"WV222211kkkkkkkkkkkkkkkk112222VW",
+"WV22221kOYYYOk0000kOYYYOk12222VW",
+"WV2222kOYyyyYOkkkkOYyyyYOk2222VW",
+"WV3222kOOYYYOOOYYOOOYYYOOk2223VW",
+"WV332kOYYOOOYYyyyyYYOOOYYOk233VW",
+"WV332kOyyYYOOYYYYYYOOYYyyOk233VW",
+"WV3332kOOOOOOOOOOOOOOOOOOk2333VW",
+"WV33332kkkkkkkkkkkkkkkkkk23333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/asmodeus", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "1": "#4c0e1c", "2": "#320812", "3": "#1c040a", "k": "#160c1a", "z": "#05030a", "w": "#ffffff", "l": "#dcd6e8", "r": "#ff6a5a", "R": "#d0202e", "D": "#700c1c", "f": "#ff9cd2"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222222222222223333VW",
+"WV3332222222211111122222222333VW",
+"WV33222222kkkk1111kkkk22222233VW",
+"WV3322222kRRRRk11kllllk2222233VW",
+"WV322222kRrrrRRkkllwwllk222223VW",
+"WV22222kRrffrRRRlwwwwwwlk22222VW",
+"WV2222kRrffrRRRRlwwwwwwwlk2222VW",
+"WV2222kRrfrRRRRRlwzzwzzwlk2222VW",
+"WV2222kRrrRRRRRRlwzzwzzwlk2222VW",
+"WV2221kRRRRRRRRRlwwwwwwwlk1222VW",
+"WV2221kRRRRRRRRRllwwzwwllk1222VW",
+"WV22211kRRRRRRRRRlwwwwwlk11222VW",
+"WV22211kDRRRRRRRRlwzwzwlk11222VW",
+"WV222111kDRRRRRRRllwwwllk11222VW",
+"WV2221111kDRRRRRRRllllkk111222VW",
+"WV22221111kDRRRRRllllk11112222VW",
+"WV222211111kDRRRRlllk111112222VW",
+"WV2222111111kDRRRllk1111112222VW",
+"WV22222111111kDRRlk11111122222VW",
+"WV322222111111kDlk111111222223VW",
+"WV3322222111111kk1111112222233VW",
+"WV3322222211111111111122222233VW",
+"WV3332222222211111122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/belphegor", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "0": "#6a1426", "1": "#4c0e1c", "2": "#320812", "3": "#1c040a", "k": "#160c1a", "l": "#dcd6e8", "p": "#e6b4ff", "P": "#a050e8", "q": "#4e1f86", "S": "#c08860", "u": "#7a4a28", "U": "#4a2a14"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222kkkkkkkk2222223333VW",
+"WV3332kkkkkkuuuuuuuukkkkkk2333VW",
+"WV332kUUUUUuSSSSSSSSuUUUUUk233VW",
+"WV332kuSSSSSSSuuuuSSSSSSSuk233VW",
+"WV322kUUUUUuSSSSSSSSuUUUUUk223VW",
+"WV222klkklkkuuuuuuuukklkklk222VW",
+"WV222klkklk1klkkkklk1klkklk222VW",
+"WV222klkklk0klk00klk0klkklk222VW",
+"WV222klkklk0klkkkklk0klkklk222VW",
+"WV222klkllkkPPPPPPPPkkllklk222VW",
+"WV222klklkkPppPPPPppPkklklk222VW",
+"WV222klklkkPppPPPPppPkklklk222VW",
+"WV222klklkkqPPPPPPPPqkklklk222VW",
+"WV222klpPPkkqqqqqqqqkkPPplk222VW",
+"WV222kPppPkPPPPPPPPPPkPppPk222VW",
+"WV222kPPPPPPqPPPPPPqPPPPPPk222VW",
+"WV2222kqqkkPPqPPPPqPPkkqqk2222VW",
+"WV22221kk1kPPqPPPPqPPk1kk12222VW",
+"WV22222111kPPPPPPPPPPk11122222VW",
+"WV322222111kPPkPPkPPk111222223VW",
+"WV332222211kPPkkkkPPk112222233VW",
+"WV332222221kqqk11kqqk122222233VW",
+"WV3332222222kk1111kk2222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/beelzebuth", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "1": "#4c0e1c", "2": "#320812", "3": "#1c040a", "k": "#160c1a", "z": "#05030a", "w": "#ffffff", "l": "#dcd6e8", "m": "#9c92b0", "R": "#d0202e", "D": "#700c1c", "P": "#a050e8"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222222222222223333VW",
+"WV333k2222222111111222222k2333VW",
+"WV33kmk22211111111111122kmk233VW",
+"WV33klmk211111111111111kmlk233VW",
+"WV32kllmk111kkkkkkk111kmllk223VW",
+"WV222klmmkkkDDDDDDDkkkmmlk2222VW",
+"WV2222klmDDDRRRRRRRDDDmlk12222VW",
+"WV22221kDRRRRRRRRRRRRRDk112222VW",
+"WV2222kDRwwRwwRwRwwRwwRDk12222VW",
+"WV2221kDRzwzzwzzzwzzwzRDk11222VW",
+"WV222kDRzzzzzzzzzzzzzzzRDk1222VW",
+"WV222kDRzzzPPPzzzPPPzzzRDk1222VW",
+"WV222kDRzzPzzzPzPzzzPzzRDk1222VW",
+"WV222kDRzzPzzPzPzPzzPzzRDk1222VW",
+"WV222kDRzzzPPzzzzzPPzzzRDk1222VW",
+"WV222kDRzzzzzzzzzzzzzzzRDk2222VW",
+"WV2222kDRzzwzzwzwzzwzzRDk12222VW",
+"WV2222kDRwwRwwRwRwwRwwRDk12222VW",
+"WV22222kDRRRRRRRRRRRRRDk122222VW",
+"WV322222kDDDRRRRRRRDDDk1222223VW",
+"WV3322222kkkDDDDDDDkkk12222233VW",
+"WV3322222211kkkkkkk11122222233VW",
+"WV3332222222211111122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]}
+]/*END*/;
+
+function paint(el, s, k) {
+  if (!el) return;
+  el.width = s.w * k;
+  el.height = s.h * k;
+  const ctx = el.getContext('2d');
+  ctx.clearRect(0, 0, el.width, el.height);
+  for (let y = 0; y < s.h; y++) {
+    const row = s.rows[y] || '';
+    for (let x = 0; x < s.w; x++) {
+      const c = s.pal[row[x]];
+      if (!c) continue;
+      ctx.fillStyle = c;
+      ctx.fillRect(x * k, y * k, k, k);
+    }
+  }
+}
+
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      sprites: SPRITES.map((s) => ({
+        label: s.name.split('/').pop(),
+        big: (el) => paint(el, s, 6),
+        one: (el) => paint(el, s, 1),
+        two: (el) => paint(el, s, 2)
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

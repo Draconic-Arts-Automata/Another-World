@@ -1,0 +1,96 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.7,
+  "downfall": 0.5,
+  "effects": {
+    "fog_color": 10228256,
+    "sky_color": 10228256,
+    "water_color": 5902368,
+    "water_fog_color": 2098186,
+    "ambient_sound": "minecraft:ambient.warped_forest.loop",
+    "additions_sound": {
+      "sound": "minecraft:ambient.crimson_forest.additions",
+      "tick_chance": 0.003
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.warped_forest.mood",
+      "tick_delay": 8000,
+      "block_search_extent": 7,
+      "offset": 2.5
+    },
+    "music": {
+      "sound": "minecraft:music.overworld.cherry_grove",
+      "min_delay": 12000,
+      "max_delay": 28000,
+      "replace_current_music": false
+    },
+    "grass_color": 4165466,
+    "foliage_color": 3898700,
+    "particle": {
+      "options": {
+        "type": "minecraft:cherry_leaves"
+      },
+      "probability": 0.0
+    }
+  },
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [
+      "tensura_anotherworld:hell/mirror_pools"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/magic_ore"
+    ],
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/lotus",
+      "tensura_anotherworld:hell/meadow_grass",
+      "tensura_anotherworld:hell/meadow_bush"
+    ],
+    []
+  ],
+  "spawn_costs": {
+    "tensura:lesser_daemon": {
+      "charge": 3.0,
+      "energy_budget": 2.7
+    },
+    "tensura:greater_daemon": {
+      "charge": 7.5,
+      "energy_budget": 6.75
+    }
+  },
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": [],
+    "monster": [
+      {
+        "type": "tensura:lesser_daemon",
+        "weight": 30,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "tensura:greater_daemon",
+        "weight": 4,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ]
+  }
+}

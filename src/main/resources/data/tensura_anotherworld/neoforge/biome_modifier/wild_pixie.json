@@ -1,0 +1,10 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#tensura_anotherworld:has_wild_pixie",
+ "spawners": {
+  "type": "tensura_anotherworld:wild_pixie",
+  "weight": 3,
+  "minCount": 1,
+  "maxCount": 3
+ }
+}

@@ -1,0 +1,5 @@
+{
+  "_comment": "The Character screen's Magicules page (magicules.client.MagiculeTab): where you stand (here.w wide) beside what changes here. accent: the rail icon's colour and the density bar. Doc 26.",
+  "accent": "#5FE3E8",
+  "here": { "w": 200 }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " E ",
+  "SBS",
+  " E "
+ ],
+ "key": {
+  "E": {
+   "item": "tensura:elemental_essence"
+  },
+  "S": {
+   "item": "tensura_anotherworld:spirit_stone"
+  },
+  "B": {
+   "item": "minecraft:glass_bottle"
+  }
+ },
+ "result": {
+  "id": "tensura_anotherworld:fairy_vessel",
+  "count": 1
+ }
+}

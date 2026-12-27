@@ -1,0 +1,19 @@
+{ "replace": {
+    "minecraft:oak_planks": "minecraft:stone_bricks",
+    "minecraft:spruce_planks": "minecraft:polished_andesite",
+    "minecraft:birch_planks": "minecraft:stone_bricks",
+    "minecraft:dark_oak_planks": "minecraft:deepslate_tiles",
+    "minecraft:dark_oak_log": "minecraft:polished_deepslate",
+    "minecraft:oak_log": "minecraft:polished_deepslate",
+    "minecraft:stripped_oak_log": "minecraft:polished_deepslate",
+    "minecraft:stripped_spruce_log": "minecraft:polished_deepslate",
+    "minecraft:stripped_birch_log": "minecraft:polished_deepslate",
+    "minecraft:cobblestone": "minecraft:deepslate_bricks",
+    "minecraft:stone_bricks": "minecraft:deepslate_bricks",
+    "minecraft:bricks": "minecraft:deepslate_bricks",
+    "minecraft:oak_fence": "minecraft:iron_bars",
+    "minecraft:stone_brick_wall": "minecraft:deepslate_brick_wall",
+    "minecraft:spruce_door": "minecraft:dark_oak_door",
+    "minecraft:oak_door": "minecraft:dark_oak_door",
+    "minecraft:birch_door": "minecraft:dark_oak_door"
+} }

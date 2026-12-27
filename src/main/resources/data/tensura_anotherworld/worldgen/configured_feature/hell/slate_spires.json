@@ -1,0 +1,25 @@
+{
+  "type": "tensura_anotherworld:hell_growth",
+  "config": {
+    "shape": "spire",
+    "blocks": [
+      {
+        "Name": "tensura_anotherworld:demon_slate"
+      },
+      {
+        "Name": "tensura_anotherworld:demon_slate"
+      },
+      {
+        "Name": "minecraft:smooth_basalt"
+      }
+    ],
+    "min_height": 18,
+    "max_height": 58,
+    "min_width": 3,
+    "max_width": 7,
+    "lean": 0.15,
+    "tip": {
+      "Name": "minecraft:amethyst_block"
+    }
+  }
+}

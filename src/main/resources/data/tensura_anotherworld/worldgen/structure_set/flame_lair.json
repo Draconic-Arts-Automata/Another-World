@@ -1,0 +1,16 @@
+{
+ "structures": [
+  {
+   "structure": "tensura_anotherworld:flame_lair",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:concentric_rings",
+  "distance": 30,
+  "spread": 1,
+  "count": 1,
+  "preferred_biomes": "#minecraft:is_nether",
+  "salt": 0
+ }
+}

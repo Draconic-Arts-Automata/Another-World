@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "ultimate": {
+   "trigger": "tensura_anotherworld:ultimate",
+   "conditions": {
+    "skills": [
+     "amaterasu",
+     "susanoo",
+     "tsukuyomi",
+     "beelzebub",
+     "azazel",
+     "deus_ex_machina"
+    ]
+   }
+  }
+ }
+}

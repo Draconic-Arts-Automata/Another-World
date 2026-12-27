@@ -1,0 +1,48 @@
+{
+ "offers": [
+  {
+   "price": {
+    "item": "minecraft:pointed_dripstone",
+    "count": 16
+   },
+   "ware": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "uses": 8
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "ware": {
+    "item": "minecraft:clay_ball",
+    "count": 32
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 3
+   },
+   "ware": {
+    "item": "minecraft:emerald",
+    "count": 2
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 5
+   },
+   "ware": {
+    "item": "tensura:earth_elemental_shard",
+    "count": 1
+   },
+   "uses": 4
+  }
+ ]
+}

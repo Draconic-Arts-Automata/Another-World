@@ -1,0 +1,8 @@
+{
+  "order": 70,
+  "cost": 1,
+  "ores": [
+    { "stone": "alltheores:tin_ore", "deepslate": "alltheores:deepslate_tin_ore" },
+    { "stone": "mekanism:tin_ore", "deepslate": "mekanism:deepslate_tin_ore" }
+  ]
+}

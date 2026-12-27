@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:noise",
+  "noise": "tensura_anotherworld:hell/rough",
+  "xz_scale": 1.0,
+  "y_scale": 1.0
+}

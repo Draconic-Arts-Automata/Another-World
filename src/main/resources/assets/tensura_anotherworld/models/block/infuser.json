@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "tensura_anotherworld:block/infuser_top",
+    "side": "tensura_anotherworld:block/infuser_side",
+    "bottom": "tensura_anotherworld:block/infuser_bottom"
+  }
+}

@@ -1,0 +1,48 @@
+{
+ "offers": [
+  {
+   "price": {
+    "item": "minecraft:magma_cream",
+    "count": 6
+   },
+   "ware": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "uses": 8
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "ware": {
+    "item": "minecraft:blaze_rod",
+    "count": 2
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "ware": {
+    "item": "minecraft:fire_charge",
+    "count": 6
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 5
+   },
+   "ware": {
+    "item": "tensura:fire_elemental_shard",
+    "count": 1
+   },
+   "uses": 4
+  }
+ ]
+}

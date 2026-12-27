@@ -1,0 +1,8 @@
+{
+  "order": 80,
+  "cost": 1,
+  "ores": [
+    { "stone": "alltheores:zinc_ore", "deepslate": "alltheores:deepslate_zinc_ore" },
+    { "stone": "create:zinc_ore", "deepslate": "create:deepslate_zinc_ore" }
+  ]
+}

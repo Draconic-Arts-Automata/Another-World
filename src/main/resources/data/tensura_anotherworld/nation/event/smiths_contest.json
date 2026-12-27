@@ -1,0 +1,181 @@
+{
+ "kind": "contest",
+ "hours": [
+  2,
+  15
+ ],
+ "notice_days": 1,
+ "rest_days": 7,
+ "every_days": 28,
+ "costs": [
+  {
+   "tag": "c:ingots/iron",
+   "count": 16
+  }
+ ],
+ "visitors": 6,
+ "gives": {
+  "mood": 5,
+  "mood_days": 2,
+  "renown": 3
+ },
+ "stalls": [
+  "tensura_anotherworld:dwarf_metal_trader"
+ ],
+ "sign_up": {
+  "from": [
+   "player"
+  ],
+  "least": 1,
+  "most": 12,
+  "team": [
+   1,
+   1
+  ]
+ },
+ "prizes": [
+  {
+   "place": 1,
+   "items": [
+    {
+     "item": "tensura:silver_coin",
+     "count": 4
+    }
+   ],
+   "renown": 2
+  },
+  {
+   "place": 2,
+   "items": [
+    {
+     "item": "tensura:silver_coin",
+     "count": 2
+    }
+   ],
+   "renown": 1
+  },
+  {
+   "place": 3,
+   "items": [
+    {
+     "item": "tensura:bronze_coin",
+     "count": 40
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "minutes": 10,
+  "reach": 48,
+  "best": 3,
+  "fill": 6,
+  "level": [
+   0.2,
+   0.7
+  ],
+  "themes": [
+   {
+    "id": "tensura_anotherworld:blades",
+    "jobs": [
+     "smith",
+     "smelter"
+    ],
+    "pieces": [
+     {
+      "tag": "tensura_anotherworld:contest/blades/plain",
+      "points": 3
+     },
+     {
+      "tag": "tensura_anotherworld:contest/blades/iron",
+      "points": 6
+     },
+     {
+      "tag": "tensura_anotherworld:contest/blades/fine",
+      "points": 9
+     },
+     {
+      "tag": "tensura_anotherworld:contest/blades/high",
+      "points": 13
+     },
+     {
+      "tag": "tensura_anotherworld:contest/blades/rare",
+      "points": 16
+     },
+     {
+      "tag": "tensura_anotherworld:contest/blades/pure",
+      "points": 19
+     },
+     {
+      "tag": "tensura_anotherworld:contest/blades/adamantite",
+      "points": 24
+     },
+     {
+      "tag": "tensura_anotherworld:contest/blades/hihiirokane",
+      "points": 30
+     },
+     {
+      "tag": "tensura_anotherworld:contest/blades/beast",
+      "points": 8
+     },
+     {
+      "tag": "tensura_anotherworld:contest/blades/great_beast",
+      "points": 14
+     }
+    ]
+   },
+   {
+    "id": "tensura_anotherworld:armour",
+    "jobs": [
+     "smith",
+     "smelter"
+    ],
+    "pieces": [
+     {
+      "tag": "tensura_anotherworld:contest/armour/plain",
+      "points": 3
+     },
+     {
+      "tag": "tensura_anotherworld:contest/armour/iron",
+      "points": 6
+     },
+     {
+      "tag": "tensura_anotherworld:contest/armour/fine",
+      "points": 9
+     },
+     {
+      "tag": "tensura_anotherworld:contest/armour/high",
+      "points": 13
+     },
+     {
+      "tag": "tensura_anotherworld:contest/armour/rare",
+      "points": 16
+     },
+     {
+      "tag": "tensura_anotherworld:contest/armour/pure",
+      "points": 19
+     },
+     {
+      "tag": "tensura_anotherworld:contest/armour/adamantite",
+      "points": 24
+     },
+     {
+      "tag": "tensura_anotherworld:contest/armour/hihiirokane",
+      "points": 30
+     },
+     {
+      "tag": "tensura_anotherworld:contest/armour/beast",
+      "points": 8
+     },
+     {
+      "tag": "tensura_anotherworld:contest/armour/great_beast",
+      "points": 14
+     },
+     {
+      "tag": "tensura_anotherworld:contest/armour/charybdis",
+      "points": 22
+     }
+    ]
+   }
+  ]
+ }
+}

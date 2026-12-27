@@ -1,0 +1,7 @@
+{
+  "_comment": "The Character screen's Soul page (rebirth.client.SoulTab), in character.json's page area (482 x 282 at the default frame): the grade card across the top (Ascend at its right), then what the next grade asks and the skills carried, side by side. accent: the rail icon's colour and the page's buttons and bars. Doc 26.",
+  "accent": "#C2A6FF",
+  "grade": { "h": 46 },
+  "ascend": { "w": 90, "h": 20 },
+  "skills": { "_comment": "a skill row's height; Keep / Release", "row_h": 16, "button_w": 52, "button_h": 14 }
+}

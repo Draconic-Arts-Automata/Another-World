@@ -1,0 +1,96 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.2,
+  "downfall": 0.0,
+  "effects": {
+    "fog_color": 4852808,
+    "sky_color": 4852808,
+    "water_color": 11569710,
+    "water_fog_color": 3942920,
+    "ambient_sound": "minecraft:ambient.soul_sand_valley.loop",
+    "additions_sound": {
+      "sound": "minecraft:ambient.soul_sand_valley.additions",
+      "tick_chance": 0.008
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.nether_wastes.mood",
+      "tick_delay": 5600,
+      "block_search_extent": 7,
+      "offset": 2.5
+    },
+    "music": {
+      "sound": "minecraft:music.overworld.badlands",
+      "min_delay": 11000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    }
+  },
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/crags",
+      "tensura_anotherworld:hell/columns_dense",
+      "tensura_anotherworld:hell/rubble"
+    ],
+    [],
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/magic_ore"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "spawn_costs": {
+    "tensura:hound_dog": {
+      "charge": 0.6,
+      "energy_budget": 0.51
+    },
+    "tensura:lesser_daemon": {
+      "charge": 3.0,
+      "energy_budget": 2.55
+    },
+    "tensura:greater_daemon": {
+      "charge": 7.5,
+      "energy_budget": 6.375
+    }
+  },
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": [],
+    "monster": [
+      {
+        "type": "tensura:hound_dog",
+        "weight": 34,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "tensura:lesser_daemon",
+        "weight": 42,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "tensura:greater_daemon",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ]
+  }
+}

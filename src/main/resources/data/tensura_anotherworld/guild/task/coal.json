@@ -1,0 +1,11 @@
+{
+  "kind": "deliver",
+  "target": "minecraft:coal",
+  "count": 24,
+  "rank": "F",
+  "reward": {
+    "id": "tensura:bronze_coin",
+    "count": 5
+  },
+  "renown": 0.5
+}

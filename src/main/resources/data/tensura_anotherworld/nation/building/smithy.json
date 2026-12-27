@@ -1,0 +1,79 @@
+{
+    "zone":  "town",
+    "job":  "smith",
+    "workers":  1,
+    "priority":  2,
+    "key":  {
+                "F":  "minecraft:deepslate_tiles",
+                "P":  "minecraft:cobbled_deepslate",
+                "L":  "minecraft:deepslate_bricks",
+                "R":  "minecraft:dark_oak_planks",
+                "G":  "minecraft:glass_pane",
+                "T":  "minecraft:lantern",
+                "A":  "minecraft:air",
+                "D":  "minecraft:dark_oak_door[half=lower,facing=south,hinge=left]",
+                "E":  "minecraft:dark_oak_door[half=lower,facing=south,hinge=right]",
+                "d":  "minecraft:dark_oak_door[half=upper,facing=south,hinge=left]",
+                "e":  "minecraft:dark_oak_door[half=upper,facing=south,hinge=right]",
+                "X":  "minecraft:anvil[facing=north]",
+                "Y":  "minecraft:smithing_table",
+                "Z":  "minecraft:blast_furnace[facing=south]",
+                "W":  "minecraft:grindstone[face=floor,facing=south]"
+            },
+    "layers":  [
+                   [
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAXAYAZAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAWP",
+                       "PAAAAAAAP",
+                       "PAAAAAATP",
+                       "LPPPDEPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPdePPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPPPPPL"
+                   ],
+                   [
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR"
+                   ]
+               ]
+}

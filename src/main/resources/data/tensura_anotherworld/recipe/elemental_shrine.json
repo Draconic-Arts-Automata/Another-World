@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CEC",
+  "EME",
+  "CEC"
+ ],
+ "key": {
+  "C": {
+   "item": "tensura:low_quality_magic_crystal"
+  },
+  "E": {
+   "item": "tensura:elemental_essence"
+  },
+  "M": {
+   "item": "tensura:magic_ore_block"
+  }
+ },
+ "result": {
+  "id": "tensura_anotherworld:elemental_shrine",
+  "count": 1
+ }
+}

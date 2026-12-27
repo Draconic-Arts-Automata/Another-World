@@ -1,0 +1,62 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.7,
+ "downfall": 0.4,
+ "effects": {
+  "sky_color": 12499375,
+  "fog_color": 14733496,
+  "water_color": 7962777,
+  "water_fog_color": 6047552,
+  "grass_color": 10658643,
+  "foliage_color": 9804350,
+  "particle": {
+   "options": {
+    "type": "minecraft:spore_blossom_air"
+   },
+   "probability": 0.004
+  },
+  "music": {
+   "sound": "minecraft:music.overworld.meadow",
+   "min_delay": 12000,
+   "max_delay": 24000,
+   "replace_current_music": false
+  }
+ },
+ "spawners": {
+  "monster": [
+   {
+    "type": "tensura_anotherworld:elemental",
+    "weight": 40,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "tensura:beast_gnome",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 1
+   }
+  ]
+ },
+ "spawn_costs": {},
+ "carvers": {},
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "tensura_anotherworld:spirit_stone_ore"
+  ],
+  [],
+  [],
+  [
+   "minecraft:patch_grass_forest",
+   "tensura_anotherworld:dryas_tree_spirit",
+   "tensura_anotherworld:lord_altar"
+  ],
+  []
+ ]
+}

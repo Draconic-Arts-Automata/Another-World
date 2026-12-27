@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#tensura_anotherworld:subordinates/spiders",
+    "#tensura_anotherworld:subordinates/centipedes",
+    "#minecraft:arthropod",
+    "tensura:giant_ant",
+    "tensura:army_wasp",
+    "tensura:hell_moth",
+    "tensura:hell_caterpillar"
+  ]
+}

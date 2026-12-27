@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:is_fire",
+    "tensura:fire_elemental",
+    "tensura:black_flame",
+    "tensura:flame_breath",
+    "tensura:heat_wave",
+    "tensura:burn"
+  ]
+}

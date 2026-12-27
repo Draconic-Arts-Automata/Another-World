@@ -1,0 +1,17 @@
+{
+  "kind": "merchant",
+  "entity": "tensura_anotherworld:elf",
+  "weight": 2,
+  "renown": 5,
+  "stay_days": [1, 2],
+  "pays": [
+    {"item": "tensura:bronze_coin", "count": [2, 8]} ],
+  "settles": false,
+  "sells": [
+    {"item": "tensura:hipokute_seeds", "count": 2, "price": {"item": "tensura:bronze_coin", "count": 8}, "stock": 4},
+    {"item": "tensura:hipokute_flower", "count": 4, "price": {"item": "tensura:bronze_coin", "count": 10}, "stock": 4},
+    {"item": "tensura:low_potion", "count": 2, "price": {"item": "tensura:bronze_coin", "count": 12}, "stock": 4},
+    {"item": "minecraft:arrow", "count": 16, "price": {"item": "tensura:bronze_coin", "count": 4}, "stock": 6} ],
+  "buys": [
+    {"item": "minecraft:glass", "count": 16, "price": {"item": "tensura:bronze_coin", "count": 5}, "stock": 4},
+    {"item": "minecraft:honeycomb", "count": 4, "price": {"item": "tensura:bronze_coin", "count": 6}, "stock": 4} ] }

@@ -1,0 +1,6 @@
+{
+ "entity": "tensura:giant_ant",
+ "min_density": 18000,
+ "weight": 12,
+ "group": 3
+}

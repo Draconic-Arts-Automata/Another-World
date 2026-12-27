@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": {
+  "item": "tensura_anotherworld:spirit_stone_ore"
+ },
+ "result": {
+  "id": "tensura_anotherworld:spirit_stone"
+ },
+ "experience": 0.7,
+ "cookingtime": 200
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "kill",
+  "target": "tensura:giant_ant",
+  "count": 5,
+  "rank": "E",
+  "reward": {
+    "id": "tensura:bronze_coin",
+    "count": 16
+  },
+  "renown": 0.75
+}

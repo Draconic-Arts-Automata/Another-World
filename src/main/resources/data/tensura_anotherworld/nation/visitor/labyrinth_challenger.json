@@ -1,0 +1,41 @@
+{
+ "kind": "adventurer",
+ "entity": "nations:person",
+ "weight": 4,
+ "stay_days": [
+  1,
+  2
+ ],
+ "visits": [
+  "labyrinth"
+ ],
+ "pays": [
+  {
+   "item": "tensura:bronze_coin",
+   "count": [
+    2,
+    8
+   ]
+  }
+ ],
+ "wishes": [
+  {
+   "item": "tensura:low_potion",
+   "count": 2,
+   "reward": {
+    "item": "tensura:bronze_coin",
+    "count": 24
+   },
+   "content": 15
+  },
+  {
+   "tag": "c:foods/bread",
+   "count": 6,
+   "reward": {
+    "item": "tensura:bronze_coin",
+    "count": 6
+   },
+   "content": 10
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "body": "tensura:goblin",
+  "skin_tones": [
+    "#6E8B3D",
+    "#7FA34A",
+    "#5C7A33"
+  ],
+  "hair_colors": [
+    "#1B1B1B",
+    "#3B2416",
+    "#2A3A1A"
+  ],
+  "eye_colors": [
+    "#C9A227",
+    "#B03A2E"
+  ],
+  "male_names": [
+    "Grik",
+    "Snag",
+    "Burk",
+    "Ratch",
+    "Nubb",
+    "Krell",
+    "Zug",
+    "Plib"
+  ],
+  "female_names": [
+    "Grisha",
+    "Nettle",
+    "Rikka",
+    "Snibb",
+    "Tikka",
+    "Vix"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "criteria": {
+  "tamed": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type": [
+        "tensura_anotherworld:wild_kobold",
+        "tensura_anotherworld:wild_pixie",
+        "tensura_anotherworld:wild_dryad",
+        "tensura_anotherworld:wild_insectar"
+       ]
+      }
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "escort",
+  "target": "nations:person",
+  "count": 1,
+  "rank": "A",
+  "reward": {
+    "id": "tensura:gold_coin",
+    "count": 1
+  },
+  "renown": 3,
+  "foe": "tensura:lesser_daemon",
+  "foes": 4
+}

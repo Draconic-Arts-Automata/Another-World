@@ -1,0 +1,118 @@
+{
+ "lines": [
+  {
+   "id": "single"
+  },
+  {
+   "id": "pair",
+   "team": 2
+  },
+  {
+   "id": "team",
+   "team": 5
+  }
+ ],
+ "from": [
+  "player",
+  "follower"
+ ],
+ "fee": {
+  "item": "tensura:bronze_coin",
+  "count": 2
+ },
+ "tiers": [
+  {
+   "id": "novice",
+   "win": 3,
+   "loss": 0
+  },
+  {
+   "id": "fighter",
+   "points": 30,
+   "win": 3,
+   "loss": 1
+  },
+  {
+   "id": "veteran",
+   "points": 100,
+   "win": 3,
+   "loss": 2
+  },
+  {
+   "id": "master",
+   "points": 250,
+   "win": 3,
+   "loss": 2
+  },
+  {
+   "id": "champion",
+   "points": 600,
+   "win": 3,
+   "loss": 3
+  }
+ ],
+ "pays": [
+  {
+   "items": [
+    {
+     "item": "tensura:bronze_coin",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "streak": 3,
+   "items": [
+    {
+     "item": "tensura:bronze_coin",
+     "count": 12
+    }
+   ]
+  },
+  {
+   "streak": 5,
+   "items": [
+    {
+     "item": "tensura:bronze_coin",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "streak": 10,
+   "items": [
+    {
+     "item": "tensura:bronze_coin",
+     "count": 40
+    }
+   ]
+  }
+ ],
+ "paid_a_day": 5,
+ "pairing": {
+  "near": 1.5,
+  "patience_seconds": 15
+ },
+ "stand_ins": [
+  {
+   "strength": [
+    0.75,
+    1.1
+   ]
+  }
+ ],
+ "match": {
+  "minutes": 4,
+  "forbid": {
+   "items": [
+    "minecraft:totem_of_undying"
+   ],
+   "skills": [
+    "tensura:escape",
+    "tensura:teleport",
+    "tensura:warp_portal",
+    "tensura:reincarnation"
+   ]
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+    "zone":  "town",
+    "job":  "waiter",
+    "workers":  2,
+    "provides":  {
+                     "food":  64
+                 },
+    "priority":  5,
+    "key":  {
+                "F":  "minecraft:spruce_planks",
+                "P":  "minecraft:oak_planks",
+                "L":  "minecraft:dark_oak_log",
+                "R":  "minecraft:dark_oak_planks",
+                "G":  "minecraft:glass_pane",
+                "T":  "minecraft:lantern",
+                "A":  "minecraft:air",
+                "X":  "minecraft:barrel[facing=up]",
+                "Y":  "minecraft:oak_fence",
+                "Z":  "minecraft:oak_pressure_plate",
+                "W":  "minecraft:oak_stairs[facing=north]"
+            },
+    "layers":  [
+                   [
+                       "FFFFFFFFFFF",
+                       "FFFFFFFFFFF",
+                       "FFFFFFFFFFF",
+                       "FFFFFFFFFFF",
+                       "FFFFFFFFFFF",
+                       "FFFFFFFFFFF",
+                       "FFFFFFFFFFF",
+                       "FFFFFFFFFFF",
+                       "FFFFFFFFFFF"
+                   ],
+                   [
+                       "LPPPPPPPPPL",
+                       "PXXXAAAAAAP",
+                       "PAWAAAAAWAP",
+                       "PAYAAAAAYAP",
+                       "PAAAAAAAAAP",
+                       "PAWAAAAAWAP",
+                       "PAYAAAAAYAP",
+                       "PAAAAAAAATP",
+                       "LPPPAAAPPPL"
+                   ],
+                   [
+                       "LPPPPPPPPPL",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAZAAAAAZAP",
+                       "GAAAAAAAAAG",
+                       "PAAAAAAAAAP",
+                       "PAZAAAAAZAP",
+                       "PAAAAAAAAAP",
+                       "LPPPAAAPPPL"
+                   ],
+                   [
+                       "LPPPPPPPPPL",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "GAAAAAAAAAG",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "LPPPAAAPPPL"
+                   ],
+                   [
+                       "LPPPPPPPPPL",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "LPPPAAAPPPL"
+                   ],
+                   [
+                       "LPPPPPPPPPL",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "PAAAAAAAAAP",
+                       "LPPPPPPPPPL"
+                   ],
+                   [
+                       "RRRRRRRRRRR",
+                       "RRRRRRRRRRR",
+                       "RRRRRRRRRRR",
+                       "RRRRRRRRRRR",
+                       "RRRRRRRRRRR",
+                       "RRRRRRRRRRR",
+                       "RRRRRRRRRRR",
+                       "RRRRRRRRRRR",
+                       "RRRRRRRRRRR"
+                   ]
+               ]
+}

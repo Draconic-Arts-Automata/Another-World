@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "ultimate": {
+   "trigger": "tensura_anotherworld:ultimate",
+   "conditions": {
+    "skills": [
+     "lucifer",
+     "satanael",
+     "leviathan",
+     "mammon",
+     "asmodeus",
+     "belphegor",
+     "beelzebuth"
+    ]
+   }
+  }
+ }
+}

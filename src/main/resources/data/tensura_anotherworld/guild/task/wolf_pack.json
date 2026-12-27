@@ -1,0 +1,11 @@
+{
+  "kind": "clear",
+  "target": "tensura:direwolf",
+  "count": 9,
+  "rank": "C",
+  "reward": {
+    "id": "tensura:silver_coin",
+    "count": 5
+  },
+  "renown": 1.5
+}

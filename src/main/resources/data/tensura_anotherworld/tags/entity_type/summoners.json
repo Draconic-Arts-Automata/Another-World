@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "tensura:goblin",
+      "required": false
+    },
+    {
+      "id": "tensura:orc",
+      "required": false
+    },
+    {
+      "id": "tensura:lizardman",
+      "required": false
+    },
+    {
+      "id": "tensura:dwarf",
+      "required": false
+    }
+  ]
+}

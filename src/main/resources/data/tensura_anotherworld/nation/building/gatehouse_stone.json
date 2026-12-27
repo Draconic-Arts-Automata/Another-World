@@ -1,0 +1,22 @@
+{
+  "zone": "wall_gatehouse",
+  "wall_tier": 2,
+  "key": {
+    "F": "minecraft:stone_bricks",
+    "L": "minecraft:chiseled_stone_bricks",
+    "P": "minecraft:stone_bricks",
+    "B": "minecraft:stone_brick_wall",
+    "T": "minecraft:torch",
+    "A": "minecraft:air"
+  },
+  "layers": [
+    ["FFFFFFF", "FFFFFFF", "FFFFFFF", "FFFFFFF", "FFFFFFF"],
+    ["LPAAAPL", "PPAAAPP", "PPAAAPP", "PPAAAPP", "LPAAAPL"],
+    ["LPAAAPL", "PPAAAPP", "PPAAAPP", "PPAAAPP", "LPAAAPL"],
+    ["LPAAAPL", "PPAAAPP", "PPAAAPP", "PPAAAPP", "LPAAAPL"],
+    ["LPAAAPL", "PPAAAPP", "PPAAAPP", "PPAAAPP", "LPAAAPL"],
+    ["FFFFFFF", "FFFFFFF", "FFFFFFF", "FFFFFFF", "FFFFFFF"],
+    ["BBBBBBB", "BAAAAAB", "BAAAAAB", "BAAAAAB", "BBBBBBB"],
+    ["T     T", "       ", "       ", "       ", "T     T"]
+  ]
+}

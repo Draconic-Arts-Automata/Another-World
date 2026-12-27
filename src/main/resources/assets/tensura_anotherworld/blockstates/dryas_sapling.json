@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "stage=0": {
+   "model": "tensura_anotherworld:block/dryas_sapling"
+  },
+  "stage=1": {
+   "model": "tensura_anotherworld:block/dryas_sapling"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:meat",
+    "minecraft:spider_eye",
+    "#tensura_anotherworld:subordinates/charybdis_meat"
+  ]
+}

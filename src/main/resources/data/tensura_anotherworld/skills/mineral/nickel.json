@@ -1,0 +1,7 @@
+{
+  "order": 140,
+  "cost": 1.5,
+  "ores": [
+    { "stone": "alltheores:nickel_ore", "deepslate": "alltheores:deepslate_nickel_ore" }
+  ]
+}

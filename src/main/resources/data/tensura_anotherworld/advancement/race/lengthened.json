@@ -1,0 +1,20 @@
+{
+ "criteria": {
+  "race": {
+   "trigger": "tensura_anotherworld:race",
+   "conditions": {
+    "races": [
+     "tensura_anotherworld:high_human",
+     "tensura_anotherworld:high_elf",
+     "tensura_anotherworld:high_dwarf",
+     "tensura_anotherworld:high_merfolk",
+     "tensura_anotherworld:goblin_lord",
+     "tensura_anotherworld:high_harpy",
+     "tensura_anotherworld:greater_giant",
+     "tensura_anotherworld:greater_wight",
+     "tensura_anotherworld:greater_dragonewt"
+    ]
+   }
+  }
+ }
+}

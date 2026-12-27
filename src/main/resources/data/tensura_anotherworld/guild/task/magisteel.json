@@ -1,0 +1,11 @@
+{
+  "kind": "deliver",
+  "target": "tensura:low_magisteel_ingot",
+  "count": 8,
+  "rank": "B",
+  "reward": {
+    "id": "tensura:silver_coin",
+    "count": 12
+  },
+  "renown": 2
+}

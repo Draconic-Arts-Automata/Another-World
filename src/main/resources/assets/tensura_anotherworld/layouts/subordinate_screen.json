@@ -1,0 +1,9 @@
+{
+  "_comment": "A subordinate's own screen (subordinates.client.SubordinateScreen), in the Character screen's style: its palette, frame padding and header come from there. Skills on the left (skills.w wide), on the right the orders, the presets and what it is growing into (the rest of the height). accent: lit buttons, full mastery and bars. Doc 26.",
+  "accent": "#F0B46A",
+  "frame": { "w": 600, "h": 330 },
+  "skills": { "w": 236, "row_h": 15, "toggle_w": 26, "give_w": 38 },
+  "orders": { "h": 65, "button_h": 17 },
+  "presets": { "h": 78, "row_h": 15, "use_w": 92 },
+  "next": { "row_h": 13, "name_w": 116, "bar_w": 60 }
+}

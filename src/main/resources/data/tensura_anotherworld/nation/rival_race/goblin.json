@@ -1,0 +1,5 @@
+{ "race": "tensura:goblin", "weight": 2, "title": "Tribe", "aggression": 0.3,
+  "offers": [ { "item": "minecraft:leather", "count": 6 }, { "item": "tensura:monster_leather_d", "count": 3 }, { "item": "minecraft:feather", "count": 16 }, { "item": "tensura:hipokute_grass", "count": 6 } ],
+  "wants": [ { "item": "minecraft:bread", "count": 16 }, { "item": "minecraft:iron_ingot", "count": 4 }, { "item": "tensura:low_potion", "count": 2 } ],
+  "membership": { "words": "tensura_anotherworld.allegiance", "entrance": "", "leaders": true,
+    "ranks": [ { "id": "newcomer" }, { "id": "resident", "contribution": 10 }, { "id": "trusted", "contribution": 40, "realm": 3 }, { "id": "elder", "contribution": 100, "realm": 15 } ] } }

@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ultimate skills: the Evolutions</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#d8b4ff}a:hover{color:#efdcff}
+</style>
+</helmet>
+<div style="width: 1400px; box-sizing: border-box; padding: 48px; background: #1b1a22; color: #e6e2d6; font-family: 'Segoe UI', system-ui, sans-serif; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h1 style="margin: 0; font-size: 40px; font-weight: 600; letter-spacing: 0.5px">Ultimate skills: the Evolutions</h1>
+<p style="margin: 0; font-size: 15px; color: #b9b4a6">Ultimates evolved from others, on cosmic violet: Destruction's black star breaking a barrier, Retribution's blade through space, Brilliance's sun, Divine Flames' living fire, Divine Ice's cold horror, the Abyss's trident, Spacetime's spheres, Chaos's faceless three-eyed dark. Every icon: Tensura's 32x32 skill-icon frame (2px, rounded corners) in the ultimate colours, cream and violet with gold corner studs, a banded backdrop and one emblem outlined dark. Each card: 6x, then 1x and 2x on a slot.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px">
+<sc-for list="{{sprites}}" as="s" hint-placeholder-count="6">
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 12px; background: #24232e; border-radius: 6px">
+<canvas ref="{{s.big}}" style="width: 192px; height: 192px; image-rendering: pixelated; background: #2e2d3a; align-self: center"></canvas>
+<div style="display: flex; gap: 10px; align-items: center; justify-content: center">
+<div style="width: 40px; height: 40px; background: #8b8b8b; border: 2px solid #373737; border-right-color: #ffffff; border-bottom-color: #ffffff; display: flex; align-items: center; justify-content: center; box-sizing: border-box"><canvas ref="{{s.one}}" style="width: 32px; height: 32px; image-rendering: pixelated"></canvas></div>
+<div style="width: 72px; height: 72px; background: #8b8b8b; border: 2px solid #373737; border-right-color: #ffffff; border-bottom-color: #ffffff; display: flex; align-items: center; justify-content: center; box-sizing: border-box"><canvas ref="{{s.two}}" style="width: 64px; height: 64px; image-rendering: pixelated"></canvas></div>
+</div>
+<div style="font-size: 13px; color: #d8d3c4; text-align: center; word-break: break-all">{{s.label}}</div>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1400,"height":866}}'>
+const SPRITES = /*SPRITES*/[
+{"name": "skill/abaddon", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "0": "#4a2e8a", "1": "#341f66", "2": "#221446", "3": "#120a28", "k": "#160c1a", "z": "#05030a", "r": "#ff6a5a", "R": "#d0202e", "D": "#700c1c", "c": "#c8fff6", "C": "#36d2c6"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222k22222222223333VW",
+"WV333222222221krk1122222222333VW",
+"WV33222k221111kRk111112k222233VW",
+"WV3322kck1k111kRk111k1kck22233VW",
+"WV322kcCkkRk1kRDRk1kRkkCck2223VW",
+"WV2222kCk1kRkkRDRkkRk1kCk22222VW",
+"WV22221k11kRkRDzDRkRk11k112222VW",
+"WV222211111kRDzzzDRk0111112222VW",
+"WV22221111kRDzzzzzDRk011112222VW",
+"WV222111kkRDzzzzzzzDRkk1111222VW",
+"WV222kkkRRDzzzzzzzzzDRRkkk1222VW",
+"WV22krRRDDzzzzzrzzzzzDDRRrk222VW",
+"WV222kkkRRDzzzzzzzzzDRRkkk1222VW",
+"WV222111kkRDzzzzzzzDRkk1111222VW",
+"WV22211110kRDzzzzzDRk001111222VW",
+"WV222211110kRDzzzDRk0011112222VW",
+"WV22221k11kRkRDzDRkRk11k112222VW",
+"WV2222kCk1kRkkRDRkkRk1kCk12222VW",
+"WV222kcCkkRk1kRDRk0kRkkCck2222VW",
+"WV3222kck1k111kRk111k1kck22223VW",
+"WV33222k211111kRk111111k222233VW",
+"WV332222221111krk1111122222233VW",
+"WV3332222222211k11122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/metis", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "0": "#4a2e8a", "1": "#341f66", "2": "#221446", "3": "#120a28", "k": "#160c1a", "w": "#ffffff", "l": "#dcd6e8", "Y": "#f2b830", "O": "#a8640e", "b": "#9ce4ff", "B": "#3c8ce6", "N": "#1d3f94", "u": "#7a4a28", "U": "#4a2a14"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222222222222223333VW",
+"WV333222222221111112222222k333VW",
+"WV33222222111111111111222klk33VW",
+"WV332222211111kkkk111112klwk33VW",
+"WV3222221111kkBBBBkk111klwlk23VW",
+"WV222221111kBBbbbbBBk1klwlk222VW",
+"WV22221111kBbbNNNNbbBklwlk2222VW",
+"WV2222111kBbNNkkkkNNblwlk12222VW",
+"WV2222111kBbNk0000kNlwlk112222VW",
+"WV222111kBbNk0000klwlbBk111222VW",
+"WV222111kBbNk000klwlkNbBk11222VW",
+"WV222111kBbNk00klwlkkNbBk11222VW",
+"WV222111kBbNk0klwlk0kNbBk11222VW",
+"WV222111kBbNkklwlk00kNbBk11222VW",
+"WV222111kBbNklwlk000kNbBk11222VW",
+"WV2222111kBbYOkk0000kNbBk12222VW",
+"WV222211kYOYOYNk000kNbBk112222VW",
+"WV22221kOYOkBbNkkkkNbBk1112222VW",
+"WV2222kOuOk1kBbNNNNbbBk1122222VW",
+"WV322kuUkk111kBBbbbBBk11222223VW",
+"WV33kuUk211111kkkBBBk112222233VW",
+"WV332kk2221111111kkk1122222233VW",
+"WV3332222222211111122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/surya", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "1": "#341f66", "2": "#221446", "3": "#120a28", "k": "#160c1a", "w": "#ffffff", "y": "#fff07a", "Y": "#f2b830", "O": "#a8640e"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222k22222222223333VW",
+"WV33322k222221kyk112222k222333VW",
+"WV3322kyk21111kyk11111kyk22233VW",
+"WV33222kyk1111kYk1111kyk222233VW",
+"WV322222kYk1kkkkkkk1kYk1222223VW",
+"WV2222211kkkOOOOOOOkkk11122222VW",
+"WV2222111kOOYYYYYYYOOk11112222VW",
+"WV2222111kOYYyyyyyYYOk11112222VW",
+"WV222211kOYYyywwwyyYYOk1112222VW",
+"WV222111kOYyywwwwwyyYOk1111222VW",
+"WV222kkkkOYyywwwwwyyYOkkkk1222VW",
+"WV22kyyYkOYyywwwwwyyYOkYyyk222VW",
+"WV222kkkkOYyywwwwwyyYOkkkk1222VW",
+"WV222111kOYyywwwwwyyYOk1111222VW",
+"WV222111kOYYyywwwyyYYOk1111222VW",
+"WV2222111kOYYyyyyyYYOk11112222VW",
+"WV2222111kOOYYYYYYYOOk11112222VW",
+"WV2222111kkkOOOOOOOkkk11112222VW",
+"WV222221kYk1kkkkkkk1kYk1122222VW",
+"WV32222kyk1111kYk1111kyk222223VW",
+"WV3322kyk11111kyk11111kyk22233VW",
+"WV33222k221111kyk111112k222233VW",
+"WV3332222222211k11122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/cthugha", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "1": "#341f66", "2": "#221446", "3": "#120a28", "k": "#160c1a", "z": "#05030a", "w": "#ffffff", "y": "#fff07a", "p": "#e6b4ff", "P": "#a050e8", "q": "#4e1f86"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222222222222223333VW",
+"WV3332222222211k11122222222333VW",
+"WV332222221k11kpk11k1122222233VW",
+"WV33222221kpk1kpk1kpk112222233VW",
+"WV3222k21kppkkpwpkkppk11k22223VW",
+"WV222kpk1kpPkkpwpkkPpk1kpk2222VW",
+"WV222kppkpPPkpwwwpkPPpkppk2222VW",
+"WV2222kpPPPPppwwwppPPPPpk12222VW",
+"WV222kpPPPqPPpwwwpPPqPPPpk2222VW",
+"WV222kpPqqqPPpwwwpPPqqqPpk1222VW",
+"WV22kpPPqPPPPpwwwpPPPPqPPpk222VW",
+"WV22kpPqPPPPppwwwppPPPPqPpk222VW",
+"WV22kpPqPPpwwwwwwwwwpPPqPpk222VW",
+"WV22kpPqPpwwyyyyyyywwpPqPpk222VW",
+"WV22kpPqPpwwyzzzzzywwpPqPpk222VW",
+"WV22kpPqPPpwwyyyyywwpPPqPpk222VW",
+"WV222kpPqPPpwwwwwwwpPPqPpk2222VW",
+"WV222kpPPqPPPpppppPPPqPPpk2222VW",
+"WV2222kpPPqqPPPPPPPqqPPpk22222VW",
+"WV32222kpPPPqqqqqqqPPPpk222223VW",
+"WV332222kkpPPPPPPPPPpkk2222233VW",
+"WV33222222kkpppppppkk122222233VW",
+"WV3332222222kkkkkkk22222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/cthulhu", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "1": "#341f66", "2": "#221446", "3": "#120a28", "k": "#160c1a", "z": "#05030a", "y": "#fff07a", "c": "#c8fff6", "C": "#36d2c6", "T": "#127a78"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222222222222223333VW",
+"WV3332222222211111122222222333VW",
+"WV3322222211kkkkkkk11122222233VW",
+"WV33222221kkccccccckk112222233VW",
+"WV3222221kccCCCCCCCcck11222223VW",
+"WV222221kcCCCCCCCCCCCck1122222VW",
+"WV22221kcCCCCCCCCCCCCCck112222VW",
+"WV22221kcCTCCCCCCCCCTCck112222VW",
+"WV2222kcCCyyCCCCCCCyyCCck12222VW",
+"WV2221kcCCyzCCCCCCCzyCCck11222VW",
+"WV2221kcCCCCCCCCCCCCCCCck11222VW",
+"WV22211kTCCCCCCCCCCCCCTk111222VW",
+"WV222111kTCCCCCCCCCCCTk1111222VW",
+"WV22211kCCTCCTCCCTCCTCCk111222VW",
+"WV2221kCTkCCTkCCCkTCCkTCk11222VW",
+"WV2222kCTkCTkkCTCkkTCkTCk12222VW",
+"WV222kCTkkCTkkCTCkkTCkkTCk2222VW",
+"WV222kCTkkCTkCTkTCkTCkkTCk2222VW",
+"WV2222kCTkkCTkCTCkTCkkTCk22222VW",
+"WV32222kCk1kCkkCkkCk1kCk222223VW",
+"WV332222k111k11k11k111k2222233VW",
+"WV3322222211111111111122222233VW",
+"WV3332222222211111122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/nodens", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "0": "#4a2e8a", "1": "#341f66", "2": "#221446", "3": "#120a28", "k": "#160c1a", "w": "#ffffff", "l": "#dcd6e8", "m": "#9c92b0", "N": "#1d3f94", "c": "#c8fff6", "C": "#36d2c6", "T": "#127a78"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222222222222223333VW",
+"WV3332222222211111122222222333VW",
+"WV3322222k11111k11111k22222233VW",
+"WV332222kwk111kwk111kwk2222233VW",
+"WV32222kwlwk1kwlwk1kwlwk222223VW",
+"WV222221klk110klk001klk1122222VW",
+"WV222211klk100klk000klk1112222VW",
+"WV222211klk000klk000klk1112222VW",
+"WV222211klmkkkklkkkkmlk1112222VW",
+"WV2221111klmmmmlmmmmlk01111222VW",
+"WV22211110kkmmmlmmmkk001111222VW",
+"WV2221111000kkmlmkk00001111222VW",
+"WV22211110000kmlmk000001111222VW",
+"WV22211110000kmlmk000001111222VW",
+"WV22211110000kmlmk000001111222VW",
+"WV22221kk1000kmlmk0000kk112222VW",
+"WV2222kcCk10kcmlmck00kCck12222VW",
+"WV2222kTCckkcCTlTCckkcCTk12222VW",
+"WV2222kNTCccCTNNNTCccCTNk22222VW",
+"WV3222kNNTTTTNNNNNTTTTNNk22223VW",
+"WV3322kNNNNNNNNNNNNNNNNNk22233VW",
+"WV33222kkkkkkkkkkkkkkkkk222233VW",
+"WV3332222222211111122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/yog_sothoth", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "0": "#4a2e8a", "1": "#341f66", "2": "#221446", "3": "#120a28", "k": "#160c1a", "w": "#ffffff", "y": "#fff07a", "Y": "#f2b830", "O": "#a8640e", "b": "#9ce4ff", "B": "#3c8ce6", "c": "#c8fff6", "C": "#36d2c6", "T": "#127a78", "p": "#e6b4ff", "P": "#a050e8", "q": "#4e1f86", "f": "#ff9cd2", "F": "#d8407e"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222kkk222222223333VW",
+"WV3332kkk22221kpppk222kkk22333VW",
+"WV332kbbbk111kpPPPpk1kyyyk2233VW",
+"WV33kbwbBbk11kpPPPpkkywyYyk233VW",
+"WV32kbbbBBk111kpppk1kyyyYYk223VW",
+"WV22kbBBBBk1100kkk011kyYYOk222VW",
+"WV222kBBBk11kkkkPPkkk1kYOk2222VW",
+"WV2222kkk11kPPPPpppPPk1kk12222VW",
+"WV22221111kPpppppwwpPk11112222VW",
+"WV2221111kPppwwppppppPk1111222VW",
+"WV2221111kPpwwpppppppPk1111222VW",
+"WV222111kPPpppppppppPPqk111222VW",
+"WV222111kPppppppppppPPqk111222VW",
+"WV222111kPPpppppppPPPqqkkk1222VW",
+"WV2221111kPPppppPPPPqqkkcck222VW",
+"WV222kk11kqPPPPPPPPqqqkcwcCk22VW",
+"WV22kffk11kqqPPPPqqqkkcccCCk22VW",
+"WV2kfwfFk11kqqqqqqkk1kcCCCTk22VW",
+"WV2kffFFk111kkkkkk0111kCCTk222VW",
+"WV3kfFFFk11111kyyk11111kkk2223VW",
+"WV33kFFk21111kywyYk11112222233VW",
+"WV332kk222111kyYYOk11122222233VW",
+"WV333222222221kkkk122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]},
+{"name": "skill/nyarlathotep", "w": 32, "h": 32,
+ "pal": {"W": "#fff3c4", "V": "#7a2ec4", "G": "#ffd34d", "1": "#341f66", "2": "#221446", "3": "#120a28", "k": "#160c1a", "z": "#05030a", "y": "#fff07a", "r": "#ff6a5a", "R": "#d0202e", "P": "#a050e8", "q": "#4e1f86"},
+ "rows": [
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW..",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"WVGG333332222222222222233333GGVW",
+"WVG33333222222222222222233333GVW",
+"WV3333222222222222222222223333VW",
+"WV3332222222kkkkkkk22222222333VW",
+"WV33222222kkqqqqqqqkk122222233VW",
+"WV3322222kqqPzzzzzPqqk12222233VW",
+"WV322222kqPzzzzzzzzzPqk1222223VW",
+"WV22222kqPzzzzzzzzzzzPqk122222VW",
+"WV22221kqzzzzzzrzzzzzzqk112222VW",
+"WV2222kqPzzzzzrRrzzzzzPqk12222VW",
+"WV2222kqzzzzzzzrzzzzzzzqk12222VW",
+"WV2221kqzzzzzzzzzzzzzzzqk11222VW",
+"WV2221kqzzrRzzzzzzzRrzzqk11222VW",
+"WV2221kqzrRyrzzzzzryRrzqk11222VW",
+"WV2221kqzzrRzzzzzzzRrzzqk11222VW",
+"WV2221kqzzzzzzzzzzzzzzzqk11222VW",
+"WV22211kqzzzzzzzzzzzzzqk111222VW",
+"WV22221kqqzzzzzzzzzzzqqk112222VW",
+"WV222211kqqzzzzzzzzzqqk1112222VW",
+"WV22221kqkqzzkzzzkzzqkqk112222VW",
+"WV2222kqkkqkzkkzkkzkqkkqk22222VW",
+"WV322kqkkqkkqkkzkkqkkqkkqk2223VW",
+"WV3322k2kqkkqk1k1kqkkqk2k22233VW",
+"WV3322222k11k11111k11k22222233VW",
+"WV3332222222211111122222222333VW",
+"WV3333222222222222222222223333VW",
+"WVG33333222222222222222233333GVW",
+"WVGG333332222222222222233333GGVW",
+".WVVVVVVVVVVVVVVVVVVVVVVVVVVVVW.",
+"..WWWWWWWWWWWWWWWWWWWWWWWWWWWW.."]}
+]/*END*/;
+
+function paint(el, s, k) {
+  if (!el) return;
+  el.width = s.w * k;
+  el.height = s.h * k;
+  const ctx = el.getContext('2d');
+  ctx.clearRect(0, 0, el.width, el.height);
+  for (let y = 0; y < s.h; y++) {
+    const row = s.rows[y] || '';
+    for (let x = 0; x < s.w; x++) {
+      const c = s.pal[row[x]];
+      if (!c) continue;
+      ctx.fillStyle = c;
+      ctx.fillRect(x * k, y * k, k, k);
+    }
+  }
+}
+
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      sprites: SPRITES.map((s) => ({
+        label: s.name.split('/').pop(),
+        big: (el) => paint(el, s, 6),
+        one: (el) => paint(el, s, 1),
+        two: (el) => paint(el, s, 2)
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

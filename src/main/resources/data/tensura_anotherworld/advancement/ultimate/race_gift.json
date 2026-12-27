@@ -1,0 +1,20 @@
+{
+ "criteria": {
+  "ultimate": {
+   "trigger": "tensura_anotherworld:ultimate",
+   "conditions": {
+    "skills": [
+     "hastur",
+     "bahamut",
+     "proserpina",
+     "mephisto",
+     "grimoire",
+     "necronomicon",
+     "samael",
+     "belial",
+     "sandalphon"
+    ]
+   }
+  }
+ }
+}

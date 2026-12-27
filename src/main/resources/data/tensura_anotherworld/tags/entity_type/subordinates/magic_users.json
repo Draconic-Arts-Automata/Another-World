@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "#tensura:daemons",
+    "minecraft:witch",
+    "minecraft:evoker",
+    "minecraft:illusioner",
+    "tensura:ifrit",
+    "tensura:sylphide",
+    "tensura:undine",
+    "tensura:war_gnome",
+    "tensura:beast_gnome",
+    "tensura:elemental_colossus"
+  ]
+}

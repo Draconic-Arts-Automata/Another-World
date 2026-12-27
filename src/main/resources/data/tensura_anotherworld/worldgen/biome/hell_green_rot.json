@@ -1,0 +1,112 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0.9,
+  "effects": {
+    "fog_color": 5995038,
+    "sky_color": 5995038,
+    "water_color": 7178788,
+    "water_fog_color": 2305032,
+    "ambient_sound": "minecraft:ambient.crimson_forest.loop",
+    "additions_sound": {
+      "sound": "minecraft:ambient.warped_forest.additions",
+      "tick_chance": 0.007
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.crimson_forest.mood",
+      "tick_delay": 5400,
+      "block_search_extent": 7,
+      "offset": 2.5
+    },
+    "music": {
+      "sound": "minecraft:music.overworld.swamp",
+      "min_delay": 9000,
+      "max_delay": 22000,
+      "replace_current_music": false
+    },
+    "grass_color": 8362538,
+    "foliage_color": 8362538,
+    "particle": {
+      "options": {
+        "type": "minecraft:spore_blossom_air"
+      },
+      "probability": 0.01
+    }
+  },
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/rot_caps"
+    ],
+    [],
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/magic_ore"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "spawn_costs": {
+    "tensura:hound_dog": {
+      "charge": 0.6,
+      "energy_budget": 0.51
+    },
+    "tensura:lesser_daemon": {
+      "charge": 3.0,
+      "energy_budget": 2.55
+    },
+    "tensura:greater_daemon": {
+      "charge": 7.5,
+      "energy_budget": 6.375
+    },
+    "minecraft:bogged": {
+      "charge": 1.2,
+      "energy_budget": 1.02
+    }
+  },
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": [],
+    "monster": [
+      {
+        "type": "tensura:hound_dog",
+        "weight": 28,
+        "minCount": 2,
+        "maxCount": 3
+      },
+      {
+        "type": "tensura:lesser_daemon",
+        "weight": 40,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "tensura:greater_daemon",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "minecraft:bogged",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ]
+  }
+}

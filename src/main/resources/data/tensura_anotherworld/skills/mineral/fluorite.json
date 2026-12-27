@@ -1,0 +1,8 @@
+{
+  "order": 160,
+  "cost": 1.5,
+  "ores": [
+    { "stone": "alltheores:fluorite_ore", "deepslate": "alltheores:deepslate_fluorite_ore" },
+    { "stone": "mekanism:fluorite_ore", "deepslate": "mekanism:deepslate_fluorite_ore" }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "_comment": "The Character screen's Ultimates page (skills.client.PathTab): the list of ultimates not yet held (list.w wide, a row's height) beside what the chosen one asks. accent: the rail icon's colour, the chosen row and the bars. Doc 26.",
+  "accent": "#FF9FB6",
+  "list": { "w": 200, "row_h": 14 }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "tensura_anotherworld:infusion",
+  "min_density": 5000,
+  "input": { "tag": "c:raw_materials/iron" },
+  "result": { "id": "tensura:magic_ore_shard" },
+  "time": 1200
+}

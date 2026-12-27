@@ -1,0 +1,48 @@
+{
+ "from": 1,
+ "to": 5,
+ "rooms": 4,
+ "blocks": {
+  "floor": "minecraft:cobblestone",
+  "wall": "minecraft:mossy_stone_bricks",
+  "roof": "minecraft:stone_bricks",
+  "lamp": "minecraft:glowstone"
+ },
+ "monsters": [
+  {
+   "entity": "minecraft:zombie",
+   "weight": 4
+  },
+  {
+   "entity": "minecraft:skeleton",
+   "weight": 3
+  },
+  {
+   "entity": "minecraft:spider",
+   "weight": 3
+  },
+  {
+   "entity": "tensura:horned_rabbit",
+   "weight": 2
+  }
+ ],
+ "count": 4,
+ "guardian": {
+  "entity": "tensura:black_spider",
+  "weight": 1
+ },
+ "chests": 2,
+ "loot": "tensura_anotherworld:chests/labyrinth_cellars",
+ "prize": [
+  {
+   "item": "tensura:bronze_coin",
+   "count": 20
+  }
+ ],
+ "fee": [
+  {
+   "item": "tensura:bronze_coin",
+   "count": 2
+  }
+ ]
+}

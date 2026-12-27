@@ -1,0 +1,7 @@
+{
+  "order": 220,
+  "cost": 3,
+  "ores": [
+    { "stone": "alltheores:peridot_ore", "deepslate": "alltheores:deepslate_peridot_ore" }
+  ]
+}

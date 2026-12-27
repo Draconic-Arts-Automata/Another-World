@@ -1,0 +1,10 @@
+{
+  "attributes": {
+    "minecraft:generic.attack_damage": 5,
+    "minecraft:generic.armor": 10,
+    "minecraft:generic.armor_toughness": 6,
+    "minecraft:generic.knockback_resistance": 0.8
+  },
+  "look": "tensura_anotherworld:true_hero",
+  "aura": "tensura_anotherworld:hero_aura"
+}

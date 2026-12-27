@@ -1,0 +1,195 @@
+{
+ "kind": "contest",
+ "hours": [
+  2,
+  15
+ ],
+ "notice_days": 1,
+ "rest_days": 7,
+ "every_days": 28,
+ "costs": [
+  {
+   "tag": "c:foods",
+   "count": 16
+  }
+ ],
+ "visitors": 6,
+ "gives": {
+  "mood": 5,
+  "mood_days": 2,
+  "renown": 3
+ },
+ "stalls": [
+  "tensura_anotherworld:festival_cook"
+ ],
+ "sign_up": {
+  "from": [
+   "player"
+  ],
+  "least": 1,
+  "most": 12,
+  "team": [
+   1,
+   1
+  ]
+ },
+ "prizes": [
+  {
+   "place": 1,
+   "items": [
+    {
+     "item": "tensura:silver_coin",
+     "count": 4
+    }
+   ],
+   "renown": 2
+  },
+  {
+   "place": 2,
+   "items": [
+    {
+     "item": "tensura:silver_coin",
+     "count": 2
+    }
+   ],
+   "renown": 1
+  },
+  {
+   "place": 3,
+   "items": [
+    {
+     "item": "tensura:bronze_coin",
+     "count": 40
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "minutes": 10,
+  "reach": 48,
+  "best": 3,
+  "fill": 6,
+  "level": [
+   0.35,
+   0.9
+  ],
+  "themes": [
+   {
+    "id": "tensura_anotherworld:supper",
+    "jobs": [
+     "cook",
+     "innkeeper",
+     "waiter"
+    ],
+    "pieces": [
+     {
+      "tag": "farmersdelight:feasts",
+      "points": 16
+     },
+     {
+      "tag": "farmersdelight:meals",
+      "points": 9
+     },
+     {
+      "tag": "farmersdelight:snacks",
+      "points": 7
+     },
+     {
+      "tag": "tensura:cooked_monster_consumables",
+      "points": 8
+     },
+     {
+      "item": "tensura:cooked_charybdis_meat",
+      "points": 14
+     },
+     {
+      "item": "tensura:cooked_megalodon_meat",
+      "points": 12
+     },
+     {
+      "item": "minecraft:rabbit_stew",
+      "points": 11
+     },
+     {
+      "item": "minecraft:mushroom_stew",
+      "points": 6
+     },
+     {
+      "item": "minecraft:beetroot_soup",
+      "points": 6
+     },
+     {
+      "item": "minecraft:suspicious_stew",
+      "points": 6
+     },
+     {
+      "tag": "c:foods/cooked_meat",
+      "points": 4
+     },
+     {
+      "tag": "c:foods/cooked_fish",
+      "points": 4
+     },
+     {
+      "item": "minecraft:baked_potato",
+      "points": 3
+     },
+     {
+      "item": "minecraft:bread",
+      "points": 3
+     },
+     {
+      "item": "minecraft:dried_kelp",
+      "points": 1
+     }
+    ]
+   },
+   {
+    "id": "tensura_anotherworld:sweets",
+    "jobs": [
+     "cook",
+     "innkeeper",
+     "waiter"
+    ],
+    "pieces": [
+     {
+      "tag": "farmersdelight:pies",
+      "points": 13
+     },
+     {
+      "item": "minecraft:cake",
+      "points": 13
+     },
+     {
+      "item": "minecraft:pumpkin_pie",
+      "points": 10
+     },
+     {
+      "tag": "farmersdelight:sweets",
+      "points": 7
+     },
+     {
+      "tag": "farmersdelight:drinks",
+      "points": 5
+     },
+     {
+      "item": "tensura:chilled_slime",
+      "points": 6
+     },
+     {
+      "item": "minecraft:cookie",
+      "points": 5
+     },
+     {
+      "tag": "c:foods/cookie",
+      "points": 5
+     },
+     {
+      "item": "minecraft:bread",
+      "points": 2
+     }
+    ]
+   }
+  ]
+ }
+}

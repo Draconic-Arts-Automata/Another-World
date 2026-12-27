@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "tensura_anotherworld:block/thornroot"
+    },
+    "axis=z": {
+      "model": "tensura_anotherworld:block/thornroot_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "tensura_anotherworld:block/thornroot_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

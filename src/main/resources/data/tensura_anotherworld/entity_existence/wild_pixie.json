@@ -1,0 +1,8 @@
+{
+  "type": "tensura_anotherworld:wild_pixie",
+  "min_magicule": 2800,
+  "max_magicule": 5200,
+  "min_aura": 700,
+  "max_aura": 1300,
+  "spiritualHealth": 60
+}

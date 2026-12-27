@@ -1,0 +1,7 @@
+{
+  "order": 180,
+  "cost": 2,
+  "ores": [
+    { "stone": "powah:uraninite_ore", "deepslate": "powah:deepslate_uraninite_ore" }
+  ]
+}

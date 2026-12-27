@@ -1,0 +1,7 @@
+{
+ "entity": "tensura:skeleton",
+ "min_density": 15000,
+ "weight": 14,
+ "group": 2,
+ "dark": true
+}

@@ -1,0 +1,24 @@
+{
+ "values": [
+  "tensura:mithril_sword",
+  "tensura:mithril_short_sword",
+  "tensura:mithril_long_sword",
+  "tensura:mithril_great_sword",
+  "tensura:mithril_katana",
+  "tensura:mithril_kodachi",
+  "tensura:mithril_tachi",
+  "tensura:mithril_odachi",
+  "tensura:mithril_spear",
+  "tensura:mithril_scythe",
+  "tensura:orichalcum_sword",
+  "tensura:orichalcum_short_sword",
+  "tensura:orichalcum_long_sword",
+  "tensura:orichalcum_great_sword",
+  "tensura:orichalcum_katana",
+  "tensura:orichalcum_kodachi",
+  "tensura:orichalcum_tachi",
+  "tensura:orichalcum_odachi",
+  "tensura:orichalcum_spear",
+  "tensura:orichalcum_scythe"
+ ]
+}

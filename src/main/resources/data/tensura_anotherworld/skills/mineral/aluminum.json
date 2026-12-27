@@ -1,0 +1,7 @@
+{
+  "order": 90,
+  "cost": 1,
+  "ores": [
+    { "stone": "alltheores:aluminum_ore", "deepslate": "alltheores:deepslate_aluminum_ore" }
+  ]
+}

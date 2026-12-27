@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "nz.co.draconicartsautomata.tensura_anotherworld.races.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FurnaceFuelMixin",
+    "MatchExistenceMixin",
+    "MatchSubordinateMixin",
+    "RaceInstanceMixin",
+    "SkillUtilsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

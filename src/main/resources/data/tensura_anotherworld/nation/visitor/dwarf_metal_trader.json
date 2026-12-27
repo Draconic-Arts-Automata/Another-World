@@ -1,0 +1,17 @@
+{
+  "kind": "merchant",
+  "entity": "tensura:dwarf",
+  "weight": 2,
+  "renown": 5,
+  "stay_days": [1, 2],
+  "pays": [
+    {"item": "tensura:bronze_coin", "count": [2, 8]} ],
+  "settles": false,
+  "sells": [
+    {"item": "minecraft:iron_ingot", "count": 8, "price": {"item": "tensura:bronze_coin", "count": 12}, "stock": 6},
+    {"item": "tensura:silver_ingot", "count": 2, "price": {"item": "tensura:bronze_coin", "count": 16}, "stock": 4},
+    {"item": "minecraft:gold_ingot", "count": 4, "price": {"item": "tensura:bronze_coin", "count": 16}, "stock": 3},
+    {"item": "tensura:low_quality_magic_crystal", "count": 4, "price": {"item": "tensura:bronze_coin", "count": 12}, "stock": 4} ],
+  "buys": [
+    {"item": "minecraft:coal", "count": 16, "price": {"item": "tensura:bronze_coin", "count": 4}, "stock": 6},
+    {"item": "minecraft:cooked_beef", "count": 8, "price": {"item": "tensura:bronze_coin", "count": 6}, "stock": 4} ] }

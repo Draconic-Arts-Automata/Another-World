@@ -1,0 +1,8 @@
+{
+  "type": "tensura_anotherworld:hell_place",
+  "kind": "broken_throne",
+  "biomes": "tensura_anotherworld:hell_yellow_wastes",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

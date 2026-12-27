@@ -1,0 +1,10 @@
+{
+  "kind": "festival",
+  "hours": [10, 16],
+  "every_days": 28,
+  "costs": [
+    {"tag": "c:foods", "count": 32},
+    {"item": "minecraft:paper", "count": 16} ],
+  "visitors": 6,
+  "gives": {"mood": 8, "mood_days": 2, "renown": 4},
+  "stalls": ["tensura_anotherworld:lantern_maker"] }

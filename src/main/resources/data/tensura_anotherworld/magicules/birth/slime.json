@@ -1,0 +1,6 @@
+{
+ "entity": "tensura:slime",
+ "min_density": 15000,
+ "weight": 30,
+ "group": 3
+}

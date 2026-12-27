@@ -1,0 +1,53 @@
+{
+  "body": "tensura:dwarf",
+  "skin_tones": [
+    "#E0AC69",
+    "#C68642",
+    "#D9A066",
+    "#B0764A"
+  ],
+  "hair_colors": [
+    "#3B2416",
+    "#6A4E2A",
+    "#B03A2E",
+    "#D7D7D7",
+    "#1B1B1B"
+  ],
+  "eye_colors": [
+    "#3A7D44",
+    "#2E5E9E",
+    "#5B3A1E",
+    "#7A7A7A",
+    "#2F2F2F"
+  ],
+  "male_names": [
+    "Grom",
+    "Dain",
+    "Balder",
+    "Orsik",
+    "Borin",
+    "Thrain",
+    "Durik",
+    "Harbek",
+    "Rurik"
+  ],
+  "female_names": [
+    "Hilda",
+    "Brunna",
+    "Dagna",
+    "Kathra",
+    "Mardred",
+    "Riswynn",
+    "Vistra",
+    "Gunnloda"
+  ],
+  "family_names": [
+    "Ironfist",
+    "Stonebeard",
+    "Deepdelver",
+    "Hammerfall",
+    "Coppervein"
+  ],
+  "traveller": 2,
+  "beard": 1.0
+}

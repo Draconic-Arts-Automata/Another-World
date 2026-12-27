@@ -1,0 +1,6 @@
+{
+ "entity": "tensura:barghest",
+ "min_density": 25000,
+ "weight": 12,
+ "group": 3
+}

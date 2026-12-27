@@ -1,0 +1,15 @@
+{
+ "criteria": {
+  "race": {
+   "trigger": "tensura_anotherworld:race",
+   "conditions": {
+    "races": [
+     "tensura_anotherworld:wolf_lycanthrope",
+     "tensura_anotherworld:tiger_lycanthrope",
+     "tensura_anotherworld:bear_lycanthrope",
+     "tensura_anotherworld:rabbit_lycanthrope"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "deliver",
+  "target": "tensura:low_potion",
+  "count": 8,
+  "rank": "C",
+  "reward": {
+    "id": "tensura:silver_coin",
+    "count": 3
+  },
+  "renown": 1.5
+}

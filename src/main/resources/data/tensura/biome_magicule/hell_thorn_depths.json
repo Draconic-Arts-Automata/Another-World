@@ -1,0 +1,16 @@
+{
+  "biome": "tensura_anotherworld:hell_thorn_depths",
+  "modifiers": [
+    {
+      "mode": "ADD",
+      "value": 3500.0
+    }
+  ],
+  "priority": 1,
+  "regen_modifiers": [
+    {
+      "mode": "ADD",
+      "value": 50.0
+    }
+  ]
+}

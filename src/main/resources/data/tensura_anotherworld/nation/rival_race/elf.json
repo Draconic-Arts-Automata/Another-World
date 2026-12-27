@@ -1,0 +1,5 @@
+{ "race": "tensura_anotherworld:elf", "weight": 1, "title": "Glade", "aggression": 0.1,
+  "offers": [ { "item": "tensura:hipokute_flower", "count": 6 }, { "item": "minecraft:arrow", "count": 24 }, { "item": "tensura:hell_moth_silk", "count": 1 }, { "item": "tensura:hipokute_seeds", "count": 2 } ],
+  "wants": [ { "item": "minecraft:iron_ingot", "count": 6 }, { "item": "minecraft:honeycomb", "count": 8 }, { "item": "minecraft:glass", "count": 24 }, { "item": "tensura:low_quality_magic_crystal", "count": 4 } ],
+  "membership": { "words": "tensura_anotherworld.allegiance", "entrance": "tensura_anotherworld:gift", "leaders": true,
+    "ranks": [ { "id": "newcomer" }, { "id": "resident", "contribution": 10 }, { "id": "trusted", "contribution": 40, "realm": 3 }, { "id": "elder", "contribution": 100, "realm": 15 } ] } }

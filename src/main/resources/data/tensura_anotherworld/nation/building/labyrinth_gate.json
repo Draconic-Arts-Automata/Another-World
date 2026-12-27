@@ -1,0 +1,69 @@
+{
+ "zone": "town",
+ "job": "tensura_anotherworld:labyrinth_keeper",
+ "workers": 1,
+ "provides": {
+  "labyrinth": 1
+ },
+ "priority": 1,
+ "key": {
+  "F": "minecraft:stone_bricks",
+  "P": "minecraft:polished_andesite",
+  "D": "minecraft:deepslate_bricks",
+  "C": "minecraft:chiseled_deepslate",
+  "G": "tensura_anotherworld:labyrinth_gate",
+  "A": "minecraft:air",
+  "L": "minecraft:lantern",
+  "W": "minecraft:stone_brick_wall",
+  "S": "minecraft:stone_brick_slab[type=bottom]",
+  "N": "minecraft:deepslate_brick_stairs[facing=east]",
+  "M": "minecraft:deepslate_brick_stairs[facing=west]"
+ },
+ "layers": [
+  [
+   "FFFFFFFFF",
+   "FFFPPPFFF",
+   "FFFPPPFFF",
+   "FFFPPPFFF",
+   "FFFPPPFFF",
+   "FFFPPPFFF",
+   "FFFPPPFFF"
+  ],
+  [
+   "AADDDDDAA",
+   "WADDGDDAW",
+   "AAAAAAAAA",
+   "SAAAAAAAS",
+   "SAAAAAAAS",
+   "AAAAAAAAA",
+   "WAAAAAAAW"
+  ],
+  [
+   "AADDDDDAA",
+   "LADDGDDAL",
+   "AAAAAAAAA",
+   "AAAAAAAAA",
+   "AAAAAAAAA",
+   "AAAAAAAAA",
+   "LAAAAAAAL"
+  ],
+  [
+   "AADDDDDAA",
+   "AACDDDCAA",
+   "AAAAAAAAA",
+   "AAAAAAAAA",
+   "AAAAAAAAA",
+   "AAAAAAAAA",
+   "AAAAAAAAA"
+  ],
+  [
+   "AANDDDMAA",
+   "AANDCDMAA",
+   "AAAAAAAAA",
+   "AAAAAAAAA",
+   "AAAAAAAAA",
+   "AAAAAAAAA",
+   "AAAAAAAAA"
+  ]
+ ]
+}

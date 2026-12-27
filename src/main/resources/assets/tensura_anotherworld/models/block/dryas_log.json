@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "tensura_anotherworld:block/dryas_log_top",
+  "side": "tensura_anotherworld:block/dryas_log"
+ }
+}

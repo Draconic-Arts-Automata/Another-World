@@ -1,0 +1,10 @@
+{
+  "kind": "merchant",
+  "entity": "nations:person",
+  "weight": 0,
+  "stay_days": 1,
+  "settles": false,
+  "sells": [
+    {"item": "minecraft:pumpkin_pie", "count": 4, "price": {"item": "tensura:bronze_coin", "count": 3}, "stock": 8},
+    {"item": "minecraft:cookie", "count": 8, "price": {"item": "tensura:bronze_coin", "count": 2}, "stock": 8},
+    {"item": "minecraft:cake", "count": 1, "price": {"item": "tensura:bronze_coin", "count": 4}, "stock": 3} ] }

@@ -1,0 +1,30 @@
+{
+  "_comment": "SlimePack's look for esicore's Character screen (K): read over esicore:layouts/character.json (CharacterStyle.usePalette, set in TensuraAnotherWorldClient) - only the keys given here change. The Tensura palette from the 'SlimePack Screens' canvas: night-blue lacquer, a silver edge, a magicule-cyan line; text shades checked for contrast (4.5:1 or more on the cards). Doc 26.",
+  "header": {
+    "_comment": "seal_sprite: the GUI sprite drawn left of the title (30x30 png, drawn 15x15); title_colour: the word Character",
+    "seal_sprite": "tensura_anotherworld:character/seal",
+    "title_colour": "#D6DEEA"
+  },
+  "colours": {
+    "lacquer": "#0E1320",
+    "frame": "#A9B4C6",
+    "frame_line": "#2C8C9C",
+    "rule": "#26324A",
+    "card": "#141B2B",
+    "card_edge": "#33415C",
+    "well": "#0A0F19",
+    "well_edge": "#26324A",
+    "heading": "#8FE0EC",
+    "text": "#DCE3EE",
+    "value": "#F2F6FC",
+    "secondary": "#A3AEC2",
+    "muted": "#8794AB",
+    "rail_text": "#C3CCDB",
+    "good": "#7FE0B0",
+    "warn": "#F2996E",
+    "button": "#1B2438",
+    "button_edge": "#3A4A68",
+    "button_text": "#F2F6FC",
+    "button_text_off": "#8794AB"
+  }
+}

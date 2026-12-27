@@ -1,0 +1,19 @@
+{
+  "type": "tensura_anotherworld:hell_growth",
+  "config": {
+    "shape": "ribs",
+    "blocks": [
+      {
+        "Name": "minecraft:bone_block",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    ],
+    "min_height": 6,
+    "max_height": 12,
+    "min_width": 1,
+    "max_width": 2,
+    "lean": 0.3
+  }
+}

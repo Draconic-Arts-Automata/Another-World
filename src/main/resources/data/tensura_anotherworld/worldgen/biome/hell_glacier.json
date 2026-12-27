@@ -1,0 +1,110 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.0,
+  "downfall": 0.2,
+  "effects": {
+    "fog_color": 1458302,
+    "sky_color": 1458302,
+    "water_color": 3112900,
+    "water_fog_color": 664392,
+    "ambient_sound": "minecraft:ambient.soul_sand_valley.loop",
+    "additions_sound": {
+      "sound": "minecraft:block.powder_snow.step",
+      "tick_chance": 0.002
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6200,
+      "block_search_extent": 7,
+      "offset": 2.5
+    },
+    "music": {
+      "sound": "minecraft:music.overworld.frozen_peaks",
+      "min_delay": 10000,
+      "max_delay": 23000,
+      "replace_current_music": false
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:snowflake"
+      },
+      "probability": 0.006
+    }
+  },
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/ice_spires"
+    ],
+    [],
+    [],
+    [],
+    [
+      "tensura_anotherworld:hell/magic_ore"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "spawn_costs": {
+    "tensura:hound_dog": {
+      "charge": 0.6,
+      "energy_budget": 0.51
+    },
+    "tensura:lesser_daemon": {
+      "charge": 3.0,
+      "energy_budget": 2.55
+    },
+    "tensura:greater_daemon": {
+      "charge": 7.5,
+      "energy_budget": 6.375
+    },
+    "minecraft:stray": {
+      "charge": 1.2,
+      "energy_budget": 1.02
+    }
+  },
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": [],
+    "monster": [
+      {
+        "type": "tensura:hound_dog",
+        "weight": 20,
+        "minCount": 3,
+        "maxCount": 4
+      },
+      {
+        "type": "tensura:lesser_daemon",
+        "weight": 38,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "tensura:greater_daemon",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "minecraft:stray",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ]
+  }
+}

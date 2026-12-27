@@ -1,0 +1,9 @@
+{
+ "parent": "tensura_anotherworld:block/dragon_cradle_egg",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "tensura_anotherworld:block/storm_cradle",
+  "nest": "tensura_anotherworld:block/storm_cradle",
+  "egg": "tensura_anotherworld:block/storm_egg"
+ }
+}

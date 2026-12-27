@@ -1,0 +1,11 @@
+{
+  "kind": "deliver",
+  "target": "tensura:hipokute_grass",
+  "count": 8,
+  "rank": "F",
+  "reward": {
+    "id": "tensura:bronze_coin",
+    "count": 10
+  },
+  "renown": 0.5
+}

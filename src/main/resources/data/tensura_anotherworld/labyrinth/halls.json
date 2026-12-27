@@ -1,0 +1,62 @@
+{
+ "from": 21,
+ "to": 25,
+ "rooms": 8,
+ "blocks": {
+  "floor": "tensura:cream_labyrinth_stone",
+  "wall": "tensura:cream_labyrinth_bricks",
+  "roof": "tensura:cream_labyrinth_stone",
+  "lamp": "minecraft:pearlescent_froglight"
+ },
+ "monsters": [
+  {
+   "entity": "tensura:lesser_daemon",
+   "weight": 3
+  },
+  {
+   "entity": "tensura:blade_tiger",
+   "weight": 3
+  },
+  {
+   "entity": "tensura:knight_spider",
+   "weight": 2
+  },
+  {
+   "entity": "tensura:army_wasp",
+   "weight": 2
+  }
+ ],
+ "count": 8,
+ "guardian": {
+  "entity": "tensura:arch_daemon",
+  "weight": 1
+ },
+ "chests": 4,
+ "loot": "tensura_anotherworld:chests/labyrinth_halls",
+ "prize": [
+  {
+   "item": "tensura:silver_coin",
+   "count": 25
+  }
+ ],
+ "fee": [
+  {
+   "item": "tensura:silver_coin",
+   "count": 1
+  }
+ ],
+ "deepen": [
+  {
+   "item": "minecraft:stone_bricks",
+   "count": 192
+  },
+  {
+   "item": "tensura:medium_quality_magic_crystal",
+   "count": 16
+  },
+  {
+   "item": "tensura:high_quality_magic_crystal",
+   "count": 2
+  }
+ ]
+}

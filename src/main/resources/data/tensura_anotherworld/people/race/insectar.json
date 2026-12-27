@@ -1,0 +1,30 @@
+{
+ "body": "tensura_anotherworld:ant_insectar",
+ "male_names": [
+  "Kztal",
+  "Vresh",
+  "Thakk",
+  "Iskir",
+  "Zarn",
+  "Kessik"
+ ],
+ "female_names": [
+  "Vexa",
+  "Tissra",
+  "Zelk",
+  "Shira",
+  "Kaati"
+ ],
+ "skin_tones": [
+  "#5A3020",
+  "#3A2418",
+  "#7A4A28"
+ ],
+ "hair_colors": [
+  "#1B1B1B"
+ ],
+ "eye_colors": [
+  "#1B1B1B",
+  "#B03A2E"
+ ]
+}

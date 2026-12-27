@@ -1,0 +1,16 @@
+{
+ "structures": [
+  {
+   "structure": "tensura_anotherworld:frost_lair",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:concentric_rings",
+  "distance": 90,
+  "spread": 2,
+  "count": 2,
+  "preferred_biomes": "#c:is_snowy",
+  "salt": 0
+ }
+}

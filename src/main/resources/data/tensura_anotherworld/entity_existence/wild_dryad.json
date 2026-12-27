@@ -1,0 +1,8 @@
+{
+  "type": "tensura_anotherworld:wild_dryad",
+  "min_magicule": 4200,
+  "max_magicule": 7800,
+  "min_aura": 1050,
+  "max_aura": 1950,
+  "spiritualHealth": 80
+}

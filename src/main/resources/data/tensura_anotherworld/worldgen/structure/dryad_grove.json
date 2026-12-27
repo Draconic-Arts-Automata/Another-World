@@ -1,0 +1,161 @@
+{
+ "type": "tensura_anotherworld:hamlet",
+ "biomes": "#tensura_anotherworld:has_structure/dryad_grove",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "race": "tensura_anotherworld:dryad",
+ "centre": {
+  "key": {
+   "M": "minecraft:moss_block",
+   "L": "tensura_anotherworld:dryas_log[axis=y]",
+   "R": "tensura_anotherworld:dryas_leaves[persistent=true,distance=1]",
+   "f": "minecraft:lily_of_the_valley"
+  },
+  "layers": [
+   [
+    "MMMMMMM",
+    "MMMMMMM",
+    "MMMMMMM",
+    "MMMMMMM",
+    "MMMMMMM",
+    "MMMMMMM",
+    "MMMMMMM"
+   ],
+   [
+    "f  f  f",
+    "       ",
+    "       ",
+    "f  L  f",
+    "       ",
+    "       ",
+    "f  f  f"
+   ],
+   [
+    "       ",
+    "       ",
+    "       ",
+    "   L   ",
+    "       ",
+    "       ",
+    "       "
+   ],
+   [
+    "       ",
+    "       ",
+    "       ",
+    "   L   ",
+    "       ",
+    "       ",
+    "       "
+   ],
+   [
+    "  RRR  ",
+    " RRRRR ",
+    "RRRRRRR",
+    "RRRLRRR",
+    "RRRRRRR",
+    " RRRRR ",
+    "  RRR  "
+   ],
+   [
+    "       ",
+    "  RRR  ",
+    " RRRRR ",
+    " RRLRR ",
+    " RRRRR ",
+    "  RRR  ",
+    "       "
+   ],
+   [
+    "       ",
+    "       ",
+    "  RRR  ",
+    "  RRR  ",
+    "  RRR  ",
+    "       ",
+    "       "
+   ]
+  ]
+ },
+ "houses": [
+  {
+   "key": {
+    "M": "minecraft:moss_block",
+    "L": "tensura_anotherworld:dryas_log[axis=y]",
+    "G": "tensura_anotherworld:dryas_leaves[persistent=true,distance=1]",
+    "R": "tensura_anotherworld:dryas_leaves[persistent=true,distance=1]",
+    "A": "minecraft:air"
+   },
+   "layers": [
+    [
+     "MMMMM",
+     "MMMMM",
+     "MMMMM",
+     "MMMMM",
+     "MMMMM"
+    ],
+    [
+     "LLLLL",
+     "LSAsL",
+     "LAAAL",
+     "LAAAL",
+     "LLALL"
+    ],
+    [
+     "LLLLL",
+     "LAAAL",
+     "GAAAG",
+     "LAAAL",
+     "LLALL"
+    ],
+    [
+     "LLLLL",
+     "LAAAL",
+     "LAAAL",
+     "LAAAL",
+     "LLLLL"
+    ],
+    [
+     "LLLLL",
+     "LLLLL",
+     "LLLLL",
+     "LLLLL",
+     "LLLLL"
+    ],
+    [
+     "RRRRR",
+     "RRRRR",
+     "RRRRR",
+     "RRRRR",
+     "RRRRR"
+    ],
+    [
+     " RRR ",
+     "RRRRR",
+     "RRRRR",
+     "RRRRR",
+     " RRR "
+    ],
+    [
+     "     ",
+     " RRR ",
+     " RRR ",
+     " RRR ",
+     "     "
+    ]
+   ]
+  }
+ ],
+ "count": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 3,
+  "max_inclusive": 4
+ },
+ "radius": 11,
+ "professions": [
+  "minecraft:farmer",
+  "minecraft:fletcher",
+  "minecraft:shepherd"
+ ]
+}

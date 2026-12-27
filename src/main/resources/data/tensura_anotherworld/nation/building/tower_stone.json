@@ -1,0 +1,27 @@
+{
+  "zone": "wall_tower",
+  "wall_tier": 2,
+  "key": {
+    "F": "minecraft:stone_bricks",
+    "L": "minecraft:chiseled_stone_bricks",
+    "P": "minecraft:stone_bricks",
+    "H": "minecraft:ladder[facing=south]",
+    "B": "minecraft:stone_brick_wall",
+    "T": "minecraft:torch",
+    "A": "minecraft:air",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "E": "minecraft:spruce_door[half=lower,facing=south,hinge=right]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+    "e": "minecraft:spruce_door[half=upper,facing=south,hinge=right]"
+  },
+  "layers": [
+    ["FFFFFF", "FFFFFF", "FFFFFF", "FFFFFF", "FFFFFF", "FFFFFF"],
+    ["LPPPPL", "PAHHAP", "PAAAAP", "PAAAAP", "PAAAAP", "LPDEPL"],
+    ["LPPPPL", "PAHHAP", "PAAAAP", "PAAAAP", "PAAAAP", "LPdePL"],
+    ["LPPPPL", "PAHHAP", "PAAAAP", "PAAAAP", "PAAAAP", "LPAAPL"],
+    ["LPPPPL", "PAHHAP", "PAAAAP", "PAAAAP", "PAAAAP", "LPPPPL"],
+    ["FFFFFF", "FFHHFF", "FFFFFF", "FFFFFF", "FFFFFF", "FFFFFF"],
+    ["BBBBBB", "BAAAAB", "BAAAAB", "BAAAAB", "BAAAAB", "BBBBBB"],
+    ["T    T", "      ", "      ", "      ", "      ", "T    T"]
+  ]
+}

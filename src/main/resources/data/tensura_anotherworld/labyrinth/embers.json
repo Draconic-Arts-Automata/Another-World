@@ -1,0 +1,58 @@
+{
+ "from": 16,
+ "to": 20,
+ "rooms": 7,
+ "blocks": {
+  "floor": "minecraft:polished_blackstone_bricks",
+  "wall": "minecraft:red_nether_bricks",
+  "roof": "minecraft:polished_blackstone",
+  "lamp": "minecraft:shroomlight"
+ },
+ "monsters": [
+  {
+   "entity": "tensura:lesser_daemon",
+   "weight": 4
+  },
+  {
+   "entity": "tensura:basilisk",
+   "weight": 2
+  },
+  {
+   "entity": "tensura:horned_bear",
+   "weight": 3
+  },
+  {
+   "entity": "minecraft:magma_cube",
+   "weight": 2
+  }
+ ],
+ "count": 7,
+ "guardian": {
+  "entity": "tensura:greater_daemon",
+  "weight": 1
+ },
+ "chests": 3,
+ "loot": "tensura_anotherworld:chests/labyrinth_embers",
+ "prize": [
+  {
+   "item": "tensura:silver_coin",
+   "count": 10
+  }
+ ],
+ "fee": [
+  {
+   "item": "tensura:bronze_coin",
+   "count": 20
+  }
+ ],
+ "deepen": [
+  {
+   "item": "minecraft:stone_bricks",
+   "count": 128
+  },
+  {
+   "item": "tensura:medium_quality_magic_crystal",
+   "count": 8
+  }
+ ]
+}

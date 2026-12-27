@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "tensura_anotherworld:wild_kobold",
+  "tensura_anotherworld:wild_pixie",
+  "tensura_anotherworld:wild_dryad",
+  "tensura_anotherworld:wild_insectar"
+ ]
+}

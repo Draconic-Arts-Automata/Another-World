@@ -1,0 +1,5 @@
+{
+ "from": "tensura:black_spider",
+ "to": "tensura:knight_spider",
+ "min_density": 25000
+}

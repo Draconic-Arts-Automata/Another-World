@@ -1,0 +1,1 @@
+{ "type": "tensura_anotherworld:infusion", "min_density": 5000, "input": { "tag": "c:storage_blocks/raw_iron" }, "result": { "id": "tensura:magic_ore_block" }, "time": 10800 }

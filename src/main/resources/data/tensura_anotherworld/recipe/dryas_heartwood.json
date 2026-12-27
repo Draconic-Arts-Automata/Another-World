@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tensura_anotherworld:dryas_log"
+  },
+  {
+   "item": "tensura_anotherworld:dryas_log"
+  },
+  {
+   "item": "tensura_anotherworld:dryas_log"
+  },
+  {
+   "item": "tensura_anotherworld:dryas_log"
+  },
+  {
+   "item": "tensura:elemental_essence"
+  }
+ ],
+ "result": {
+  "id": "tensura_anotherworld:dryas_heartwood",
+  "count": 1
+ }
+}

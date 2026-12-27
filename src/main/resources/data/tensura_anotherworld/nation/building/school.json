@@ -1,0 +1,93 @@
+{
+    "zone":  "town",
+    "job":  "teacher",
+    "workers":  1,
+    "provides":  {
+                     "school":  8
+                 },
+    "priority":  6,
+    "key":  {
+                "F":  "minecraft:spruce_planks",
+                "P":  "minecraft:oak_planks",
+                "L":  "minecraft:dark_oak_log",
+                "R":  "minecraft:dark_oak_planks",
+                "G":  "minecraft:glass_pane",
+                "T":  "minecraft:lantern",
+                "A":  "minecraft:air",
+                "D":  "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+                "E":  "minecraft:spruce_door[half=lower,facing=south,hinge=right]",
+                "d":  "minecraft:spruce_door[half=upper,facing=south,hinge=left]",
+                "e":  "minecraft:spruce_door[half=upper,facing=south,hinge=right]",
+                "X":  "minecraft:lectern[facing=south]",
+                "Y":  "minecraft:oak_stairs[facing=north]",
+                "Z":  "minecraft:bookshelf"
+            },
+    "layers":  [
+                   [
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PZAAXAAZP",
+                       "PAAAAAAAP",
+                       "PAYYAYYAP",
+                       "PAAAAAAAP",
+                       "PAYYAYYAP",
+                       "PAAAAAAAP",
+                       "PAAAAAATP",
+                       "LPPPDEPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPdePPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPPPPPL"
+                   ],
+                   [
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR"
+                   ]
+               ]
+}

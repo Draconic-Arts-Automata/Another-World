@@ -1,0 +1,14 @@
+{
+ "replace": false,
+ "values": [
+  "tensura_anotherworld:lesser_elemental",
+  "tensura_anotherworld:medium_elemental",
+  "tensura_anotherworld:greater_elemental",
+  "tensura_anotherworld:elemental_lord",
+  "tensura_anotherworld:fairy_queen",
+  "tensura_anotherworld:dryad_sovereign",
+  "tensura_anotherworld:insect_lord",
+  "tensura_anotherworld:dragonoid",
+  "tensura_anotherworld:true_dragonoid"
+ ]
+}

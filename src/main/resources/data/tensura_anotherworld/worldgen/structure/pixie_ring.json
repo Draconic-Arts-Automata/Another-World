@@ -1,0 +1,114 @@
+{
+ "type": "tensura_anotherworld:hamlet",
+ "biomes": "#tensura_anotherworld:has_structure/pixie_ring",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "race": "tensura_anotherworld:pixie",
+ "centre": {
+  "key": {
+   "g": "minecraft:grass_block",
+   "r": "minecraft:red_mushroom",
+   "b": "minecraft:brown_mushroom",
+   "f": "minecraft:allium",
+   "l": "minecraft:lily_of_the_valley"
+  },
+  "layers": [
+   [
+    "ggggggg",
+    "ggggggg",
+    "ggggggg",
+    "ggggggg",
+    "ggggggg",
+    "ggggggg",
+    "ggggggg"
+   ],
+   [
+    " rfbfr ",
+    "r     b",
+    "f     l",
+    "b     f",
+    "l     r",
+    "b     f",
+    " rlbfr "
+   ]
+  ]
+ },
+ "houses": [
+  {
+   "key": {
+    "P": "minecraft:moss_block",
+    "T": "minecraft:mushroom_stem[up=false,down=false,north=true,south=true,east=true,west=true]",
+    "G": "minecraft:glass_pane",
+    "R": "minecraft:red_mushroom_block[up=true,down=false,north=true,south=true,east=true,west=true]",
+    "A": "minecraft:air"
+   },
+   "layers": [
+    [
+     "       ",
+     " PPPPP ",
+     " PPPPP ",
+     " PPPPP ",
+     " PPPPP ",
+     " PPPPP ",
+     "       "
+    ],
+    [
+     "       ",
+     " TTTTT ",
+     " TSAsT ",
+     " TAAAT ",
+     " TAAAT ",
+     " TTATT ",
+     "       "
+    ],
+    [
+     "       ",
+     " TGTGT ",
+     " TAAAT ",
+     " GAAAG ",
+     " TAAAT ",
+     " TTATT ",
+     "       "
+    ],
+    [
+     "RRRRRRR",
+     "RRRRRRR",
+     "RRRRRRR",
+     "RRRRRRR",
+     "RRRRRRR",
+     "RRRRRRR",
+     "RRRRRRR"
+    ],
+    [
+     "       ",
+     " RRRRR ",
+     " RRRRR ",
+     " RRRRR ",
+     " RRRRR ",
+     " RRRRR ",
+     "       "
+    ],
+    [
+     "       ",
+     "       ",
+     "  RRR  ",
+     "  RRR  ",
+     "  RRR  ",
+     "       ",
+     "       "
+    ]
+   ]
+  }
+ ],
+ "count": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 3,
+  "max_inclusive": 5
+ },
+ "radius": 10,
+ "professions": [
+  "minecraft:cleric",
+  "minecraft:librarian"
+ ]
+}

@@ -1,0 +1,5 @@
+{ "race": "tensura:orc", "weight": 2, "title": "Horde", "aggression": 0.8,
+  "offers": [ { "item": "minecraft:porkchop", "count": 12 }, { "item": "tensura:monster_leather_c", "count": 2 }, { "item": "minecraft:bone", "count": 16 }, { "item": "tensura:raw_spear_toro_meat", "count": 4 } ],
+  "wants": [ { "item": "minecraft:bread", "count": 24 }, { "item": "minecraft:cooked_beef", "count": 12 }, { "item": "minecraft:iron_ingot", "count": 8 }, { "item": "tensura:hipokute_flower", "count": 6 } ],
+  "membership": { "words": "tensura_anotherworld.allegiance", "entrance": "tensura_anotherworld:strength", "leaders": true, "enemies": [ "tensura_anotherworld:ogre" ],
+    "ranks": [ { "id": "newcomer" }, { "id": "resident", "contribution": 10 }, { "id": "trusted", "contribution": 40, "realm": 3 }, { "id": "elder", "contribution": 100, "realm": 15 } ] } }

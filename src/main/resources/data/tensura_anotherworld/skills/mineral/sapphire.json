@@ -1,0 +1,8 @@
+{
+  "order": 210,
+  "cost": 3,
+  "ores": [
+    { "stone": "alltheores:sapphire_ore", "deepslate": "alltheores:deepslate_sapphire_ore" },
+    { "stone": "iceandfire:sapphire_ore" }
+  ]
+}

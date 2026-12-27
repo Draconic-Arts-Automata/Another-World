@@ -1,0 +1,33 @@
+{
+ "body": "tensura_anotherworld:dryad",
+ "male_names": [
+  "Ash",
+  "Rowan",
+  "Elm",
+  "Alder",
+  "Oakheart"
+ ],
+ "female_names": [
+  "Willow",
+  "Hazel",
+  "Laurel",
+  "Myrtle",
+  "Linden",
+  "Briar"
+ ],
+ "skin_tones": [
+  "#C8D8A8",
+  "#B8C890",
+  "#D8C8A0"
+ ],
+ "hair_colors": [
+  "#5A8A3A",
+  "#3A6A2A",
+  "#A0C060",
+  "#D8A040"
+ ],
+ "eye_colors": [
+  "#3A7D44",
+  "#C9A227"
+ ]
+}

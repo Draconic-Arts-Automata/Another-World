@@ -1,0 +1,12 @@
+{
+  "scale": 1.25,
+  "abilities": ["fly"],
+  "attributes": {
+    "minecraft:generic.attack_damage": 6,
+    "minecraft:generic.armor": 6,
+    "minecraft:generic.armor_toughness": 4,
+    "minecraft:generic.knockback_resistance": 0.5
+  },
+  "look": "tensura_anotherworld:demon_lord",
+  "aura": "tensura_anotherworld:demon_aura"
+}

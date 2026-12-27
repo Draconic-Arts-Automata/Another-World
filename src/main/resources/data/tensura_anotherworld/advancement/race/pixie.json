@@ -1,0 +1,14 @@
+{
+ "criteria": {
+  "race": {
+   "trigger": "tensura_anotherworld:race",
+   "conditions": {
+    "races": [
+     "tensura_anotherworld:pixie",
+     "tensura_anotherworld:fairy_noble",
+     "tensura_anotherworld:fairy_queen"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "structures": [
+  {
+   "structure": "tensura_anotherworld:kobold_caravan",
+   "weight": 1
+  },
+  {
+   "structure": "tensura_anotherworld:insectar_hive",
+   "weight": 1
+  },
+  {
+   "structure": "tensura_anotherworld:pixie_ring",
+   "weight": 1
+  },
+  {
+   "structure": "tensura_anotherworld:dryad_grove",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 44,
+  "separation": 14,
+  "salt": 1162039
+ }
+}

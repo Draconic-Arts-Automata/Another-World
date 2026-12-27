@@ -1,0 +1,8 @@
+{
+  "type": "tensura_anotherworld:hell_place",
+  "kind": "crimson_keep",
+  "biomes": "tensura:underworld_red_sands",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

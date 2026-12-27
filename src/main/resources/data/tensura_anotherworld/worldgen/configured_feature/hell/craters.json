@@ -1,0 +1,22 @@
+{
+  "type": "tensura_anotherworld:hell_growth",
+  "config": {
+    "shape": "crater",
+    "blocks": [
+      {
+        "Name": "minecraft:magma_block"
+      },
+      {
+        "Name": "minecraft:blackstone"
+      },
+      {
+        "Name": "tensura_anotherworld:demon_ash"
+      }
+    ],
+    "min_height": 3,
+    "max_height": 7,
+    "min_width": 6,
+    "max_width": 13,
+    "lean": 0
+  }
+}

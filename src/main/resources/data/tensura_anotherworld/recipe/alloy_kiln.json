@@ -1,0 +1,32 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "tensura_anotherworld:machine_enabled",
+   "machine": "alloy_kiln"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "I": {
+   "tag": "c:ingots/iron"
+  },
+  "S": {
+   "item": "tensura:magic_ore_shard"
+  },
+  "H": {
+   "item": "minecraft:hopper"
+  },
+  "K": {
+   "item": "tensura:kiln"
+  }
+ },
+ "pattern": [
+  "SHS",
+  "IKI",
+  "III"
+ ],
+ "result": {
+  "id": "tensura_anotherworld:alloy_kiln"
+ }
+}

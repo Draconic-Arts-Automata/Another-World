@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "tensura_anotherworld:block/lord_altar_top",
+  "bottom": "tensura_anotherworld:block/spirit_rock",
+  "side": "tensura_anotherworld:block/lord_altar_side"
+ }
+}

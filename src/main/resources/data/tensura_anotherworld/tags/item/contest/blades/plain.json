@@ -1,0 +1,24 @@
+{
+ "values": [
+  "minecraft:stone_sword",
+  "tensura:stone_short_sword",
+  "tensura:stone_long_sword",
+  "tensura:stone_great_sword",
+  "tensura:stone_katana",
+  "tensura:stone_kodachi",
+  "tensura:stone_tachi",
+  "tensura:stone_odachi",
+  "tensura:stone_spear",
+  "tensura:stone_scythe",
+  "minecraft:golden_sword",
+  "tensura:golden_short_sword",
+  "tensura:golden_long_sword",
+  "tensura:golden_great_sword",
+  "tensura:golden_katana",
+  "tensura:golden_kodachi",
+  "tensura:golden_tachi",
+  "tensura:golden_odachi",
+  "tensura:golden_spear",
+  "tensura:golden_scythe"
+ ]
+}

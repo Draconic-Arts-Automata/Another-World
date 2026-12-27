@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Form Parts</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#d9b25a}a:hover{color:#f2cf7c}
+</style>
+</helmet>
+<div style="width: 1400px; box-sizing: border-box; padding: 48px; background: #17141c; color: #ece6da; font-family: 'Segoe UI', system-ui, sans-serif; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h1 style="margin: 0; font-size: 40px; font-weight: 600; letter-spacing: 0.5px">Form Parts</h1>
+<p style="margin: 0; font-size: 15px; color: #bdb4c6">Hand-placed sources for the awakened forms' sculpted parts (Tensura: Another World). The demon wing is the right wing seen from behind, its root at the left edge; bone, claw pixels are extruded two voxels thick, membrane one; glowing pixels light up in the dark. The halo is seen from above; the emblem sits on the chest. One pixel = half a model pixel (32 per block).</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+<sc-for list="{{sprites}}" as="s" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 14px; background: #221e29; border-radius: 6px; align-items: center">
+<canvas ref="{{s.big}}" style="{{s.css}}"></canvas>
+<canvas ref="{{s.one}}" style="image-rendering: pixelated; background: #2c2734"></canvas>
+<div style="font-size: 13px; color: #ddd5c8; text-align: center; word-break: break-all">{{s.label}}</div>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1400,"height":900}}'>
+const SPRITES = /*SPRITES*/[
+{"name": "demon_wing", "w": 48, "h": 40, "glow": "V", "thick": "KBbcC",
+ "pal": {"K": "#1b1121", "B": "#3b2a47", "b": "#64507a", "c": "#e2d6be", "C": "#8e806c", "e": "#14081a", "M": "#260d2c", "m": "#3a1543", "n": "#552060", "v": "#7c1934", "V": "#ff3a52"},
+ "rows": [
+"................c..............................c",
+"................Cc.......................bbbbbcc",
+"................KC.............bbbbbbbbbbBBBBBC.",
+"...............bbbbbbbbbbbbbbbbBBBBBBBBBBnnMMe..",
+"..............bbBBKKBBBBBBBBBBBnnnnnnnnnnnMMe...",
+"............bbBBKKnKKbBBnnnnnnnnnnnnnnnnMMe.....",
+"..........bbBBKKnnbBbBnbBBnnnnnmmmmmmmMMe.......",
+"........bbBBKKnnnnbBmbBmnbBBmmmmmmmmmMMe........",
+"......bbBBKKnnnnmmbBmbBmnmnbBBmmmmmmMMe.........",
+"....bbBBKKnvnnmmmmbBmmbBmmnmnbBBmmmMMe..........",
+"..bbBBKKnnnvmmmmmmbBmmmbBmmmnmvbBBmMMe..........",
+"bbBBKKnnnnmmvmmmmmmbBmmbBmmmmmvmnbBBMe..........",
+"BBKKnnnnmmmmVmmmmmmbBmmmbBmmmmmvnmnbBBe.........",
+"KKnnnnmmmmmmmvmmmmmbBmmmmbBmmmmmVmnmnbBB........",
+"nnnnmmmmmmmmmvmmmmmbBmmmmbBmmmvmmvmmnmMbBB......",
+"nnmmmmmmmmmmmmvmmmmbBmmmmmbBmmmvmmmmmmmmMbBB....",
+"mmmmmmmmmmmmmmvmmmmbBmmmmmmbBmmvmmmmmmmmmMMbBB..",
+"mmmmmmmmmmmmmmvmmmmbBmmmmmmbBmmmVmmmmmmmmmmMMbCc",
+"mmmmmmmmmmmmmmmvmmmmbBmmmmmmbBmmmvmmmmmmmMMe....",
+"mmmmmmmmmmmmmmmvmmmmbBmmmmvmmbBmmvmmmmmMMe......",
+"mmmmmmmmmmmmmmmvmmmmbBmmmmmvmmbBmmvmmMMe........",
+"mmmmmmmmmmmmmmmmvmmmbBmmmmmvmmbBmmvMMe..........",
+"mmmmvmmmmmmmmmmmvmmmbBmmmmmmvmmbBmMMe...........",
+"mmmmmvmmmmmmmmmmvmmmbBmmmmmmVmmmbBMe............",
+"mmmmmvmmmmmmmmmmmvmmbBmmmmmmmvmmbBMe............",
+"mmmmmmVmmmmmmmmmmvmmbBmmmmmmmmvmmbBe............",
+"mmmmmmvmmmmmvmmmmmmmbBmmmmmmmmvmmMbB............",
+"mmmmmmmvmmmmvmmmmmmmmbBmmmmmmmmvmmbBe...........",
+"mmmmmmmvmmmmmVmmmmmmmbBmmmmmmmmmmmMbB...........",
+"mmmmmmmmmmmmmvmmmmmmmbBmmmmmmmmmmmmMbB..........",
+"MMMMMMMMmmmmmmvmmmmmmbBmmmmmmmmmmmmMbB..........",
+"eeeeeeeemmmmmmmmmmmmmbBmmmmmmmmmmmmmMbC.........",
+"........eMmmmmmmmmmmmbBmmmmmmmmMMe....c.........",
+".............eMmmmmmmbBmmmmmMMe.................",
+"................eMmmmmbBmmMMe...................",
+"..................eMmmbBMMe.....................",
+"...................eMmbBMe......................",
+"....................eMbBe.......................",
+".....................eCB........................",
+"......................c........................."
+]},
+{"name": "hero_halo", "w": 24, "h": 24, "glow": "wGgoO", "thick": "wGgoO",
+ "pal": {"w": "#ffffff", "G": "#fff3b0", "g": "#ffd54a", "o": "#e0a52a", "O": "#b07818"},
+ "rows": [
+"...........ww...........",
+"...........GG...........",
+".......ooGGGGGgoo.......",
+"...w..oGgooooooggo..w...",
+"....GgGoo......oogG.....",
+"....ggo..........ogg....",
+"...oGo............ogo...",
+"..oGo..............ogo..",
+"..ogo..............ogo..",
+"..Go................og..",
+"..go................og..",
+"wogo................ogow",
+"wogo................ogow",
+"..go................og..",
+"..go................og..",
+"..ogo..............ogo..",
+"..ogo..............ogo..",
+"...ogo............ogo...",
+"....ggo..........oOg....",
+"....GggoO......ooOgG....",
+"...w..oOOooooooOOo..w...",
+".......oogOOOOgoo.......",
+"...........oo...........",
+"...........GG..........."]},
+{"name": "hero_emblem", "w": 12, "h": 14, "glow": "y",
+ "pal": {"s": "#eef3f8", "S": "#9aa6b4", "d": "#5d6878", "O": "#a0671a", "o": "#c98e1c", "g": "#ffd54a", "y": "#ffe27a", "r": "#7a2a2a"},
+ "rows": [
+".....ss.....",
+"...y.sS.y...",
+"....ysSy....",
+".y.gysSyg.y.",
+"..ggosSogg..",
+"yggoosSooggy",
+"..ggosSogg..",
+".y.gosSog.y.",
+"....osSo....",
+"..OOddddOO..",
+".....dd.....",
+".....rr.....",
+".....rr.....",
+".....yy....."]}
+]/*END*/;
+
+function paint(el, s, k) {
+  if (!el) return;
+  el.width = s.w * k;
+  el.height = s.h * k;
+  const ctx = el.getContext('2d');
+  ctx.clearRect(0, 0, el.width, el.height);
+  for (let y = 0; y < s.h; y++) {
+    const row = s.rows[y] || '';
+    for (let x = 0; x < s.w; x++) {
+      const c = s.pal[row[x]];
+      if (!c) continue;
+      ctx.fillStyle = c;
+      ctx.fillRect(x * k, y * k, k, k);
+    }
+  }
+}
+
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      sprites: SPRITES.map((s) => {
+        const k = Math.max(4, Math.floor(288 / Math.max(s.w, s.h)));
+        return {
+          label: s.name.split('/').pop() + '  ' + s.w + 'x' + s.h,
+          css: 'width: ' + s.w * k + 'px; height: ' + s.h * k + 'px; image-rendering: pixelated; background: #2c2734',
+          big: (el) => paint(el, s, k),
+          one: (el) => paint(el, s, 1)
+        };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

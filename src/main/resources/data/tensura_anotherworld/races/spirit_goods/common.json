@@ -1,0 +1,92 @@
+{
+ "offers": [
+  {
+   "price": {
+    "item": "minecraft:honey_bottle",
+    "count": 4
+   },
+   "ware": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "uses": 8
+  },
+  {
+   "price": {
+    "item": "minecraft:amethyst_shard",
+    "count": 16
+   },
+   "ware": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "uses": 8
+  },
+  {
+   "price": {
+    "item": "minecraft:glow_berries",
+    "count": 16
+   },
+   "ware": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "uses": 8
+  },
+  {
+   "price": {
+    "item": "minecraft:golden_carrot",
+    "count": 6
+   },
+   "ware": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "uses": 8
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 2
+   },
+   "ware": {
+    "item": "tensura:elemental_essence",
+    "count": 1
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 3
+   },
+   "ware": {
+    "item": "tensura_anotherworld:dryas_sapling",
+    "count": 1
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 6
+   },
+   "ware": {
+    "item": "tensura_anotherworld:dryas_heartwood",
+    "count": 1
+   },
+   "uses": 2
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 4
+   },
+   "ware": {
+    "item": "minecraft:experience_bottle",
+    "count": 8
+   },
+   "uses": 4
+  }
+ ]
+}

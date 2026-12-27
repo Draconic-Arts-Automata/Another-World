@@ -1,0 +1,48 @@
+{
+ "offers": [
+  {
+   "price": {
+    "item": "minecraft:popped_chorus_fruit",
+    "count": 12
+   },
+   "ware": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "uses": 8
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "ware": {
+    "item": "minecraft:ender_pearl",
+    "count": 2
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "ware": {
+    "item": "minecraft:chorus_fruit",
+    "count": 8
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 5
+   },
+   "ware": {
+    "item": "tensura:space_elemental_shard",
+    "count": 1
+   },
+   "uses": 4
+  }
+ ]
+}

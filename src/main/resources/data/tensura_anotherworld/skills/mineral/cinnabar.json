@@ -1,0 +1,7 @@
+{
+  "order": 110,
+  "cost": 1,
+  "ores": [
+    { "stone": "alltheores:cinnabar_ore", "deepslate": "alltheores:deepslate_cinnabar_ore" }
+  ]
+}

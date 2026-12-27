@@ -1,0 +1,78 @@
+{
+    "zone":  "fishing",
+    "job":  "fisher",
+    "workers":  2,
+    "beds":  1,
+    "key":  {
+                "F":  "minecraft:birch_planks",
+                "P":  "minecraft:birch_planks",
+                "L":  "minecraft:stripped_birch_log",
+                "R":  "minecraft:spruce_planks",
+                "G":  "minecraft:glass_pane",
+                "T":  "minecraft:lantern",
+                "A":  "minecraft:air",
+                "D":  "minecraft:birch_door[half=lower,facing=south,hinge=left]",
+                "E":  "minecraft:birch_door[half=lower,facing=south,hinge=right]",
+                "d":  "minecraft:birch_door[half=upper,facing=south,hinge=left]",
+                "e":  "minecraft:birch_door[half=upper,facing=south,hinge=right]",
+                "h":  "minecraft:light_blue_bed[part=head,facing=north]",
+                "f":  "minecraft:light_blue_bed[part=foot,facing=north]",
+                "X":  "minecraft:barrel[facing=up]"
+            },
+    "layers":  [
+                   [
+                       "FFFFFFF",
+                       "FFFFFFF",
+                       "FFFFFFF",
+                       "FFFFFFF",
+                       "FFFFFFF",
+                       "FFFFFFF",
+                       "FFFFFFF"
+                   ],
+                   [
+                       "LPPPPPL",
+                       "PhAAAAP",
+                       "PfAAAAP",
+                       "PAAAAAP",
+                       "PXAAAAP",
+                       "PAAAATP",
+                       "LPPDEPL"
+                   ],
+                   [
+                       "LPPPPPL",
+                       "PAAAAAP",
+                       "PAAAAAP",
+                       "GAAAAAG",
+                       "PAAAAAP",
+                       "PAAAAAP",
+                       "LPPdePL"
+                   ],
+                   [
+                       "LPPPPPL",
+                       "PAAAAAP",
+                       "PAAAAAP",
+                       "GAAAAAG",
+                       "PAAAAAP",
+                       "PAAAAAP",
+                       "LPPAAPL"
+                   ],
+                   [
+                       "LPPPPPL",
+                       "PAAAAAP",
+                       "PAAAAAP",
+                       "PAAAAAP",
+                       "PAAAAAP",
+                       "PAAAAAP",
+                       "LPPPPPL"
+                   ],
+                   [
+                       "RRRRRRR",
+                       "RRRRRRR",
+                       "RRRRRRR",
+                       "RRRRRRR",
+                       "RRRRRRR",
+                       "RRRRRRR",
+                       "RRRRRRR"
+                   ]
+               ]
+}

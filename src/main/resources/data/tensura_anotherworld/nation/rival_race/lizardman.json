@@ -1,0 +1,5 @@
+{ "race": "tensura:lizardman", "weight": 2, "title": "Tribe", "aggression": 0.5,
+  "offers": [ { "item": "minecraft:salmon", "count": 8 }, { "item": "tensura:raw_serpent_meat", "count": 4 }, { "item": "minecraft:prismarine_shard", "count": 6 }, { "item": "tensura:serpent_scale", "count": 2 } ],
+  "wants": [ { "item": "minecraft:iron_ingot", "count": 6 }, { "item": "minecraft:bread", "count": 16 }, { "item": "tensura:low_potion", "count": 2 } ],
+  "membership": { "words": "tensura_anotherworld.allegiance", "entrance": "tensura_anotherworld:strength", "leaders": true,
+    "ranks": [ { "id": "newcomer" }, { "id": "resident", "contribution": 10 }, { "id": "trusted", "contribution": 40, "realm": 3 }, { "id": "elder", "contribution": 100, "realm": 15 } ] } }

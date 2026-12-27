@@ -1,0 +1,7 @@
+{
+  "cooldown": 30,
+  "duration": 12,
+  "range": 24,
+  "power": 1,
+  "per_stage": 0.5
+}

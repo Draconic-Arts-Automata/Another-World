@@ -1,0 +1,11 @@
+{
+  "kind": "clear",
+  "target": "tensura:greater_daemon",
+  "count": 3,
+  "rank": "A",
+  "reward": {
+    "id": "tensura:gold_coin",
+    "count": 1
+  },
+  "renown": 3
+}

@@ -1,0 +1,34 @@
+{
+  "body": "tensura:orc",
+  "skin_tones": [
+    "#8A9A5B",
+    "#7A8A4B",
+    "#9AA66B"
+  ],
+  "hair_colors": [
+    "#1B1B1B",
+    "#3B2416"
+  ],
+  "eye_colors": [
+    "#B03A2E",
+    "#C9A227"
+  ],
+  "male_names": [
+    "Bulg",
+    "Gorg",
+    "Brug",
+    "Durg",
+    "Harg",
+    "Morg",
+    "Thrug",
+    "Zurg"
+  ],
+  "female_names": [
+    "Gerda",
+    "Brugga",
+    "Mogra",
+    "Ursa",
+    "Haga",
+    "Torna"
+  ]
+}

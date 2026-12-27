@@ -1,0 +1,7 @@
+{
+  "order": 250,
+  "cost": 4,
+  "ores": [
+    { "stone": "forbidden_arcanus:arcane_crystal_ore", "deepslate": "forbidden_arcanus:deepslate_arcane_crystal_ore" }
+  ]
+}

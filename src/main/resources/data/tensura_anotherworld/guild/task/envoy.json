@@ -1,0 +1,13 @@
+{
+  "kind": "escort",
+  "target": "nations:person",
+  "count": 1,
+  "rank": "C",
+  "reward": {
+    "id": "tensura:silver_coin",
+    "count": 5
+  },
+  "renown": 1.5,
+  "foe": "minecraft:vindicator",
+  "foes": 3
+}

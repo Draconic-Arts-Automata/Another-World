@@ -1,0 +1,25 @@
+{
+  "type": "tensura_anotherworld:hell_growth",
+  "config": {
+    "shape": "spire",
+    "blocks": [
+      {
+        "Name": "minecraft:blackstone"
+      },
+      {
+        "Name": "minecraft:obsidian"
+      },
+      {
+        "Name": "minecraft:magma_block"
+      }
+    ],
+    "min_height": 12,
+    "max_height": 38,
+    "min_width": 2,
+    "max_width": 5,
+    "lean": 0.3,
+    "tip": {
+      "Name": "minecraft:crying_obsidian"
+    }
+  }
+}

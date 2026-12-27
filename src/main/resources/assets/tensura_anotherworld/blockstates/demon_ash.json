@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "tensura_anotherworld:block/demon_ash",
+        "y": 0
+      },
+      {
+        "model": "tensura_anotherworld:block/demon_ash",
+        "y": 90
+      },
+      {
+        "model": "tensura_anotherworld:block/demon_ash",
+        "y": 180
+      },
+      {
+        "model": "tensura_anotherworld:block/demon_ash",
+        "y": 270
+      }
+    ]
+  }
+}

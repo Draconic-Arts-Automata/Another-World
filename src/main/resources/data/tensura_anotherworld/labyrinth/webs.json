@@ -1,0 +1,62 @@
+{
+ "from": 11,
+ "to": 15,
+ "rooms": 6,
+ "blocks": {
+  "floor": "minecraft:deepslate_tiles",
+  "wall": "minecraft:deepslate_bricks",
+  "roof": "minecraft:cobbled_deepslate",
+  "lamp": "minecraft:verdant_froglight"
+ },
+ "monsters": [
+  {
+   "entity": "tensura:black_spider",
+   "weight": 4
+  },
+  {
+   "entity": "tensura:evil_centipede",
+   "weight": 3
+  },
+  {
+   "entity": "tensura:leech_lizard",
+   "weight": 2
+  },
+  {
+   "entity": "tensura:hover_lizard",
+   "weight": 2
+  }
+ ],
+ "count": 6,
+ "guardian": {
+  "entity": "tensura:knight_spider",
+  "weight": 2
+ },
+ "chests": 3,
+ "loot": "tensura_anotherworld:chests/labyrinth_webs",
+ "prize": [
+  {
+   "item": "tensura:silver_coin",
+   "count": 4
+  }
+ ],
+ "fee": [
+  {
+   "item": "tensura:bronze_coin",
+   "count": 10
+  }
+ ],
+ "deepen": [
+  {
+   "item": "minecraft:stone_bricks",
+   "count": 96
+  },
+  {
+   "item": "tensura:low_quality_magic_crystal",
+   "count": 16
+  },
+  {
+   "item": "tensura:medium_quality_magic_crystal",
+   "count": 2
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "order": 280,
+  "cost": 6,
+  "ores": [
+    { "stone": "draconicevolution:overworld_draconium_ore", "deepslate": "draconicevolution:deepslate_draconium_ore" }
+  ]
+}

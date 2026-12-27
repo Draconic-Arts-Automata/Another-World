@@ -1,0 +1,11 @@
+{
+  "kind": "kill",
+  "target": "minecraft:zombie",
+  "count": 8,
+  "rank": "F",
+  "reward": {
+    "id": "tensura:bronze_coin",
+    "count": 8
+  },
+  "renown": 0.5
+}

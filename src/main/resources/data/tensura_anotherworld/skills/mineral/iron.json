@@ -1,0 +1,7 @@
+{
+  "order": 50,
+  "cost": 1,
+  "ores": [
+    { "stone": "minecraft:iron_ore", "deepslate": "minecraft:deepslate_iron_ore" }
+  ]
+}

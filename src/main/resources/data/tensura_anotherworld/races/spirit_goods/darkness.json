@@ -1,0 +1,48 @@
+{
+ "offers": [
+  {
+   "price": {
+    "item": "minecraft:ink_sac",
+    "count": 12
+   },
+   "ware": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "uses": 8
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "ware": {
+    "item": "minecraft:sculk",
+    "count": 8
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 2
+   },
+   "ware": {
+    "item": "minecraft:crying_obsidian",
+    "count": 2
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 6
+   },
+   "ware": {
+    "item": "minecraft:echo_shard",
+    "count": 1
+   },
+   "uses": 2
+  }
+ ]
+}

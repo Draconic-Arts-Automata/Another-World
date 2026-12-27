@@ -1,0 +1,42 @@
+{
+ "structures": [
+  {
+   "structure": "tensura_anotherworld:hamlet_elf",
+   "weight": 1
+  },
+  {
+   "structure": "tensura_anotherworld:hamlet_dwarf",
+   "weight": 1
+  },
+  {
+   "structure": "tensura_anotherworld:hamlet_beastfolk",
+   "weight": 1
+  },
+  {
+   "structure": "tensura_anotherworld:hamlet_goblin",
+   "weight": 1
+  },
+  {
+   "structure": "tensura_anotherworld:hamlet_orc",
+   "weight": 1
+  },
+  {
+   "structure": "tensura_anotherworld:hamlet_lizardman",
+   "weight": 1
+  },
+  {
+   "structure": "tensura_anotherworld:hamlet_ogre",
+   "weight": 1
+  },
+  {
+   "structure": "tensura_anotherworld:hamlet_human",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 40,
+  "separation": 12,
+  "salt": 1749261
+ }
+}

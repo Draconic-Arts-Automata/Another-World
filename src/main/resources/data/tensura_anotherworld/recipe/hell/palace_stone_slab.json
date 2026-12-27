@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "tensura_anotherworld:palace_stone"
+    }
+  },
+  "result": {
+    "id": "tensura_anotherworld:palace_stone_slab",
+    "count": 6
+  }
+}

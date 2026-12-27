@@ -1,0 +1,145 @@
+{
+ "kind": "tournament",
+ "venue": "arena",
+ "hours": [
+  0,
+  24
+ ],
+ "days": 3,
+ "notice_days": 2,
+ "rest_days": 7,
+ "every_days": 28,
+ "costs": [
+  {
+   "tag": "c:foods",
+   "count": 32
+  }
+ ],
+ "visitors": 8,
+ "gives": {
+  "mood": 8,
+  "mood_days": 3,
+  "renown": 5
+ },
+ "stalls": [
+  "tensura_anotherworld:festival_cook"
+ ],
+ "sign_up": {
+  "from": [
+   "player",
+   "follower"
+  ],
+  "least": 1,
+  "most": 16,
+  "team": [
+   1,
+   3
+  ],
+  "fee": {
+   "item": "tensura:bronze_coin",
+   "count": 10
+  }
+ },
+ "prizes": [
+  {
+   "place": 1,
+   "items": [
+    {
+     "item": "tensura:silver_coin",
+     "count": 5
+    }
+   ],
+   "renown": 3
+  },
+  {
+   "place": 2,
+   "items": [
+    {
+     "item": "tensura:silver_coin",
+     "count": 2
+    }
+   ],
+   "renown": 1
+  },
+  {
+   "place": [
+    3,
+    4
+   ],
+   "items": [
+    {
+     "item": "tensura:bronze_coin",
+     "count": 40
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "minutes": 4,
+  "fill": 8,
+  "wait_seconds": 60,
+  "harder_each_round": 0.08,
+  "forbid": {
+   "items": [
+    "minecraft:totem_of_undying"
+   ],
+   "skills": [
+    "tensura:escape",
+    "tensura:teleport",
+    "tensura:warp_portal",
+    "tensura:reincarnation"
+   ]
+  },
+  "champions": [
+   {
+    "race": "tensura_anotherworld:ogre",
+    "strength": [
+     1.0,
+     1.25
+    ]
+   },
+   {
+    "race": "tensura_anotherworld:lizardman",
+    "strength": [
+     0.9,
+     1.1
+    ]
+   },
+   {
+    "race": "tensura_anotherworld:beastfolk",
+    "strength": [
+     0.9,
+     1.15
+    ]
+   },
+   {
+    "race": "tensura_anotherworld:human",
+    "strength": [
+     0.75,
+     1.1
+    ]
+   },
+   {
+    "race": "tensura_anotherworld:orc",
+    "strength": [
+     0.9,
+     1.1
+    ]
+   },
+   {
+    "race": "tensura_anotherworld:dwarf",
+    "strength": [
+     0.8,
+     1.0
+    ]
+   },
+   {
+    "race": "tensura_anotherworld:kobold",
+    "strength": [
+     0.7,
+     0.95
+    ]
+   }
+  ]
+ }
+}

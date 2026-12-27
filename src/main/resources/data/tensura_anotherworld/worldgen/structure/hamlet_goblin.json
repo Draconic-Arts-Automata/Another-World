@@ -1,0 +1,399 @@
+{
+ "type": "tensura_anotherworld:hamlet",
+ "biomes": "#tensura_anotherworld:has_structure/hamlet_goblin",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "race": "tensura_anotherworld:goblin",
+ "centre": {
+  "key": {
+   "B": "minecraft:barrel[facing=up]",
+   "C": "minecraft:mossy_cobblestone",
+   "G": "minecraft:spruce_fence",
+   "M": "minecraft:coarse_dirt",
+   "Z": "minecraft:campfire[lit=true]",
+   "e": "minecraft:stripped_spruce_log[axis=z]",
+   "l": "minecraft:stripped_spruce_log[axis=x]",
+   "t": "minecraft:lantern[hanging=false]"
+  },
+  "layers": [
+   [
+    "  MMM  ",
+    " MMMMM ",
+    "MMCCCMM",
+    "MMCCCMM",
+    "MMCCCMM",
+    " MMMMM ",
+    "  MMM  "
+   ],
+   [
+    "  B    ",
+    "  lll G",
+    " e   e ",
+    " e Z e ",
+    " e   e ",
+    "G lll  ",
+    "    B  "
+   ],
+   [
+    "       ",
+    "      G",
+    "       ",
+    "       ",
+    "       ",
+    "G      ",
+    "       "
+   ],
+   [
+    "       ",
+    "      t",
+    "       ",
+    "       ",
+    "       ",
+    "t      ",
+    "       "
+   ]
+  ]
+ },
+ "houses": [
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "C": "minecraft:mossy_cobblestone",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:green_bed[part=foot,facing=north]",
+    "G": "minecraft:spruce_fence",
+    "H": "minecraft:green_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:spruce_log[axis=y]",
+    "M": "minecraft:coarse_dirt",
+    "P": "minecraft:packed_mud",
+    "R": "tensura:thatch_block[axis=y]",
+    "T": "minecraft:lantern[hanging=true]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]"
+   },
+   "layers": [
+    [
+     "         ",
+     "   CCC   ",
+     "  CMMMC  ",
+     " CMMMMMC ",
+     " CMMMMMC ",
+     " CMMMMMC ",
+     "  CMMMC  ",
+     "   CCC   ",
+     "         "
+    ],
+    [
+     "         ",
+     "   LPL   ",
+     "  PAAAP  ",
+     " LHAAAHL ",
+     " PFAsAFP ",
+     " LASASAL ",
+     "  PBAKP  ",
+     "   LDL   ",
+     "         "
+    ],
+    [
+     "         ",
+     "   LPL   ",
+     "  PAAAP  ",
+     " LAAAAAL ",
+     " GAAAAAG ",
+     " LAAAAAL ",
+     "  PAAAP  ",
+     "   LdL   ",
+     "         "
+    ],
+    [
+     "   RRR   ",
+     "  RLPLR  ",
+     " RPAAAPR ",
+     "RLAAAAALR",
+     "RPAATAAPR",
+     "RLAAAAALR",
+     " RPAAAPR ",
+     "  RLPLR  ",
+     "   RRR   "
+    ],
+    [
+     "         ",
+     "   RRR   ",
+     "  RRRRR  ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     "  RRRRR  ",
+     "   RRR   ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "   RRR   ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "   RRR   ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "   RRR   ",
+     "   RRR   ",
+     "   RRR   ",
+     "         ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "    R    ",
+     "         ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "C": "minecraft:mossy_cobblestone",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:green_bed[part=foot,facing=north]",
+    "G": "minecraft:spruce_fence",
+    "H": "minecraft:green_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:spruce_log[axis=y]",
+    "M": "minecraft:coarse_dirt",
+    "P": "minecraft:packed_mud",
+    "R": "tensura:thatch_block[axis=y]",
+    "T": "minecraft:lantern[hanging=true]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]"
+   },
+   "layers": [
+    [
+     "         ",
+     "   CCC   ",
+     "  CMMMC  ",
+     " CMMMMMC ",
+     " CMMMMMC ",
+     " CMMMMMC ",
+     "  CMMMC  ",
+     "   CCC   ",
+     "         "
+    ],
+    [
+     "         ",
+     "   LPL   ",
+     "  PAAAP  ",
+     " LHAAAHL ",
+     " PFAsAFP ",
+     " LASASAL ",
+     "  PBAKP  ",
+     "   LDL   ",
+     "         "
+    ],
+    [
+     "         ",
+     "   LPL   ",
+     "  PAAAP  ",
+     " LAAAAAL ",
+     " GAAAAAG ",
+     " LAAAAAL ",
+     "  PAAAP  ",
+     "   LdL   ",
+     "         "
+    ],
+    [
+     "   RRR   ",
+     "  RLPLR  ",
+     " RPAAAPR ",
+     "RLAAAAALR",
+     "RPAATAAPR",
+     "RLAAAAALR",
+     " RPAAAPR ",
+     "  RLPLR  ",
+     "   RRR   "
+    ],
+    [
+     "         ",
+     "   RRR   ",
+     "  RRRRR  ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     "  RRRRR  ",
+     "   RRR   ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "   RRR   ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "   RRR   ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "   RRR   ",
+     "   RRR   ",
+     "   RRR   ",
+     "         ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "         ",
+     "    R    ",
+     "         ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "C": "minecraft:mossy_cobblestone",
+    "D": "minecraft:spruce_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:green_bed[part=foot,facing=north]",
+    "G": "minecraft:spruce_fence",
+    "H": "minecraft:green_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:spruce_log[axis=y]",
+    "M": "minecraft:coarse_dirt",
+    "P": "minecraft:packed_mud",
+    "R": "tensura:thatch_block[axis=y]",
+    "T": "minecraft:lantern[hanging=true]",
+    "d": "minecraft:spruce_door[half=upper,facing=south,hinge=left]"
+   },
+   "layers": [
+    [
+     "         ",
+     "   CCC   ",
+     "  CMMMC  ",
+     " CMMMMMC ",
+     " CMMMMMC ",
+     " CMMMMMC ",
+     " CMMMMMC ",
+     " CMMMMMC ",
+     "  CMMMC  ",
+     "   CCC   ",
+     "         "
+    ],
+    [
+     "         ",
+     "   LPL   ",
+     "  PAsAP  ",
+     " LHAAAHL ",
+     " PFAsAFP ",
+     " LHASAHL ",
+     " PFASAFP ",
+     " LAAsAAL ",
+     "  PBAKP  ",
+     "   LDL   ",
+     "         "
+    ],
+    [
+     "         ",
+     "   LPL   ",
+     "  PAAAP  ",
+     " LAAAAAL ",
+     " GAAAAAG ",
+     " LAAAAAL ",
+     " GAAAAAG ",
+     " LAAAAAL ",
+     "  PAAAP  ",
+     "   LdL   ",
+     "         "
+    ],
+    [
+     "   RRR   ",
+     "  RLPLR  ",
+     " RPAAAPR ",
+     "RLAAAAALR",
+     "RPAATAAPR",
+     "RLAAAAALR",
+     "RPAATAAPR",
+     "RLAAAAALR",
+     " RPAAAPR ",
+     "  RLPLR  ",
+     "   RRR   "
+    ],
+    [
+     "         ",
+     "   RRR   ",
+     "  RRRRR  ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     "  RRRRR  ",
+     "   RRR   ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "   RRR   ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "   RRR   ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "   RRR   ",
+     "   RRR   ",
+     "   RRR   ",
+     "   RRR   ",
+     "   RRR   ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  }
+ ],
+ "count": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 4,
+  "max_inclusive": 6
+ },
+ "radius": 12,
+ "professions": [
+  "minecraft:leatherworker",
+  "minecraft:fletcher",
+  "minecraft:farmer",
+  "minecraft:butcher"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "merchant",
+  "entity": "tensura:dwarf",
+  "weight": 1,
+  "renown": 45,
+  "stay_days": [1, 2],
+  "pays": [
+    {"item": "tensura:silver_coin", "count": [1, 2]} ],
+  "settles": false,
+  "sells": [
+    {"item": "tensura:low_magisteel_ingot", "count": 2, "price": {"item": "tensura:silver_coin", "count": 3}, "stock": 3},
+    {"item": "tensura:medium_quality_magic_crystal", "count": 2, "price": {"item": "tensura:silver_coin", "count": 2}, "stock": 3},
+    {"item": "tensura:basic_bows_schematic", "count": 1, "price": {"item": "tensura:silver_coin", "count": 2}, "stock": 1} ],
+  "buys": [
+    {"item": "minecraft:diamond", "count": 1, "price": {"item": "tensura:silver_coin", "count": 1}, "stock": 4} ] }

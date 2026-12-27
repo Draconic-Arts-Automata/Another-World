@@ -1,0 +1,19 @@
+{
+  "type": "tensura_anotherworld:hell_growth",
+  "config": {
+    "shape": "columns",
+    "blocks": [
+      {
+        "Name": "tensura_anotherworld:fluted_column",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    ],
+    "min_height": 9,
+    "max_height": 24,
+    "min_width": 1,
+    "max_width": 2,
+    "lean": 0.5
+  }
+}

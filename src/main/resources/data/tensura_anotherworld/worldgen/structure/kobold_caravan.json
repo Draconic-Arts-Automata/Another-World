@@ -1,0 +1,155 @@
+{
+ "type": "tensura_anotherworld:hamlet",
+ "biomes": "#tensura_anotherworld:has_structure/kobold_caravan",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "race": "tensura_anotherworld:kobold",
+ "centre": {
+  "key": {
+   "P": "minecraft:coarse_dirt",
+   "C": "minecraft:campfire[lit=true]",
+   "L": "minecraft:spruce_log[axis=x]",
+   "B": "minecraft:barrel[facing=up]"
+  },
+  "layers": [
+   [
+    "PPPPPPP",
+    "PPPPPPP",
+    "PPPPPPP",
+    "PPPPPPP",
+    "PPPPPPP",
+    "PPPPPPP",
+    "PPPPPPP"
+   ],
+   [
+    "       ",
+    "  L L  ",
+    " B   B ",
+    "   C   ",
+    " B   B ",
+    "  L L  ",
+    "       "
+   ]
+  ]
+ },
+ "houses": [
+  {
+   "key": {
+    "d": "minecraft:coarse_dirt",
+    "w": "minecraft:brown_wool",
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "H": "minecraft:red_bed[part=head,facing=north]",
+    "F": "minecraft:red_bed[part=foot,facing=north]"
+   },
+   "layers": [
+    [
+     "ddddd",
+     "ddddd",
+     "ddddd",
+     "ddddd",
+     "ddddd",
+     "ddddd"
+    ],
+    [
+     "wwwww",
+     "wSAsw",
+     "wABAw",
+     "wHAAw",
+     "wFAAw",
+     "wwAww"
+    ],
+    [
+     "wwwww",
+     "wAAAw",
+     "wAAAw",
+     "wAAAw",
+     "wAAAw",
+     "wwAww"
+    ],
+    [
+     " www ",
+     " www ",
+     " www ",
+     " www ",
+     " www ",
+     " www "
+    ],
+    [
+     "  w  ",
+     "  w  ",
+     "  w  ",
+     "  w  ",
+     "  w  ",
+     "  w  "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "d": "minecraft:coarse_dirt",
+    "w": "minecraft:orange_wool",
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "H": "minecraft:brown_bed[part=head,facing=north]",
+    "F": "minecraft:brown_bed[part=foot,facing=north]"
+   },
+   "layers": [
+    [
+     "ddddd",
+     "ddddd",
+     "ddddd",
+     "ddddd",
+     "ddddd",
+     "ddddd"
+    ],
+    [
+     "wwwww",
+     "wSAsw",
+     "wABAw",
+     "wHAAw",
+     "wFAAw",
+     "wwAww"
+    ],
+    [
+     "wwwww",
+     "wAAAw",
+     "wAAAw",
+     "wAAAw",
+     "wAAAw",
+     "wwAww"
+    ],
+    [
+     " www ",
+     " www ",
+     " www ",
+     " www ",
+     " www ",
+     " www "
+    ],
+    [
+     "  w  ",
+     "  w  ",
+     "  w  ",
+     "  w  ",
+     "  w  ",
+     "  w  "
+    ]
+   ]
+  }
+ ],
+ "count": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 3,
+  "max_inclusive": 5
+ },
+ "radius": 11,
+ "professions": [
+  "minecraft:cartographer",
+  "minecraft:armorer",
+  "minecraft:toolsmith",
+  "minecraft:weaponsmith",
+  "minecraft:leatherworker"
+ ]
+}

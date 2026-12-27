@@ -1,0 +1,120 @@
+// order of the story: = id | chapter | title | who | when(talk/auto/here/call)
+// journal: what the Story page says. goal kinds: item, advancement, dimension, place, event; "any" joins several with commas.
+chapter 1 | A New Life
+chapter 2 | A Place on the Map
+chapter 3 | The Silent Town
+chapter 4 | The Register
+chapter 5 | The Man Who Gave Names
+chapter 6 | The Night Without Names
+chapter 7 | The Lantern
+chapter 8 | Afterword
+= voice | 1 | A Voice in the Dark | voice | auto
+recap: In the dark between two lives, somebody held your hand and asked your name.
+= wick_meets | 1 | The Peddler | wick
+give: minecraft:bread 8, minecraft:lantern 1
+journal: Somebody with a bell is coming your way. Talk to him.
+recap: Wick, a kobold peddler, was the first to greet you. He gave you bread and a light, and called it an investment.
+= first_tool | 1 | A Tool of Your Own | wick
+journal: Wick says people here build their tools from parts. His bell needs silver.
+goal: item toolforge:pickaxe | Forge a pickaxe from a head, a binding and a handle
+goal: item tensura:silver_ingot | Smelt a silver ingot for Wick's bell
+hint: Head, binding, handle. Make the patterns from paper and two sticks. And don't forget my bell!
+recap: You made a tool from its parts and mended Wick's bell. Your ring is long, short, long.
+hint_who: wick
+= first_name | 1 | The First Name | wick
+journal: A monster without a name is nobody's friend. Give one a name.
+goal: advancement tensura:name_a_mob | Name a monster
+hint: Found anyone you like yet? Something small to start with. A goblin. A slime, if you want an easy life.
+recap: You gave a monster a name, and a bit of yourself with it. Wick told you of the Quiet: people who no longer know who they are.
+hint_who: wick
+= founded | 2 | A Dot on the Map | wick
+journal: Wick has seen towns fall silent on his round. One person with one friend is a campfire. Found a nation.
+goal: advancement tensura_anotherworld:nation/founded | Place a Nation Core
+hint: The core, {player}! The stone that says "we live here". I've got the ink out and everything.
+recap: You founded {nation}. Wick drew it on his map in ink, and stayed.
+hint_who: wick
+= dunmara_meets | 2 | The Unsigned Letter | dunmara
+journal: Your people need bread and roofs. A smith is on her way.
+goal: advancement tensura_anotherworld:nation/farm | Have your citizens work a farm
+goal: advancement tensura_anotherworld:nation/built | Have your citizens build something
+hint: A farm zone with a chest, then a construction zone. They know what to do. Mostly.
+recap: Dunmara Kettleblack, a smith, has a letter from her apprentice and can't read the name at the bottom.
+hint_who: wick
+= oszra_meets | 3 | Forty Lines | oszra
+give: vell_map
+journal: Dunmara's apprentice wrote to her, and she can't read the name under the letter. Make the nation strong enough to do something about it.
+goal: advancement tensura_anotherworld:nation/citizens_10 | Lead ten citizens
+goal: item tensura:low_magisteel_ingot | Make low magisteel
+hint: Ten names that stick, I said. And magisteel. I can count to ten, and I can tell iron from magisteel.
+recap: Captain Oszra of Vell came with eleven soldiers and a roster of forty lines. The rest of her people have become Hollow.
+hint_who: dunmara
+= tamsin_meets | 3 | The Register of Vell | tamsin | here
+journal: Captain Oszra's town, Vell, has fallen silent. Follow her map, get past the Hollow, and take the register from its stand in the town hall's cellar.
+goal: advancement tensura_anotherworld:story/found_vell | Find Vell
+goal: item tensura_anotherworld:register_of_vell | Take the Register of Vell
+hint: The map leads to Vell. The register is in the hall's cellar, under the bell. Lost the map? Ask, and I'll draw you another.
+recap: In Vell's cellar you found the register, and Tamsin Vale, a librarian from another world. The first name in the book was scratched out.
+hint_who: oszra
+= vell_return | 3 | A Loan | oszra
+hint: After you. I'll carry the apples.
+journal: Bring the register home and talk to Captain Oszra.
+goal: event home | Go back to your nation
+recap: The names aren't destroyed. Somebody has taken them, and what is taken can be given back.
+hint_who: tamsin
+= register | 4 | Four Places at Once | tamsin
+journal: The names aren't destroyed, only taken. Tamsin wants to keep yours in a network that notices when one goes missing.
+goal: item mekanism:steel_casing | Make a steel casing
+goal: item ae2:controller | Make an ME Controller
+hint: Steel casing, network controller. I'm on my third coffee substitute. It's made of acorns. Don't tell anyone who minds about acorns.
+recap: Tamsin put every name in {nation} into a network. The scratched-out name in five towns was Avarel, and nobody can hold on to it.
+hint_who: tamsin
+= noble | 4 | Metal That Remembers | dunmara
+journal: The first name in five towns was Avarel, and it won't stay in anyone's head. Dunmara wants to try it on a metal soaked in magicules.
+goal: any item tensura:mithril_ingot, item tensura:orichalcum_ingot | Make mithril or orichalcum
+hint: Mithril or orichalcum. Noble metal. You start from high magisteel, and you don't rush it.
+recap: Noble metal remembers. A lantern made of it could hold a name for ever.
+hint_who: dunmara
+= sedge_meets | 5 | An Acorn in a Coat | sedge
+journal: A smith can make a vessel for a name, but not keep it burning. Learn some magic, see the Nether, and somebody very old will want to talk to you.
+goal: any item ars_nouveau:source_gem, item irons_spellbooks:arcane_anvil, item occultism:golden_sacrificial_bowl, advancement tensura:youre_a_wizard, advancement tensura:elementalist | Take up a school of magic: a source gem, an Arcane Anvil, a golden bowl, a Tensura spell or a spirit's contract
+goal: dimension minecraft:the_nether | Stand in the Nether
+hint: Magic! Any of it. And the Nether, and then she'll come. She's very old, so be polite. Older than that. More polite than that.
+recap: Sedge told you about Avarel, who named ten thousand people and paid for the last child's life with his own name. He takes names to see if one fits.
+hint_who: wick
+= neighbours | 5 | Fires on the Hills | oszra
+journal: Avarel gave everything he had to save his people, his own name last of all. He'll come for the names in your nation. Warn the neighbours.
+goal: advancement tensura_anotherworld:nation/rival | Find another nation
+goal: any advancement tensura_anotherworld:nation/trade, advancement tensura_anotherworld:nation/peace, advancement tensura_anotherworld:nation/alliance, advancement tensura_anotherworld:nation/victory, advancement tensura_anotherworld:nation/joined | Make them listen: trade, make peace, ally, join them or win a war
+hint: The Rivals tab of your core shows who's out there. Trade with them, ally with them or beat them. I only need them to listen.
+recap: Your neighbours have silent streets of their own. They lit fires on the hills to show which road he takes.
+hint_who: oszra
+= wick_lost | 6 | Long, Short, Long | wick
+journal: They will come at night. When you are ready, talk to Captain Oszra near the heart of your town, and she'll sound the horn.
+goal: event siege | Hold your town through the night
+hint_who: oszra
+hint_scene: horn
+recap: The town stood through the night, but Wick lent a tall, tired stranger his name. He doesn't know you any more.
+= plan | 6 | Angry Won't Hold | dunmara
+journal: The town stood, but Wick lost his name. Talk to Dunmara.
+recap: Dunmara will build the Lantern of Names, and she'll make it warm.
+= lantern | 7 | The Lantern of Names | dunmara
+journal: A vessel for a name: noble metal to remember it, a part of the network to write it down, and pure magisteel for the wick.
+goal: item tensura_anotherworld:name_lantern | Craft the Lantern of Names
+hint: Mithril, orichalcum, pure magisteel, and a piece of that network. Look the Lantern of Names up, the recipe is all there.
+recap: The lantern is ready. It says your name back to you and doesn't stop.
+hint_who: dunmara
+= avarel_kneels | 7 | What Was Your Name? | avarel | auto
+journal: Go to the middle of your town after dark and light the lantern. Wear him down until he can stand still, and then choose your words.
+goal: event duel | Light the Lantern of Names at night, and face the one who comes
+hint: After dark, in the middle of town. Light it and hold your ground. And eat something first.
+recap: You faced Avarel under the light of the lantern, and the names went home.
+hint_who: dunmara
+= ending | 7 | In Ink | wick
+journal: Somebody is ringing a bell. Long, short, long.
+recap: Wick rang for you. Long, short, long.
+= crown | 8 | Afterword: Room for Other Hands | wick
+journal: The story is told. If you ever finish the Crown of Nations, your friends would like to see it.
+goal: item tensura_anotherworld:crown_of_nations | Craft the Crown of Nations
+hint: No hurry. I'm only selling pots. A crown, now that would be something. No hurry at all.
+recap: You put on the Crown of Nations, and there was room in it for other people's hands.
+hint_who: wick

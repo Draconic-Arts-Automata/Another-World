@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "tensura_anotherworld:palace_stone"
+  },
+  "result": {
+    "id": "tensura_anotherworld:palace_stone_stairs",
+    "count": 1
+  }
+}

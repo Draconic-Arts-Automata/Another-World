@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "dragon=storm,egg=false": {
+   "model": "tensura_anotherworld:block/storm_cradle"
+  },
+  "dragon=storm,egg=true": {
+   "model": "tensura_anotherworld:block/storm_cradle_egg"
+  },
+  "dragon=frost,egg=false": {
+   "model": "tensura_anotherworld:block/frost_cradle"
+  },
+  "dragon=frost,egg=true": {
+   "model": "tensura_anotherworld:block/frost_cradle_egg"
+  },
+  "dragon=flame,egg=false": {
+   "model": "tensura_anotherworld:block/flame_cradle"
+  },
+  "dragon=flame,egg=true": {
+   "model": "tensura_anotherworld:block/flame_cradle_egg"
+  },
+  "dragon=star,egg=false": {
+   "model": "tensura_anotherworld:block/star_cradle"
+  },
+  "dragon=star,egg=true": {
+   "model": "tensura_anotherworld:block/star_cradle_egg"
+  }
+ }
+}

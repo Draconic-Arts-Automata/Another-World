@@ -1,0 +1,35 @@
+Tensura: Another World
+Copyright (C) 2026 Draconic Arts Automata
+
+Tensura: Another World is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version. The full text of version 3 is in the file LICENSE.
+
+Additional permission under GNU GPL version 3 section 7
+
+If you modify Tensura: Another World, or any covered work, by linking or
+combining it with any of the works listed below (or a modified version of any
+of them), the copyright holder of Tensura: Another World grants you additional
+permission to convey the resulting work, and to run and convey Tensura: Another
+World together with those works, whatever the licenses of those works are. The
+Corresponding Source for such a combination does not have to include the source
+of the works listed below.
+
+  - Minecraft
+  - NeoForge, and the libraries that Minecraft and NeoForge load
+  - Tensura: Reincarnated, and the libraries it requires
+  - Draconic Arts Core
+  - Nations
+  - the optional mods that Tensura: Another World supports, such as Just Enough
+    Items, Jade and Tool Forge
+
+This permission covers only the code and other material of Tensura: Another
+World whose copyright is held by its copyright holder. It does not change, and
+cannot change, the license of any other work. In particular it does not cover
+ManasCore, which has its own copyright holders and its own license (the GNU
+General Public License, version 3 or later).
+
+If you modify this file's program, you may extend this permission to your
+version, but you are not obliged to do so. If you do not wish to do so, delete
+this permission from your version.

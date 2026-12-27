@@ -1,0 +1,96 @@
+{
+    "zone":  "storage",
+    "provides":  {
+                     "storage":  24
+                 },
+    "tier":  2,
+    "key":  {
+                "F":  "minecraft:stone_bricks",
+                "P":  "minecraft:cobblestone",
+                "L":  "minecraft:stone_bricks",
+                "R":  "minecraft:spruce_planks",
+                "G":  "minecraft:glass_pane",
+                "T":  "minecraft:lantern",
+                "A":  "minecraft:air",
+                "X":  "minecraft:barrel[facing=up]"
+            },
+    "layers":  [
+                   [
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PXXXXXXXP",
+                       "PXAAAAAXP",
+                       "PXAAAAAXP",
+                       "PXAAAAAXP",
+                       "PXAAAAAXP",
+                       "PXAAAAAXP",
+                       "PAAAAAATP",
+                       "LPPAAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PXXXXXXXP",
+                       "PXAAAAAXP",
+                       "PXAAAAAXP",
+                       "GXAAAAAXG",
+                       "PXAAAAAXP",
+                       "PXAAAAAXP",
+                       "PAAAAAAAP",
+                       "LPPAAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPAAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPAAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPPPPPL"
+                   ],
+                   [
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR"
+                   ]
+               ]
+}

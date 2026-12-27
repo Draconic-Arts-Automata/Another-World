@@ -1,0 +1,9 @@
+{
+  "order": 120,
+  "cost": 1.5,
+  "ores": [
+    { "stone": "tensura:silver_ore", "deepslate": "tensura:deepslate_silver_ore" },
+    { "stone": "alltheores:silver_ore", "deepslate": "alltheores:deepslate_silver_ore" },
+    { "stone": "iceandfire:silver_ore", "deepslate": "iceandfire:deepslate_silver_ore" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "criteria": {
+  "race": {
+   "trigger": "tensura_anotherworld:race",
+   "conditions": {
+    "races": [
+     "tensura_anotherworld:lesser_elemental",
+     "tensura_anotherworld:medium_elemental",
+     "tensura_anotherworld:greater_elemental",
+     "tensura_anotherworld:elemental_lord"
+    ]
+   }
+  }
+ }
+}

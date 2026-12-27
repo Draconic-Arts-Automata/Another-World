@@ -1,0 +1,6 @@
+{
+ "entity": "tensura:hell_caterpillar",
+ "min_density": 25000,
+ "weight": 10,
+ "group": 2
+}

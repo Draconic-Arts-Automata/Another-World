@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "tensura_anotherworld:block/palace_stone",
+    "top": "tensura_anotherworld:block/palace_stone",
+    "side": "tensura_anotherworld:block/palace_stone"
+  }
+}

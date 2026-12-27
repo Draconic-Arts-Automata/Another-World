@@ -1,0 +1,7 @@
+{
+  "order": 270,
+  "cost": 6,
+  "ores": [
+    { "stone": "alltheores:iridium_ore", "deepslate": "alltheores:deepslate_iridium_ore" }
+  ]
+}

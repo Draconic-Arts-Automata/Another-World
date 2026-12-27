@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "ultimate": {
+   "trigger": "tensura_anotherworld:ultimate",
+   "conditions": {
+    "skills": [
+     "abaddon",
+     "metis",
+     "surya",
+     "terra_mater",
+     "shub_niggurath",
+     "indra",
+     "vayu"
+    ]
+   }
+  }
+ }
+}

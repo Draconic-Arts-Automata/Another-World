@@ -1,0 +1,133 @@
+{
+ "type": "tensura_anotherworld:hamlet",
+ "biomes": "#tensura_anotherworld:has_structure/insectar_hive",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "race": "tensura_anotherworld:insectar",
+ "centre": {
+  "key": {
+   "m": "minecraft:packed_mud",
+   "M": "minecraft:mud_bricks",
+   "h": "minecraft:honey_block",
+   "f": "minecraft:dandelion",
+   "o": "minecraft:poppy"
+  },
+  "layers": [
+   [
+    "mmmmmmm",
+    "mmmmmmm",
+    "mmmmmmm",
+    "mmmmmmm",
+    "mmmmmmm",
+    "mmmmmmm",
+    "mmmmmmm"
+   ],
+   [
+    "f o f o",
+    "o     f",
+    "   M   ",
+    "f MhM o",
+    "   M   ",
+    "o     f",
+    "f o f o"
+   ],
+   [
+    "       ",
+    "       ",
+    "   M   ",
+    "  MhM  ",
+    "   M   ",
+    "       ",
+    "       "
+   ],
+   [
+    "       ",
+    "       ",
+    "       ",
+    "   h   ",
+    "       ",
+    "       ",
+    "       "
+   ]
+  ]
+ },
+ "houses": [
+  {
+   "key": {
+    "m": "minecraft:packed_mud",
+    "M": "minecraft:mud_bricks",
+    "C": "minecraft:honeycomb_block",
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]"
+   },
+   "layers": [
+    [
+     "mmmmmmm",
+     "mmmmmmm",
+     "mmmmmmm",
+     "mmmmmmm",
+     "mmmmmmm",
+     "mmmmmmm",
+     "mmmmmmm"
+    ],
+    [
+     " MMMMM ",
+     "MAASAAM",
+     "MAAAAAM",
+     "MBAAAsM",
+     "MAAAAAM",
+     "MAAAAAM",
+     " MMAMM "
+    ],
+    [
+     " MCCCM ",
+     "MAAAAAM",
+     "CAAAAAC",
+     "CAAAAAC",
+     "CAAAAAC",
+     "MAAAAAM",
+     " MMAMM "
+    ],
+    [
+     "  MMM  ",
+     " MAAAM ",
+     "MAAAAAM",
+     "MAAAAAM",
+     "MAAAAAM",
+     " MAAAM ",
+     "  MMM  "
+    ],
+    [
+     "       ",
+     "  CCC  ",
+     " CMMMC ",
+     " CMMMC ",
+     " CMMMC ",
+     "  CCC  ",
+     "       "
+    ],
+    [
+     "       ",
+     "       ",
+     "   M   ",
+     "  MMM  ",
+     "   M   ",
+     "       ",
+     "       "
+    ]
+   ]
+  }
+ ],
+ "count": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 3,
+  "max_inclusive": 5
+ },
+ "radius": 12,
+ "professions": [
+  "minecraft:mason",
+  "minecraft:farmer",
+  "minecraft:weaponsmith"
+ ]
+}

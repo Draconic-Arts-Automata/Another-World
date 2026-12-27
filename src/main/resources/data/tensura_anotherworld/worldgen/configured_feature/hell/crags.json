@@ -1,0 +1,16 @@
+{
+  "type": "tensura_anotherworld:hell_growth",
+  "config": {
+    "shape": "spire",
+    "blocks": [
+      {
+        "Name": "tensura_anotherworld:gilded_rock"
+      }
+    ],
+    "min_height": 14,
+    "max_height": 40,
+    "min_width": 3,
+    "max_width": 7,
+    "lean": 0.35
+  }
+}

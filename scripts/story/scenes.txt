@@ -1,0 +1,338 @@
+// The story of SlimePack. tools/story.py turns this into data/tensura_anotherworld/story/scene/*.json.
+// "name: words" is a line, "-: words" is narration, "* words [flag]" is a reply with its own lines indented below it.
+// {player} is the player, {nation} is their nation.
+
+# voice
+-: Dark. No up, no down. You remember a street, a noise, and then not remembering anything at all.
+voice: Another one. Come closer, I can't see you well.
+voice: You had a life. It's gone, and I'm sorry. I see they've found you a body. Give it time. Nobody likes theirs on the first day.
+voice: Before you go through. What was your name?
+* {player}.
+    voice: {player}. ... No. No, that isn't it either.
+    voice: It's a good one, though. Keep hold of it.
+* Why do you want to know?
+    voice: I ask everybody. One of them is bound to get it right.
+* I don't remember.
+    voice: Yes, you do. Look again. It's {player}. It's right there, on the top.
+    voice: You've no idea how lucky you are.
+voice: Go on. You're letting the light in.
+-: Something lets go of your hand. You hadn't noticed it was holding on.
+
+# wick_meets
+-: A bell jingles, stops, and jingles again somewhat nearer.
+wick: Don't bite! I'm a merchant. Biting a merchant is bad luck, it's practically law.
+wick: Oh, you're new. No, no, don't look at your hands like that, they're very nice hands. Everyone does that on the first day.
+* Where am I?
+    wick: East of the river and west of anything worth buying. I'm mapping it as I go.
+* Did you hear a voice, before?
+    wick: Me? I was born here, the ordinary way. But newcomers all say it. Somebody in the dark who asks your name.
+    wick: I used to think it was a nice touch.
+* What are you?
+    wick: A kobold! Finest merchants under the sky, and we'll tell you so ourselves.
+wick: Wick's my name. Peddler. I sell pots, news and good advice, and the advice is free because nobody pays for it.
+wick: And you're... {player}. Good. Say it out loud now and then. Names matter here more than wherever you came from.
+wick: Here, bread and a light. Call it an investment. You look like somebody who's going to need a great many pots one day.
+wick: You'll want a proper tool before dark. Folk here don't make them whole, they make the parts: a head, a binding, a handle. And if you find silver, show me. My bell's gone sour.
+
+# first_tool
+wick: Let me see. Head, binding, handle... and it stayed together! You'd be surprised how many don't.
+wick: And silver! Hold the bell. No, by the handle. There.
+-: He rubs the silver along the rim until it rings clear.
+wick: Every customer gets their own ring, you know. Two short for the widow at Marl. One long for the twins. I never forget a customer.
+* What's mine?
+    wick: Yours? Hm. Long, short, long. There. Now you're in the book.
+* How many customers do you have?
+    wick: Two hundred and twelve. Well... it was two hundred and twelve. I'll come to that.
+wick: Now, business. You'll want company. There are monsters all over these woods who have no names, and they are nobody's friend and nobody's neighbour.
+wick: Give one a name and that changes. It'll grow, it'll stand by you, it'll know who it is. But it isn't free. The name comes out of you, a bit of your own strength each time.
+wick: So pick one you like. And don't go handing them out like sweets. I've heard stories about a man who did.
+
+# first_name
+wick: Well, look at that. Standing up straight and everything. That's what a name does.
+wick: How do you feel?
+* Tired.
+    wick: You should. You gave away something real. It grows back, if you leave it time.
+* Like I made a promise.
+    wick: Ha! That's exactly what it is. Most people need years to work that out.
+wick: Listen. I said two hundred and twelve customers. I went round in spring and rang at every door.
+wick: At nineteen of them, somebody opened and looked at the bell, and at me, and didn't know what either of us was for.
+wick: Not ill. Not hurt. I asked the widow at Marl her name, and she thought about it, politely, for the whole time it took me to leave.
+wick: On the road they call it the Quiet. It's been moving this way.
+* What causes it?
+    wick: If I knew, I'd sell it to somebody and be rid of it.
+* Then we should be ready.
+    wick: "We." You see, that's why I gave you the bread.
+wick: One person with one friend is a campfire. You need walls and beds and too many people to forget all at once. You need a nation, and there's a stone for that. Craft a Nation Core and put it down somewhere you'd mind losing.
+
+# founded
+wick: {nation}! I've put it on the map. In ink. I don't use ink for just anybody.
+-: He turns the map round. There is a small, careful dot, and beside it a kobold drawn waving.
+wick: I thought I might stay a while. My feet hurt, and you'll need someone who knows what things cost.
+* You're the first citizen.
+    wick: Oh. Well. I have something in my eye. It's the ink.
+* You'll pay for your own bread.
+    wick: Naturally! I'll take it out of what you owe me for the first lot.
+wick: Now. People need feeding and people need roofs, in that order. A farm zone with a chest next to it, then a construction zone. Get your people working and stand back.
+wick: And I've rung for a friend. She's a smith, she's rude, and she's the best there is.
+
+# dunmara_meets
+-: A dwarf is hitting one of your walls with a hammer. Not angrily. She listens after each blow.
+dunmara: Who laid this?
+* My people did.
+    dunmara: Hm. Tell them it's straight. Don't tell them I said so.
+* Who are you?
+    dunmara: I asked first. It's straight, is all. You don't often see straight.
+dunmara: Dunmara Kettleblack. Wick rang for me. Three times round the forge, that beast, until I put my boots on.
+dunmara: I'll be plain. I don't need a town, I've had four. I need somewhere the post still arrives.
+-: She takes out a letter that has been folded and unfolded until it is soft as cloth.
+dunmara: This came from my apprentice. Eleven years under my roof. I taught that child to hold tongs. It's all in here, how the new shop's doing, the baby, the lot.
+dunmara: And down there, where it's signed, I can see the ink. I can see it's a word. I can't read it.
+dunmara: I remember the burnt thumb and the terrible singing. I can't find the name.
+* I'm sorry.
+    dunmara: Don't be sorry. Be useful.
+* The Quiet did that?
+    dunmara: That's what the beast calls it. I call it theft.
+dunmara: So I'm staying where somebody means to do something about it. You'll have a proper forge out of me. Bring this place up to ten names that stick, and I'll believe you're serious.
+dunmara: And get some magisteel made. Low grade will do. Iron doesn't frighten anything that matters.
+
+# oszra_meets
+-: She comes to the edge of your land and stops exactly on the border, as if there were a line drawn there. She is very large, and she has slept in her armour.
+oszra: I ask leave to enter. Captain Oszra, of the watch of Vell. I have eleven soldiers in the trees behind me. They won't come out unless you say so.
+* Come in. All of you.
+    oszra: You didn't ask what we want.
+    oszra: ... Thank you. It's been some time since a gate opened.
+* What do you want here? [wary]
+    oszra: Good. You should ask that. I'd have asked it.
+    oszra: Bread for eleven. A wall to stand on. We'll earn both.
+oszra: This is the roster of my watch. Forty lines. I wrote every one of them myself.
+-: Eleven names. Twenty-nine lines on which there is ink, and your eye slides off it.
+oszra: I ordered a full muster, and eleven came, and I thought: that's right, eleven. It took me a day to count the beds.
+oszra: The rest are still at Vell. They stand in the streets. They don't eat. If you come near them, they put out their hands and reach for your face.
+oszra: We called them the Hollow. I shouldn't. They're my people.
+* Can they be helped?
+    oszra: I don't know. Nobody who stayed to find out came back to tell me.
+* We'll go to Vell.
+    oszra: I hoped you'd say that. I'd have gone alone, and that would have been the end of the roster.
+oszra: Here's a map. I've marked the town hall. The Register of Vell is kept in there, every name since the founding. If anything in that town still remembers, it's that book.
+oszra: Go armed. And if you must strike them down, do it. They come apart like smoke. I've seen the same ones standing there the next evening.
+
+# tamsin_meets
+-: You lift the book off its stand. Behind you, very quietly, someone cocks a crossbow.
+tamsin: Say your name. Right now, please, no thinking.
+* {player}!
+    tamsin: Oh, thank God. Sorry. Sorry. They can't, you see. It's the only test that works.
+* You first.
+    tamsin: ... That'll do. They never argue. It's one of the sad things about them.
+tamsin: Tamsin Vale. I've been in this cellar nine days with a sack of apples and that book.
+tamsin: You're new here too, aren't you? You've got the look. I was a night librarian, in Leeds, in 1994. Then there were some icy steps, and a voice in the dark that asked my name. I thought, typical, there's a form.
+* What's a Leeds?
+    tamsin: Never mind. It rains there.
+* It asked me as well.
+    tamsin: It asks everybody. I've started to find that interesting.
+tamsin: So. The register. Look, not at the names, at the *paper*. They fade in order. Not by street, not by age. By the order they were written down.
+tamsin: And the first line in the book isn't faded at all. Somebody's scratched it out. With a fingernail, by the looks of it. Over and over.
+* Whose name was it?
+    tamsin: That's the question, isn't it? The town's three hundred years old. Whoever stood on line one is who all of this started with.
+* So it begins with one person.
+    tamsin: It nearly always does. I could show you a whole shelf of them.
+tamsin: Take me to your town, would you? And bring the book. I've a horrible idea, and I need a smith, and a lot of electricity.
+
+# vell_return
+-: Captain Oszra holds the Register of Vell in both hands. She reads the twenty-nine blank lines as slowly as the rest.
+oszra: You met them.
+* I fought them.
+    oszra: Then you gave them a night's rest. I choose to see it like that.
+* They tried to hold on to me.
+    oszra: Yes. They're not hunting. They're asking.
+tamsin: That's what I wanted to say, actually. The names aren't destroyed. I've seen burnt books, and this isn't that. This is a *loan*. Somebody took them out and hasn't brought them back.
+oszra: Then they can be returned.
+tamsin: Everything can be returned. You'd be amazed what turns up.
+-: The captain closes the book. It takes her a moment to let go of it.
+oszra: My eleven will stand your wall. Not for the bread. Find me whoever has my people, {player}, and I'll walk in front of you when you go to ask for them.
+tamsin: And I need that machine of yours. Steel casings, and one of those network controllers. He's eaten names off paper, off stone, and out of people's heads. I'd like to see him try a catalogue.
+
+# register
+tamsin: It's beautiful. It hums. Right: every name in {nation}, in the network, in four places at once, checked against each other every second.
+dunmara: It's a cupboard that counts.
+tamsin: It's a cupboard that *notices*. If one goes missing, the other three know what it was.
+-: She has pinned five sheets to the wall. Five town registers, copied by hand. On each, the first line is a black scratch.
+tamsin: Wick got me these. Five towns, a hundred miles apart, all founded within ten years. All with the same first citizen, and all scratched out the same way.
+tamsin: But he was in a hurry. He only ruined the ink. You can still feel the pen. Give me your finger. Here.
+* A... V... A...
+    tamsin: R, E, L. Avarel.
+* I can't make it out.
+    tamsin: Neither could I, for a week. A, V, A, R, E, L. Avarel.
+-: The lamp dips. Every bell on Wick's pack rings, once, together.
+dunmara: Nobody say that again until I've made something to put it in.
+tamsin: It didn't stick, did you notice? I've written it down, and I'm already having to look at the paper to remember it. It's like holding water.
+dunmara: Because there's nothing holding it. Iron won't. Low steel won't. My old master used to say there were metals so soaked in magicules they'd remember who last touched them. Mithril. Orichalcum. Bring me either. I want to try something.
+
+# noble
+dunmara: Shh. Listen.
+-: She taps the ingot and says a word to it under her breath. For a while afterwards, the metal goes on saying it.
+dunmara: Four breaths. Iron doesn't manage one. It's *possible*, then. A vessel that holds a name on its own, with nobody there to remember it.
+* What did you say to it?
+    dunmara: My own. I'm not a fool. I know where that one is.
+* How long would we need?
+    dunmara: For ever would be good.
+dunmara: But I'm a smith. I can make the lantern. I don't know what makes a name *stay* lit in it. That's root and leaf and moonlight, and I've no patience with any of it.
+dunmara: You need someone old. And I mean trees-old. So pick up some proper magic, any school, I don't care which. And go and stand in the Nether for a bit. Things there burn without being used up. I want you to have seen it.
+wick: I know somebody who's trees-old! I'll ring. It may take a while. She doesn't run.
+
+# sedge_meets
+-: You didn't see her arrive. There was a tree by the path, and you have a feeling that yesterday there wasn't.
+sedge: You smell of somewhere that burns. Good. Sit. I'm going to tell you something long, and you'll want to interrupt.
+sedge: I'm called Sedge. I was an acorn in a man's coat pocket. He planted me the winter his people stopped dying, so there'd be something to show for it.
+* Avarel's people.
+    sedge: Ah. You've found it. Say it again, would you? I like to hear it. I lose it by evening.
+* Whose coat?
+    sedge: You know whose. The librarian made you feel it with your finger.
+sedge: He woke up here as you did, in the wrong body, with nothing. He gave a goblin a name because it was cold and he was lonely. Then he gave another. He built the first nation of monsters there ever was.
+sedge: Ten thousand, he named. Every one himself. He said a clerk could do it, but then it would be a clerk's name.
+sedge: Then came a winter with a sickness in it. The nameless die of such things. The named have something to hold on to. So he sat in the snow and gave out names, day and night, until he'd nothing left in him to pay with.
+sedge: And there was one more child.
+* He used his own.
+    sedge: He used his own. He gave the last thing he had. And she lived.
+* What happened?
+    sedge: He looked for something to pay with, and there was one thing left. It was his own name. He gave it. And she lived.
+sedge: In the morning ten thousand people woke up well, and a stranger was sitting in the snow. They were kind to him. They gave him soup. They asked him who he was.
+-: The leaves above you move, though there is no wind.
+sedge: He takes names to try them on, child. That's all it is. Three hundred years of trying them on, and not one has ever fitted. He doesn't know he's breaking anything.
+sedge: He stands at the door where your kind come in, and he asks every one of you. I think he hopes that one day somebody will say it.
+* The voice in the dark.
+    sedge: Yes. He held your hand, I expect. He was always good with the frightened ones.
+* Then we tell him his name.
+    sedge: With what? It runs out of you like water. It would run out of him, too. You need the lantern, and he must be standing still.
+sedge: He'll come here. You have so many names in one place now, and you've lit them up so prettily. Warn your neighbours. If yours go, theirs are next.
+
+# neighbours
+oszra: I've had riders from three borders. They know you now. Some of them even like you.
+oszra: They've all got a street where nobody answers. Every one of them thought it was only theirs, and was ashamed of it.
+* Will they stand with us?
+    oszra: They'll light fires when they see him, so we'll know which road he takes. It's more than they've ever done for each other.
+* It doesn't change what we have to do.
+    oszra: No. But I've stood on walls alone, and I've stood on walls with fires on the hills. The second is better.
+-: As she says it, there is a light on the furthest hill. Then on the next one.
+oszra: ... That's early.
+oszra: Listen to me. They'll come at night, the Hollow, in front of him, the way leaves come before a storm. Stand near the heart of the town. Don't let them put their hands on your face.
+oszra: Tell me when you're ready, and I'll sound the horn. Get your guards fed, get your people in, and don't be proud about armour.
+
+# horn
+oszra: Fires on four hills now. Say the word, and I'll sound the horn.
+* Sound it. [do:siege]
+    oszra: Stay by me. If you hear someone asking your name tonight, don't answer.
+* Not yet.
+    oszra: Then don't be long. They won't be.
+
+# wick_lost
+-: It's almost light. People are calling to each other from door to door, just names, back and forth. You count them. You find Wick sitting on his pack by the wall.
+wick_lost: Good morning! Are you looking for someone?
+* Wick. It's me.
+    wick_lost: I'm afraid I don't... Is that a person? It's a nice sound. Short.
+* Are you hurt?
+    wick_lost: I don't believe so. It's kind of you to ask.
+wick_lost: I seem to have rather a lot of pots. I was wondering if they were yours.
+-: He is holding the bell by the wrong end. He shakes it, and nothing rings.
+wick_lost: Somebody came by in the night. Very tall, very tired. He asked if he might borrow something. I said yes. He seemed to need it so badly.
+wick_lost: Was that wrong? You've gone quiet.
+* No. That was like you.
+    wick_lost: Was it? Oh, good.
+* We're going to get it back.
+    wick_lost: All right. I'll wait here, then. I don't seem to have anywhere to be.
+-: In his book, by the light of the window, two hundred and twelve customers. On the last page, in the newest ink: {player}. Long, short, long.
+
+# plan
+dunmara: I've been to see him. He tried to sell me a pot. He'd forgotten that was what he was doing halfway through.
+dunmara: I've made a lot of things for money. I'm making this one angry.
+sedge: Make it warm, smith. Angry won't hold.
+dunmara: ... Warm, then.
+tamsin: I've worked out what goes in it. A name needs somewhere to be *written*, that's my part, the storage. Something that remembers, that's the metals. And something that burns and isn't used up.
+* What do I bring?
+    dunmara: Mithril and orichalcum for the frame. Pure magisteel for the wick. Don't laugh. A thinking part out of that network. I'll show you how it goes together.
+* Will it bring Wick back?
+    sedge: If *he* gives the names back, they'll go home by themselves. They want to. That's what names are for.
+oszra: And when it's lit, he'll see it from the other side of the world. There won't be a horn that time. It'll just be him.
+dunmara: The Lantern of Names. Craft it, and bring it to me before you go lighting anything.
+
+# lantern
+-: Dunmara holds the lantern up. It's not lit, and there's light in it anyway, the way there is in snow.
+dunmara: Say something to it. Go on. Something you'd mind losing.
+* {player}.
+    -: The lantern says it back in your voice, and goes on, and does not stop.
+* Wick.
+    -: The lantern says it back in your voice, and goes on, and does not stop. Somewhere down the street, a bell gives half a ring.
+dunmara: ... That'll do it. That'll do.
+dunmara: He'll fight you. Not because he's wicked. Try taking a blanket off someone who's freezing.
+sedge: When he's tired enough to stand still, *then* say it. Not before. He won't hear you over the others.
+oszra: I said I'd walk in front of you.
+* Walk next to me.
+    oszra: ... Next to you, then.
+* Guard the town, Captain.
+    oszra: Then I'll have the wall. If he gets past you, he won't get past me.
+tamsin: It's written on the inside of the lid. In case it slips. A, V, A, R, E, L.
+dunmara: Go to the middle of your town, after dark, and light it. We'll leave our doors open. He'll want to see that.
+
+# avarel_kneels
+-: He's on one knee in the grass. Up close he isn't tall at all. He is wearing a very old coat, and one of the pockets has been carefully sewn shut.
+avarel: It's bright. Is it morning? I was meant to... there was one more child.
+avarel: I'm sorry about the noise. They all talk at once. I only wanted to find mine and go home.
+avarel: You came through my door. I remember the hand. What was your name?
+* Avarel. [named]
+    avarel: ... No. That's not yours.
+    -: The lantern says it after you. And again. It doesn't fade.
+    avarel: That's...
+    avarel: That's *mine*.
+    -: He says it himself, very carefully, like a man putting his weight on a mended leg.
+    avarel_named: Avarel. I had a coat. I had an acorn in it. There was a goblin with cold feet, and I called him Pip, because he was so small. I *had* that. I had all of it.
+    avarel_named: These aren't mine. Oh. Oh, these are all somebody's. Take them. Quickly, take them home, somebody will be waiting up.
+    -: They go past you like birds, thousands of them, and each one is saying itself.
+    avarel_named: Did she live? The last one?
+    * She lived.
+        avarel_named: Then it was a fair price. I'd just forgotten what I'd bought.
+    * They all lived. They built five towns.
+        avarel_named: Five! I'd only planned the one.
+    avarel_named: Don't do it as I did, {player}. Don't pay for everyone alone. Let them carry some.
+    -: The coat is empty before it reaches the ground. The seam on the pocket has come open.
+* It's over. Let them go. [struck]
+    avarel: I can't. If I put them down I won't be anyone.
+    -: You lift the lantern and strike. It isn't hard. He'd been standing up for three hundred years out of nothing but politeness.
+    avarel: Oh. It's quiet. It's... thank you. I'm sorry, I never caught your...
+    -: They go past you like birds, thousands of them, and each one is saying itself.
+    -: You listen until the last one has gone. None of them was his.
+-: Behind you, in the town, somebody is ringing a bell as if to break it. Long, short, long.
+
+# ending
+wick: LONG, SHORT, LONG! That's you! That's yours! {player}! I'm Wick! I'm *Wick!* I sell pots!
+* Good morning, Wick.
+    wick: It's a tremendous morning! I've apologised to four people and overcharged two!
+* I missed you.
+    wick: I was here the whole time. I just wasn't... in. Thank you for not letting my rooms.
+wick: The widow at Marl shouted at me for ringing so early. By name! I've never been so happy to be shouted at.
+? named
+    wick: Sedge told us about him. We've put him in the register. Line one, where he was. Nobody's going to scratch it out this time.
+    wick: And the captain found an acorn in the grass, where the coat was. We thought by the gate.
+? struck
+    wick: Sedge has gone quiet. She says she had a word this morning, and it's gone, and it was a good one. She isn't angry with you. She asked me to say that.
+    wick: We left line one as it was. Tamsin says a gap is a kind of record, too.
+wick: And you're line two. {player}, of {nation}. In ink.
+wick: You came here with nothing but some nice hands, you know. Now look behind you.
+-: They've all come out. The smith with a letter she's reading for the third time. The captain, with forty soldiers, calling the roll and taking her time about it. The librarian. The tree by the path.
+wick: So! What are we doing tomorrow?
+-: THE END. Of this story, that is. The world is still yours, and so is the Lantern of Names: carry it, and your people close to you will heal.
+
+# crown
+wick: Is that... Put it on. No, wait, let me get everybody. No, put it on first!
+-: He walks all the way round you, twice.
+dunmara: The left side sits a hair low.
+wick: It does not!
+dunmara: ... No. It doesn't. It's the finest thing I ever saw, and I didn't make it. I'll be sour about that for a year.
+tamsin: Two lines in the register won't do, for a coronation. I've ordered a bigger register.
+oszra: The watch is drawn up, {player}. All forty. They asked if they might cheer. I told them to use their judgement.
+sedge: Heavy, is it?
+* A little.
+    sedge: Good. The first one never wore a crown. He thought he had to carry it all in his arms. This is better. It has room for other people's hands.
+* Not with all of you here.
+    sedge: No. That's the trick of it. It took him three hundred years, and it took you... well. You were quicker.
+wick: Long, short, long! Long live the... what are you, exactly? King? Queen? Slime?
+* Just {player}.
+    wick: Just {player}. That's the best one. I'll put it in ink.

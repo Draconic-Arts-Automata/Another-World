@@ -1,0 +1,48 @@
+{
+ "offers": [
+  {
+   "price": {
+    "item": "minecraft:kelp",
+    "count": 32
+   },
+   "ware": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "uses": 8
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 1
+   },
+   "ware": {
+    "item": "minecraft:prismarine_crystals",
+    "count": 8
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 4
+   },
+   "ware": {
+    "item": "minecraft:nautilus_shell",
+    "count": 1
+   },
+   "uses": 4
+  },
+  {
+   "price": {
+    "item": "tensura_anotherworld:spirit_stone",
+    "count": 5
+   },
+   "ware": {
+    "item": "tensura:water_elemental_shard",
+    "count": 1
+   },
+   "uses": 4
+  }
+ ]
+}

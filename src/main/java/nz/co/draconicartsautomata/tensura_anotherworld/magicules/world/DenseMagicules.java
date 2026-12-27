@@ -1,0 +1,99 @@
+package nz.co.draconicartsautomata.tensura_anotherworld.magicules.world;
+
+import io.github.manasmods.manascore.race.api.RaceAPI;
+import io.github.manasmods.manascore.skill.api.SkillAPI;
+import io.github.manasmods.tensura.data.TensuraRaceTags;
+import io.github.manasmods.tensura.registry.dimension.TensuraDimensions;
+import io.github.manasmods.tensura.registry.effect.TensuraMobEffects;
+import nz.co.draconicartsautomata.tensura_anotherworld.magicules.MagiculesConfig;
+import nz.co.draconicartsautomata.tensura_anotherworld.magicules.core.Evolution;
+import nz.co.draconicartsautomata.tensura_anotherworld.magicules.core.Exposure;
+import nz.co.draconicartsautomata.tensura_anotherworld.magicules.registry.ModRegistries;
+import nz.co.draconicartsautomata.tensura_anotherworld.magicules.tensura.TensuraBridge;
+import nz.co.draconicartsautomata.tensura_anotherworld.races.world.Variants;
+import nz.co.draconicartsautomata.tensura_anotherworld.subordinates.world.Tracking;
+import net.minecraft.ChatFormatting;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.chunk.LevelChunk;
+import net.neoforged.neoforge.event.entity.living.MobEffectEvent;
+import net.neoforged.neoforge.event.tick.PlayerTickEvent;
+
+/**
+ * Dense magicules change what lives in them. A wild monster ({@code tensura_anotherworld:has_variants}) that stays long
+ * enough becomes an elite, then a champion - or, where its kind has a next form, that ({@link MonsterEvolution}); subordinates grow in their own ways and are left alone. A human body bears
+ * only so much: past a density (their own EP added) a player of a human line sickens after a while, unless they resist magic.
+ */
+public final class DenseMagicules {
+    private DenseMagicules() {
+    }
+
+    /** With each saturation update, for every creature: {@code seconds} more where it is. */
+    static void monster(ServerLevel level, Mob mob, double seconds) {
+        if (!MagiculesConfig.MONSTERS_CHANGE.get() || Tracking.owner(mob) != null) return;
+        boolean ranks = mob.getType().is(Variants.HAS_VARIANTS) && mob.hasData(Variants.VARIANT) && Variants.rank(mob) != Variants.Rank.CHAMPION;
+        Evolution next = MonsterEvolution.of(mob);
+        if (!ranks && next == null) return;
+        LevelChunk chunk = level.getChunkSource().getChunkNow(mob.chunkPosition().x, mob.chunkPosition().z);
+        if (chunk == null) return;
+        double was = mob.getData(ModRegistries.EXPOSURE);
+        double density = TensuraBridge.effectiveMax(chunk);
+        double now = Exposure.grown(was, density, MagiculesConfig.MONSTER_DENSITY.get(), seconds);
+        if (now == was) return;
+        mob.setData(ModRegistries.EXPOSURE, now);
+        if (next != null && density >= next.minDensity() && now >= MagiculesConfig.EVOLVE_MINUTES.get() * 60 && MonsterEvolution.evolve(level, mob, next)) return;
+        if (!ranks) return;
+        int elite = MagiculesConfig.ELITE_MINUTES.get() * 60;
+        // one that has a next form to grow into becomes that, not a champion
+        int rank = Exposure.rank(now, elite, next == null ? elite + MagiculesConfig.CHAMPION_MINUTES.get() * 60 : Double.MAX_VALUE);
+        if (rank <= Variants.rank(mob).ordinal()) return;
+        Variants.apply(mob, new Variants.Variant(Variants.Rank.values()[rank], mob.getData(Variants.VARIANT).region()));
+        level.sendParticles(ParticleTypes.WITCH, mob.getX(), mob.getY() + mob.getBbHeight() / 2, mob.getZ(), 60, mob.getBbWidth(), mob.getBbHeight() / 2, mob.getBbWidth(), 0.1);
+        mob.playSound(SoundEvents.EVOKER_PREPARE_SUMMON, 1.5F, 0.8F);
+    }
+
+    public static void onPlayerTick(PlayerTickEvent.Post event) {
+        if (!(event.getEntity() instanceof ServerPlayer player) || player.tickCount % 20 != 0) return;
+        int grace = MagiculesConfig.HUMAN_GRACE.get();
+        int was = player.getData(ModRegistries.BAD_AIR);
+        boolean dense = suffers(player) && Exposure.tooDense(TensuraBridge.density(player.level(), player.blockPosition()),
+                MagiculesConfig.HUMAN_DENSITY.get(), TensuraBridge.ep(player));
+        int now = Exposure.bad(was, dense, grace);
+        if (now != was) player.setData(ModRegistries.BAD_AIR, now);
+        if (!dense) return;
+        if (was == 0) player.sendSystemMessage(Component.translatable("message.tensura_anotherworld.dense_magicules").withStyle(ChatFormatting.DARK_PURPLE));
+        // ten seconds between bouts, so that food and potions can hold it off for a while
+        if (now >= grace && player.tickCount % 200 == 0) player.addEffect(new MobEffectInstance(TensuraMobEffects.MAGICULE_POISON, 50, 0));
+    }
+
+    /**
+     * Ramiris lets nobody die in her Labyrinth, so its magicules, far too many for a beginner, poison nobody either:
+     * without this the weak would be thrown out before they could meet her.
+     */
+    public static void onEffect(MobEffectEvent.Applicable event) {
+        if (event.getEntity() instanceof Player player && ramirisCares(player) && event.getEffectInstance() != null && event.getEffectInstance().is(TensuraMobEffects.MAGICULE_POISON))
+            event.setResult(MobEffectEvent.Applicable.Result.DO_NOT_APPLY);
+    }
+
+    private static boolean ramirisCares(Player player) {
+        return player.level().dimension() == TensuraDimensions.LABYRINTH;
+    }
+
+    private static boolean suffers(ServerPlayer player) {
+        if (ramirisCares(player) || !MagiculesConfig.HUMANS_SUFFER.get() || player.isCreative() || player.isSpectator()) return false;
+        if (!RaceAPI.getRaceFrom(player).getRace().map(r -> r.is(TensuraRaceTags.HUMAN_LIKE)).orElse(false)) return false;
+        var skills = SkillAPI.getSkillsFrom(player);
+        return skills.getSkill(tensura("magic_resistance")).isEmpty() && skills.getSkill(tensura("magic_nullification")).isEmpty();
+    }
+
+    private static ResourceLocation tensura(String skill) {
+        return ResourceLocation.fromNamespaceAndPath("tensura", skill);
+    }
+}

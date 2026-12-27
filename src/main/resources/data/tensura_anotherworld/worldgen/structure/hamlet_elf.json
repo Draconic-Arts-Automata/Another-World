@@ -1,0 +1,383 @@
+{
+ "type": "tensura_anotherworld:hamlet",
+ "biomes": "#tensura_anotherworld:has_structure/hamlet_elf",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "race": "tensura_anotherworld:elf",
+ "centre": {
+  "key": {
+   "A": "minecraft:air",
+   "M": "minecraft:moss_block",
+   "c": "minecraft:mossy_cobblestone_wall",
+   "f": "minecraft:lily_of_the_valley",
+   "o": "minecraft:oxeye_daisy",
+   "t": "minecraft:lantern[hanging=false]",
+   "w": "minecraft:water",
+   "y": "minecraft:mossy_stone_bricks"
+  },
+  "layers": [
+   [
+    "MMMMMMM",
+    "MyyyyyM",
+    "MywwwyM",
+    "MywwwyM",
+    "MywwwyM",
+    "MyyyyyM",
+    "MMMMMMM"
+   ],
+   [
+    "f o f o",
+    "ocAAAcf",
+    "fAAAAAo",
+    "oAAAAAf",
+    "fAAAAAo",
+    "ocAAAcf",
+    "o f o f"
+   ],
+   [
+    "       ",
+    " t   t ",
+    "       ",
+    "       ",
+    "       ",
+    " t   t ",
+    "       "
+   ]
+  ]
+ },
+ "houses": [
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "D": "minecraft:birch_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:green_bed[part=foot,facing=north]",
+    "G": "minecraft:glass_pane",
+    "H": "minecraft:green_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:stripped_birch_log[axis=y]",
+    "P": "minecraft:birch_planks",
+    "R": "minecraft:oak_leaves[persistent=true]",
+    "T": "minecraft:lantern[hanging=true]",
+    "W": "minecraft:flowering_azalea_leaves[persistent=true]",
+    "d": "minecraft:birch_door[half=upper,facing=south,hinge=left]",
+    "m": "minecraft:moss_carpet"
+   },
+   "layers": [
+    [
+     "         ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     "         "
+    ],
+    [
+     "         ",
+     " LPPPPPL ",
+     " PHAAAHP ",
+     " PFAAAFP ",
+     " PASASAP ",
+     " PAAsAAP ",
+     " PBAmAKP ",
+     " LPPDPPL ",
+     "         "
+    ],
+    [
+     "         ",
+     " LPGPGPL ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " GAAAAAG ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " LPPdPPL ",
+     "         "
+    ],
+    [
+     "         ",
+     " LPPPPPL ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " PAATAAP ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " LPPPPPL ",
+     "         "
+    ],
+    [
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRWRRRR",
+     "RRRRRRRRR",
+     "RRWRRRWRR",
+     "RRRRRRRRR",
+     "RRRRWRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR"
+    ],
+    [
+     "         ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRWRRR ",
+     " RRRRRRR ",
+     " RRRWRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRWRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "   RRR   ",
+     "   RWR   ",
+     "   RRR   ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "D": "minecraft:birch_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:green_bed[part=foot,facing=north]",
+    "G": "minecraft:glass_pane",
+    "H": "minecraft:green_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:stripped_birch_log[axis=y]",
+    "P": "minecraft:birch_planks",
+    "R": "minecraft:oak_leaves[persistent=true]",
+    "T": "minecraft:lantern[hanging=true]",
+    "W": "minecraft:flowering_azalea_leaves[persistent=true]",
+    "d": "minecraft:birch_door[half=upper,facing=south,hinge=left]",
+    "m": "minecraft:moss_carpet"
+   },
+   "layers": [
+    [
+     "         ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     "         "
+    ],
+    [
+     "         ",
+     " LPPPPPL ",
+     " PHAAAHP ",
+     " PFAAAFP ",
+     " PASASAP ",
+     " PAAsAAP ",
+     " PBAmAKP ",
+     " LPPDPPL ",
+     "         "
+    ],
+    [
+     "         ",
+     " LPGPGPL ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " GAAAAAG ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " LPPdPPL ",
+     "         "
+    ],
+    [
+     "         ",
+     " LPPPPPL ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " PAATAAP ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " LPPPPPL ",
+     "         "
+    ],
+    [
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRRRWRRRR",
+     "RRRRRRRRR",
+     "RRWRRRWRR",
+     "RRRRRRRRR",
+     "RRRRWRRRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR"
+    ],
+    [
+     "         ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRWRRR ",
+     " RRRRRRR ",
+     " RRRWRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRWRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "         ",
+     "         "
+    ],
+    [
+     "         ",
+     "         ",
+     "         ",
+     "   RRR   ",
+     "   RWR   ",
+     "   RRR   ",
+     "         ",
+     "         ",
+     "         "
+    ]
+   ]
+  },
+  {
+   "key": {
+    "A": "minecraft:air",
+    "B": "minecraft:barrel[facing=up]",
+    "D": "minecraft:birch_door[half=lower,facing=south,hinge=left]",
+    "F": "minecraft:green_bed[part=foot,facing=north]",
+    "G": "minecraft:glass_pane",
+    "H": "minecraft:green_bed[part=head,facing=north]",
+    "K": "minecraft:crafting_table",
+    "L": "minecraft:stripped_birch_log[axis=y]",
+    "P": "minecraft:birch_planks",
+    "R": "minecraft:oak_leaves[persistent=true]",
+    "T": "minecraft:lantern[hanging=true]",
+    "W": "minecraft:flowering_azalea_leaves[persistent=true]",
+    "d": "minecraft:birch_door[half=upper,facing=south,hinge=left]",
+    "m": "minecraft:moss_carpet"
+   },
+   "layers": [
+    [
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     " PPPPPPP ",
+     "         "
+    ],
+    [
+     " LPPPPPL ",
+     " PHAAAHP ",
+     " PFAAAFP ",
+     " PAAAAAP ",
+     " PHASASP ",
+     " PFAAsAP ",
+     " PAAsAAP ",
+     " PBAmAKP ",
+     " LPPDPPL ",
+     "         "
+    ],
+    [
+     " LPGPGPL ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " GAAAAAG ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " GAAAAAG ",
+     " PAAAAAP ",
+     " LPPdPPL ",
+     "         "
+    ],
+    [
+     " LPPPPPL ",
+     " PAAAAAP ",
+     " PAATAAP ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " PAAAAAP ",
+     " PAATAAP ",
+     " PAAAAAP ",
+     " LPPPPPL ",
+     "         "
+    ],
+    [
+     "RRRRRRRRR",
+     "RRRRWRRRR",
+     "RRRRRRRRR",
+     "RRWRRRWRR",
+     "RRRRRRRRR",
+     "RRRRRRRRR",
+     "RRWRRRWRR",
+     "RRRRRRRRR",
+     "RRRRWRRRR",
+     "RRRRRRRRR"
+    ],
+    [
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRWRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRWRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     " RRRRRRR ",
+     "         "
+    ],
+    [
+     "         ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "  RRWRR  ",
+     "  RRRRR  ",
+     "  RRWRR  ",
+     "  RRRRR  ",
+     "  RRRRR  ",
+     "         ",
+     "         "
+    ]
+   ]
+  }
+ ],
+ "count": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 3,
+  "max_inclusive": 5
+ },
+ "radius": 13,
+ "professions": [
+  "minecraft:librarian",
+  "minecraft:cleric",
+  "minecraft:fletcher",
+  "minecraft:cartographer"
+ ]
+}

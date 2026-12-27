@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "MPM",
+  "OLO",
+  "MAM"
+ ],
+ "key": {
+  "M": {
+   "item": "tensura:mithril_ingot"
+  },
+  "O": {
+   "item": "tensura:orichalcum_ingot"
+  },
+  "P": {
+   "item": "tensura:pure_magisteel_ingot"
+  },
+  "L": {
+   "item": "minecraft:lantern"
+  },
+  "A": {
+   "item": "ae2:memory_card"
+  }
+ },
+ "result": {
+  "id": "tensura_anotherworld:name_lantern",
+  "count": 1
+ }
+}

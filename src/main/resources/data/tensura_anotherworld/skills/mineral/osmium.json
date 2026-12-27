@@ -1,0 +1,8 @@
+{
+  "order": 150,
+  "cost": 1.5,
+  "ores": [
+    { "stone": "alltheores:osmium_ore", "deepslate": "alltheores:deepslate_osmium_ore" },
+    { "stone": "mekanism:osmium_ore", "deepslate": "mekanism:deepslate_osmium_ore" }
+  ]
+}

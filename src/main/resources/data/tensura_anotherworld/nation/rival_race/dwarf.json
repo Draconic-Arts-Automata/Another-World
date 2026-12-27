@@ -1,0 +1,5 @@
+{ "race": "tensura:dwarf", "weight": 2, "title": "Hold", "aggression": 0.15,
+  "offers": [ { "item": "minecraft:iron_ingot", "count": 8 }, { "item": "tensura:silver_ingot", "count": 4 }, { "item": "minecraft:gold_ingot", "count": 4 }, { "item": "tensura:low_quality_magic_crystal", "count": 2 }, { "item": "minecraft:copper_ingot", "count": 16 } ],
+  "wants": [ { "item": "minecraft:bread", "count": 16 }, { "item": "minecraft:cooked_beef", "count": 12 }, { "item": "minecraft:oak_log", "count": 32 }, { "item": "tensura:hipokute_flower", "count": 6 } ],
+  "membership": { "words": "tensura_anotherworld.allegiance", "entrance": "tensura_anotherworld:gift", "leaders": true,
+    "ranks": [ { "id": "newcomer" }, { "id": "resident", "contribution": 10 }, { "id": "trusted", "contribution": 40, "realm": 3 }, { "id": "elder", "contribution": 100, "realm": 15 } ] } }

@@ -1,0 +1,5 @@
+{ "race": "tensura_anotherworld:ogre", "weight": 1, "title": "Village", "aggression": 0.35,
+  "offers": [ { "item": "minecraft:charcoal", "count": 24 }, { "item": "tensura:steel_thread", "count": 4 }, { "item": "tensura:silver_ingot", "count": 4 }, { "item": "tensura:monster_leather_c", "count": 2 } ],
+  "wants": [ { "item": "minecraft:cooked_beef", "count": 12 }, { "item": "minecraft:iron_ingot", "count": 8 }, { "item": "tensura:hell_moth_silk", "count": 1 } ],
+  "membership": { "words": "tensura_anotherworld.allegiance", "entrance": "tensura_anotherworld:strength", "leaders": true, "enemies": [ "tensura_anotherworld:orc" ],
+    "ranks": [ { "id": "newcomer" }, { "id": "resident", "contribution": 10 }, { "id": "trusted", "contribution": 40, "realm": 3 }, { "id": "elder", "contribution": 100, "realm": 15 } ] } }

@@ -1,0 +1,58 @@
+{
+ "from": 6,
+ "to": 10,
+ "rooms": 5,
+ "blocks": {
+  "floor": "minecraft:packed_mud",
+  "wall": "minecraft:mud_bricks",
+  "roof": "minecraft:packed_mud",
+  "lamp": "minecraft:ochre_froglight"
+ },
+ "monsters": [
+  {
+   "entity": "tensura:giant_ant",
+   "weight": 4
+  },
+  {
+   "entity": "tensura:giant_bat",
+   "weight": 3
+  },
+  {
+   "entity": "tensura:hound_dog",
+   "weight": 3
+  },
+  {
+   "entity": "tensura:direwolf",
+   "weight": 2
+  }
+ ],
+ "count": 5,
+ "guardian": {
+  "entity": "tensura:blade_tiger",
+  "weight": 1
+ },
+ "chests": 2,
+ "loot": "tensura_anotherworld:chests/labyrinth_dens",
+ "prize": [
+  {
+   "item": "tensura:silver_coin",
+   "count": 2
+  }
+ ],
+ "fee": [
+  {
+   "item": "tensura:bronze_coin",
+   "count": 5
+  }
+ ],
+ "deepen": [
+  {
+   "item": "minecraft:stone_bricks",
+   "count": 64
+  },
+  {
+   "item": "tensura:low_quality_magic_crystal",
+   "count": 8
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "criteria": {
+  "ultimate": {
+   "trigger": "tensura_anotherworld:ultimate",
+   "conditions": {
+    "skills": [
+     "nodens",
+     "nyarlathotep",
+     "angra_mainyu",
+     "cthugha",
+     "cthulhu"
+    ]
+   }
+  }
+ }
+}

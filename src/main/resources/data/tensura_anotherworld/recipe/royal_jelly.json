@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:honey_bottle"
+  },
+  {
+   "item": "minecraft:honeycomb"
+  },
+  {
+   "item": "minecraft:honeycomb"
+  },
+  {
+   "item": "tensura:magic_ore_shard"
+  }
+ ],
+ "result": {
+  "id": "tensura_anotherworld:royal_jelly",
+  "count": 1
+ }
+}

@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+// the project (and its Maven artifact) is the mod id, whatever the folder
+rootProject.name = 'tensura_anotherworld'

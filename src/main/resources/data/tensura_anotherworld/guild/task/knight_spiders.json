@@ -1,0 +1,11 @@
+{
+  "kind": "clear",
+  "target": "tensura:knight_spider",
+  "count": 3,
+  "rank": "B",
+  "reward": {
+    "id": "tensura:silver_coin",
+    "count": 10
+  },
+  "renown": 2
+}

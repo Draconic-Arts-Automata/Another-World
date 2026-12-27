@@ -1,0 +1,9 @@
+{
+  "values": [
+    { "id": "tensura:soul_consumed", "required": false },
+    { "id": "tensura:soul_scatter", "required": false },
+    { "id": "tensura:devoured", "required": false },
+    { "id": "tensura:infinite_eater", "required": false },
+    { "id": "tensura:synthesise", "required": false }
+  ]
+}

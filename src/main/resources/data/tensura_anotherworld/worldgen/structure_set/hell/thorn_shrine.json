@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "tensura_anotherworld:hell/thorn_shrine",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 18,
+    "separation": 7,
+    "salt": 91100318
+  }
+}

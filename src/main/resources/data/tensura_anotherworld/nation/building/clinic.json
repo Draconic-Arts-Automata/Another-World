@@ -1,0 +1,83 @@
+{
+    "zone":  "town",
+    "job":  "healer",
+    "workers":  1,
+    "beds":  1,
+    "provides":  {
+                     "clinic":  1
+                 },
+    "priority":  7,
+    "key":  {
+                "F":  "minecraft:smooth_quartz",
+                "P":  "minecraft:white_terracotta",
+                "L":  "minecraft:quartz_pillar",
+                "R":  "minecraft:spruce_planks",
+                "G":  "minecraft:glass_pane",
+                "T":  "minecraft:lantern",
+                "A":  "minecraft:air",
+                "D":  "minecraft:birch_door[half=lower,facing=south,hinge=left]",
+                "E":  "minecraft:birch_door[half=lower,facing=south,hinge=right]",
+                "d":  "minecraft:birch_door[half=upper,facing=south,hinge=left]",
+                "e":  "minecraft:birch_door[half=upper,facing=south,hinge=right]",
+                "h":  "minecraft:white_bed[part=head,facing=north]",
+                "f":  "minecraft:white_bed[part=foot,facing=north]",
+                "X":  "minecraft:brewing_stand",
+                "Y":  "minecraft:barrel[facing=up]"
+            },
+    "layers":  [
+                   [
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF",
+                       "FFFFFFFFF"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PhAAAXAYP",
+                       "PfAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAATP",
+                       "LPPPDEPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPdePPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "GAAAAAAAG",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPAAPPL"
+                   ],
+                   [
+                       "LPPPPPPPL",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "PAAAAAAAP",
+                       "LPPPPPPPL"
+                   ],
+                   [
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR",
+                       "RRRRRRRRR"
+                   ]
+               ]
+}

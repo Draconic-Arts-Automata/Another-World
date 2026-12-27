@@ -1,0 +1,5 @@
+{ "race": "nations:person", "weight": 2, "title": "Township", "aggression": 0.2,
+  "offers": [ { "item": "minecraft:bread", "count": 16 }, { "item": "tensura:low_potion", "count": 2 }, { "item": "minecraft:white_wool", "count": 12 }, { "item": "minecraft:paper", "count": 16 } ],
+  "wants": [ { "item": "minecraft:iron_ingot", "count": 6 }, { "item": "minecraft:leather", "count": 8 }, { "item": "minecraft:oak_log", "count": 32 }, { "item": "tensura:monster_leather_d", "count": 4 } ],
+  "membership": { "words": "tensura_anotherworld.allegiance", "entrance": "tensura_anotherworld:gift", "leaders": true,
+    "ranks": [ { "id": "newcomer" }, { "id": "resident", "contribution": 10 }, { "id": "trusted", "contribution": 40, "realm": 3 }, { "id": "elder", "contribution": 100, "realm": 15 } ] } }

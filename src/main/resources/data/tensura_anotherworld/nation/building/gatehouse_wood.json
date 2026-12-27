@@ -1,0 +1,22 @@
+{
+  "zone": "wall_gatehouse",
+  "wall_tier": 1,
+  "key": {
+    "F": "minecraft:spruce_planks",
+    "L": "minecraft:oak_log",
+    "P": "minecraft:oak_planks",
+    "B": "minecraft:oak_fence",
+    "T": "minecraft:torch",
+    "A": "minecraft:air"
+  },
+  "layers": [
+    ["FFFFFFF", "FFFFFFF", "FFFFFFF", "FFFFFFF", "FFFFFFF"],
+    ["LPAAAPL", "PPAAAPP", "PPAAAPP", "PPAAAPP", "LPAAAPL"],
+    ["LPAAAPL", "PPAAAPP", "PPAAAPP", "PPAAAPP", "LPAAAPL"],
+    ["LPAAAPL", "PPAAAPP", "PPAAAPP", "PPAAAPP", "LPAAAPL"],
+    ["LPAAAPL", "PPAAAPP", "PPAAAPP", "PPAAAPP", "LPAAAPL"],
+    ["FFFFFFF", "FFFFFFF", "FFFFFFF", "FFFFFFF", "FFFFFFF"],
+    ["BBBBBBB", "BAAAAAB", "BAAAAAB", "BAAAAAB", "BBBBBBB"],
+    ["T     T", "       ", "       ", "       ", "T     T"]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "tensura_anotherworld:hell_place",
+  "kind": "hollow_cap",
+  "biomes": "tensura_anotherworld:hell_green_rot",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}
