@@ -31,6 +31,9 @@ public final class HellBlocks {
    public static final DeferredBlock<ColoredFallingBlock> GILDED_SAND = block("gilded_sand",
       () -> new ColoredFallingBlock(new ColorRGBA(0xFFE2B33C), Properties.of().mapColor(MapColor.COLOR_YELLOW).instrument(NoteBlockInstrument.SNARE).strength(0.5F).sound(SoundType.SAND)));
    public static final DeferredBlock<Block> GILDED_ROCK = block("gilded_rock", () -> new Block(rock(MapColor.COLOR_YELLOW, 1.2F)));
+   public static final DeferredBlock<Block> RAINSTONE = block("rainstone", () -> new Block(rock(MapColor.COLOR_BLUE, 1.6F).sound(SoundType.DEEPSLATE)));
+   public static final DeferredBlock<Block> RAIN_SHINGLE = block("rain_shingle",
+      () -> new Block(Properties.of().mapColor(MapColor.COLOR_BLUE).strength(0.6F).sound(SoundType.GRAVEL)));
    public static final DeferredBlock<RotatedPillarBlock> FLUTED_COLUMN = block("fluted_column", () -> new RotatedPillarBlock(rock(MapColor.QUARTZ, 1.5F).sound(SoundType.CALCITE)));
    public static final DeferredBlock<Block> PALACE_STONE = block("palace_stone", () -> new Block(rock(MapColor.QUARTZ, 2.0F).sound(SoundType.CALCITE)));
    public static final DeferredBlock<StairBlock> PALACE_STAIRS = block("palace_stone_stairs",
@@ -51,6 +54,9 @@ public final class HellBlocks {
    public static final DeferredBlock<NihilityBlock> NIHILITY = BLOCKS.register("nihility",
       () -> new NihilityBlock(Properties.of().mapColor(MapColor.COLOR_BLACK).noCollission().strength(-1.0F, 3600000.0F).noLootTable()
          .lightLevel(s -> 3).pushReaction(PushReaction.BLOCK).sound(SoundType.SCULK)));
+   public static final DeferredBlock<VeilBlock> VEIL = BLOCKS.register("veil",
+      () -> new VeilBlock(Properties.of().mapColor(MapColor.COLOR_BLACK).forceSolidOff().replaceable().strength(-1.0F, 3600000.0F).noLootTable()
+         .noTerrainParticles().isViewBlocking((s, l, p) -> false).isSuffocating((s, l, p) -> false).pushReaction(PushReaction.DESTROY)));
 
    private HellBlocks() {
    }

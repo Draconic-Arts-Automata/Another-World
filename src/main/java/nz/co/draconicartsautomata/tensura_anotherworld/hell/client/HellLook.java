@@ -8,10 +8,10 @@ import net.minecraft.util.Mth;
 
 /**
  * How the sky and the light of one domain look: colours at the zenith, half way up and at the horizon, the clouds, how many
- * stars and shards of stone hang there, and the tint that lies on everything under it. The yellow, violet and white domains
+ * stars and shards of stone hang there, the tint that lies on everything under it, and how hard it rains. The yellow, violet and white domains
  * and the purple sky over the dunes follow the anime, the rest are our own.
  */
-record HellLook(float[] zenith, float[] middle, float[] horizon, float[] cloud, float clouds, float stars, float shards, float[] light, float night) {
+record HellLook(float[] zenith, float[] middle, float[] horizon, float[] cloud, float clouds, float stars, float shards, float[] light, float night, float rain) {
    private static final Map<ResourceLocation, HellLook> LOOKS = new HashMap<>();
    private static final HellLook PLAIN;
 
@@ -25,7 +25,7 @@ record HellLook(float[] zenith, float[] middle, float[] horizon, float[] cloud, 
       put(Hell.id("hell_yellow_wastes"), 0x060106, 0x2E0630, 0x8A1478, 0x6E1262, 0.45F, 0.5F, 1.0F, 0xFFF2D8, 0.96F);
       put(Hell.id("hell_blood_meadow"), 0x7A0410, 0xA80C1C, 0xC22030, 0xB9A9A9, 0.95F, 0.0F, 0.35F, 0xFFE2DE, 1.00F);
       put(Hell.id("hell_thorn_depths"), 0x02100F, 0x08322F, 0x1E8074, 0x04201E, 0.80F, 0.0F, 0.0F, 0xB4F0E4, 0.88F);
-      put(Hell.id("hell_glacier"), 0x030A20, 0x0E2E66, 0x4F9BD8, 0x9CC8EC, 0.40F, 0.9F, 0.15F, 0xDCEBFF, 0.95F);
+      put(HellRain.DOMAIN,      0x070D1C, 0x12213F, 0x2C4A7C, 0x1A2942, 1.00F, 0.0F, 0.0F, 0xCADBFF, 0.96F);
       put(Hell.id("hell_green_rot"), 0x10180A, 0x384A12, 0x9AAE34, 0x26330C, 0.85F, 0.0F, 0.0F, 0xE6F2B8, 0.95F);
       put(Hell.id("hell_abyss"), 0x000000, 0x020104, 0x0A0612, 0x000000, 0.00F, 0.0F, 0.0F, 0xC4B6E0, 0.60F);
       PLAIN = LOOKS.get(barrens);
@@ -38,7 +38,7 @@ record HellLook(float[] zenith, float[] middle, float[] horizon, float[] cloud, 
    HellLook towards(HellLook other, float t) {
       return new HellLook(mix(this.zenith, other.zenith, t), mix(this.middle, other.middle, t), mix(this.horizon, other.horizon, t), mix(this.cloud, other.cloud, t),
          Mth.lerp(t, this.clouds, other.clouds), Mth.lerp(t, this.stars, other.stars), Mth.lerp(t, this.shards, other.shards), mix(this.light, other.light, t),
-         Mth.lerp(t, this.night, other.night));
+         Mth.lerp(t, this.night, other.night), Mth.lerp(t, this.rain, other.rain));
    }
 
    private static float[] mix(float[] a, float[] b, float t) {
@@ -46,7 +46,7 @@ record HellLook(float[] zenith, float[] middle, float[] horizon, float[] cloud, 
    }
 
    private static void put(ResourceLocation biome, int zenith, int middle, int horizon, int cloud, float clouds, float stars, float shards, int light, float night) {
-      LOOKS.put(biome, new HellLook(rgb(zenith), rgb(middle), rgb(horizon), rgb(cloud), clouds, stars, shards, rgb(light), night));
+      LOOKS.put(biome, new HellLook(rgb(zenith), rgb(middle), rgb(horizon), rgb(cloud), clouds, stars, shards, rgb(light), night, biome.equals(HellRain.DOMAIN) ? 1.0F : 0.0F));
    }
 
    private static float[] rgb(int c) {

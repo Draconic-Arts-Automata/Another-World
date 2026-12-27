@@ -6,9 +6,7 @@
     }
   ],
   "placement": {
-    "type": "minecraft:random_spread",
-    "spacing": 22,
-    "separation": 9,
-    "salt": 91100317
+    "type": "tensura_anotherworld:hell_seat",
+    "realm": "blanc"
   }
 }

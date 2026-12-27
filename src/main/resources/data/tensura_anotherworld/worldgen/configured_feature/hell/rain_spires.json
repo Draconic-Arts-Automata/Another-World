@@ -1,0 +1,16 @@
+{
+  "type": "tensura_anotherworld:hell_growth",
+  "config": {
+    "shape": "spire",
+    "blocks": [
+      {
+        "Name": "tensura_anotherworld:rainstone"
+      }
+    ],
+    "min_height": 8,
+    "max_height": 40,
+    "min_width": 2,
+    "max_width": 5,
+    "lean": 0.1
+  }
+}

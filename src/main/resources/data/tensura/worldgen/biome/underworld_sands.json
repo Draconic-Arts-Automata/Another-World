@@ -60,7 +60,9 @@
     [],
     [],
     [],
-    []
+    [
+      "tensura_anotherworld:hell/veil"
+    ]
   ],
   "spawn_costs": {
     "tensura:megalodon": {
@@ -74,6 +76,10 @@
     "tensura:greater_daemon": {
       "charge": 7.5,
       "energy_budget": 6.375
+    },
+    "tensura:arch_daemon": {
+      "charge": 13.0,
+      "energy_budget": 11.05
     },
     "minecraft:husk": {
       "charge": 1.0,
@@ -103,7 +109,13 @@
       },
       {
         "type": "tensura:greater_daemon",
-        "weight": 5,
+        "weight": 40,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "tensura:arch_daemon",
+        "weight": 14,
         "minCount": 1,
         "maxCount": 1
       },

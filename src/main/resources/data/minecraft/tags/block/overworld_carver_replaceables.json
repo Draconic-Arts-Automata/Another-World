@@ -7,6 +7,8 @@
     "tensura_anotherworld:mire_moss",
     "tensura_anotherworld:thornroot",
     "minecraft:netherrack",
-    "minecraft:blackstone"
+    "minecraft:blackstone",
+    "tensura_anotherworld:rainstone",
+    "tensura_anotherworld:rain_shingle"
   ]
 }

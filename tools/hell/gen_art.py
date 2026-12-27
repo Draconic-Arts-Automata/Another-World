@@ -57,6 +57,33 @@ for x, y in [(12, 5), (13, 5), (24, 15), (25, 16), (6, 22), (17, 24), (29, 29), 
 for x, y in [(19, 6), (20, 7), (10, 15), (11, 16), (30, 23), (5, 25), (23, 26)]: t.put(x, y, (24, 18, 32))
 t.save('demon_slate')
 
+# rainstone: dark blue rock in worn, wavy layers, with a few wet glints
+t = Tile()
+wet = hexes('0f1c38', '142446', '192c54', '1e3462', '284478')
+for y in range(N):
+    for x in range(N):
+        u, v = 2 * math.pi * x / N, 2 * math.pi * y / N
+        q = (y + 2.2 * math.sin(u + 0.8 * math.sin(v)) + 1.1 * math.sin(3 * u + 2 * v)) % 16 / 16
+        q = abs(2 * q - 1) * 3.2 + 0.5 * math.sin(2 * u - 3 * v) + 0.35 * math.sin(5 * u + v)
+        t.put(x, y, wet[max(0, min(3, int(q + 0.6)))])
+for pts in ([(4, 6), (5, 7), (6, 7), (7, 8), (7, 9), (8, 10)], [(20, 2), (20, 3), (21, 4), (22, 4), (23, 5)], [(26, 18), (25, 19), (25, 20), (24, 21), (23, 21)], [(10, 23), (11, 24), (12, 24), (13, 25)]):
+    for x, y in pts: t.put(x, y, hexes('0a142a')[0]); t.put(x + 1, y, wet[4])
+for x, y in [(15, 12), (29, 9), (3, 17), (18, 28), (27, 27)]: t.put(x, y, (86, 128, 186)); t.put(x + 1, y, wet[4])
+t.save('rainstone')
+
+# rain shingle: round wet pebbles in dark blue sand
+t = Tile(hexes('121f3e')[0])
+r = random.Random(23)
+for k in range(64):
+    cx, cy, a = (k * 13 + r.randrange(4)) % N, (k * 7 + k // 32 * 3 + r.randrange(4)) % N, 1.6 + r.random() * 1.7
+    body = hexes('1d3158', '24395f', '192a4d', '2c4672')[k % 4]
+    for y in range(-4, 5):
+        for x in range(-4, 5):
+            d = math.hypot(x / 1.25, y)
+            if d <= a: t.put(cx + x, cy + y, tuple(min(255, int(v * (1.45 if x + y < -a * .7 else .68 if x + y > a * .8 else 1.0))) for v in body))
+    if k % 6 == 0: t.put(cx - 1, cy - 1, (118, 158, 206))
+t.save('rain_shingle')
+
 # demon ash: soft clumps with a few live embers
 t = Tile(hexes('2b2129')[0])
 r = random.Random(11)
@@ -250,9 +277,9 @@ def model(n, parent, tex, **extra): write(A, 'models/block/' + n, {'parent': par
 def state(n, variants): write(A, 'blockstates/' + n, {'variants': variants})
 def item(n, parent=None): write(A, 'models/item/' + n, {'parent': parent or b(n)})
 
-for n in ('demon_ash', 'demon_slate', 'gilded_sand', 'gilded_rock', 'palace_stone', 'palace_relief', 'mire_moss', 'rot_cap', 'nihility'):
+for n in ('demon_ash', 'demon_slate', 'gilded_sand', 'gilded_rock', 'palace_stone', 'palace_relief', 'mire_moss', 'rot_cap', 'nihility', 'rainstone', 'rain_shingle'):
     model(n, 'minecraft:block/cube_all', {'all': b(n)}); item(n)
-    turned = n in ('demon_ash', 'mire_moss', 'rot_cap', 'demon_slate')
+    turned = n in ('demon_ash', 'mire_moss', 'rot_cap', 'demon_slate', 'rain_shingle')
     state(n, {'': [{'model': b(n), 'y': y} for y in (0, 90, 180, 270)] if turned else {'model': b(n)}})
 for n in ('fluted_column', 'thornroot'):
     tex = {'end': b(n + '_top'), 'side': b(n)}
@@ -279,9 +306,9 @@ state('palace_stone_slab', {'type=bottom': {'model': b('palace_stone_slab')}, 't
 
 NAMES = {'demon_ash': 'Demon Ash', 'demon_slate': 'Demon Slate', 'gilded_sand': 'Gilded Sand', 'gilded_rock': 'Gilded Rock', 'fluted_column': 'Fluted Column',
          'palace_stone': 'Palace Stone', 'palace_stone_stairs': 'Palace Stone Stairs', 'palace_stone_slab': 'Palace Stone Slab', 'palace_relief': 'Palace Relief',
-         'thornroot': 'Thornroot', 'thorn': 'Black Thorns', 'mire_moss': 'Mire Moss', 'rot_cap': 'Rot Cap', 'blood_lotus': 'Blood Lotus', 'nihility': 'Nihility'}
+         'thornroot': 'Thornroot', 'thorn': 'Black Thorns', 'mire_moss': 'Mire Moss', 'rot_cap': 'Rot Cap', 'rainstone': 'Rainstone', 'rain_shingle': 'Rain Shingle', 'blood_lotus': 'Blood Lotus', 'nihility': 'Nihility', 'veil': 'Veil'}
 for n in NAMES:
-    if n == 'nihility': continue
+    if n in ('nihility', 'veil'): continue
     entry = {'type': 'minecraft:item', 'name': f'{MOD}:{n}'}
     if n == 'palace_stone_slab':
         entry['functions'] = [{'function': 'minecraft:set_count', 'count': 2, 'add': False, 'conditions': [{'condition': 'minecraft:block_state_property',
@@ -293,12 +320,12 @@ def tag(ns, path, *v):  # adds to what the mod's other parts already put in the 
     old = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {'values': []}
     old['values'] += [x for x in (x if ':' in x else f'{MOD}:{x}' for x in v) if x not in old['values']]
     write(D, f'{ns}/tags/{path}', old)
-ROCK = ['demon_slate', 'gilded_rock']
-tag(MOD, 'block/hell_rock', *ROCK, 'minecraft:blackstone', 'minecraft:netherrack', 'minecraft:red_sandstone', 'minecraft:packed_ice')
+ROCK = ['demon_slate', 'gilded_rock', 'rainstone']
+tag(MOD, 'block/hell_rock', *ROCK, 'minecraft:blackstone', 'minecraft:netherrack', 'minecraft:red_sandstone')
 CUT = ['fluted_column', 'palace_stone', 'palace_stone_stairs', 'palace_stone_slab', 'palace_relief']
-tag('minecraft', 'block/overworld_carver_replaceables', *ROCK, 'demon_ash', 'gilded_sand', 'mire_moss', 'thornroot', 'minecraft:netherrack', 'minecraft:blackstone')
+tag('minecraft', 'block/overworld_carver_replaceables', *ROCK, 'demon_ash', 'rain_shingle', 'gilded_sand', 'mire_moss', 'thornroot', 'minecraft:netherrack', 'minecraft:blackstone')
 tag('minecraft', 'block/mineable/pickaxe', *ROCK, *CUT)
-tag('minecraft', 'block/mineable/shovel', 'demon_ash', 'gilded_sand')
+tag('minecraft', 'block/mineable/shovel', 'demon_ash', 'gilded_sand', 'rain_shingle')
 tag('minecraft', 'block/mineable/axe', 'thornroot', 'thorn')
 tag('minecraft', 'block/mineable/hoe', 'mire_moss', 'rot_cap')
 tag('minecraft', 'block/sand', 'gilded_sand'); tag('minecraft', 'item/sand', 'gilded_sand')
@@ -318,9 +345,20 @@ for out, c in (('palace_stone_stairs', 1), ('palace_stone_slab', 2), ('palace_re
 recipe('palace_stone', shaped(['##', '##'], {'#': 'minecraft:quartz_block'}, 'palace_stone', 4))
 recipe('red_dye_from_blood_lotus', {'type': 'minecraft:crafting_shapeless', 'category': 'misc', 'group': 'red_dye', 'ingredients': [I('blood_lotus')], 'result': R('minecraft:red_dye', 1)})
 
+# the false mountain over Blanc's domain: one sheet for each side it can show
+def face(side, tex):
+    model('veil_' + side, 'minecraft:block/block', {'particle': b(tex), 'all': b(tex)}, elements=[
+        {'from': [0, 0, 0], 'to': [16, 16, 16], 'faces': {side: {'texture': '#all'}}}])
+for side, tex in (('up', 'demon_ash'), ('north', 'demon_slate')):
+    face(side, tex)
+write(A, 'blockstates/veil', {'multipart': [{'when': {'up': 'true'}, 'apply': {'model': b('veil_up')}}] + [
+    {'when': {side: 'true'}, 'apply': {'model': b('veil_north'), 'y': turn}} for side, turn in (('north', 0), ('east', 90), ('south', 180), ('west', 270))]})
+
 T = {f'block.{MOD}.{k}': v for k, v in NAMES.items()}
 T[f'itemGroup.{MOD}.hell'] = 'Another World: Hell'
-for k, v in {'hell_yellow_wastes': 'Yellow Wastes', 'hell_blood_meadow': 'Blood Lotus Meadow', 'hell_thorn_depths': 'Thorn Depths', 'hell_glacier': 'Still Glacier',
+T[f'item.{MOD}.blanc_note'] = "A Daemon's Note"
+for i, v in enumerate(("Blanc's domain is on no map.", 'Look for a mountain with red lotuses at its foot.', 'The mountain is not there. Walk on.')): T[f'item.{MOD}.blanc_note.{i}'] = v
+for k, v in {'hell_yellow_wastes': 'Yellow Wastes', 'hell_blood_meadow': 'Blood Lotus Meadow', 'hell_thorn_depths': 'Thorn Depths', 'hell_glacier': 'Still Rain',
              'hell_green_rot': 'Green Rot', 'hell_abyss': 'Abyss'}.items(): T[f'biome.{MOD}.{k}'] = v
 with open(os.path.join(os.path.dirname(__file__), 'lang.json'), 'w', newline='\n') as f: json.dump(T, f, indent=2); f.write('\n')
 lang = os.path.join(A, 'lang/en_us.json')
@@ -342,13 +380,18 @@ OWN = {'white_palace': [e(f'{MOD}:palace_relief', 10, 4, 12), e(f'{MOD}:blood_lo
        'thorn_shrine': [e(f'{MOD}:thornroot', 10, 6, 16), e('minecraft:amethyst_shard', 10, 4, 12), e('minecraft:ender_pearl', 8, 1, 4)],
        'broken_throne': [e(f'{MOD}:fluted_column', 10, 4, 12), e('minecraft:gold_ingot', 10, 3, 9), e('minecraft:tnt', 8, 2, 6)],
        'crimson_keep': [e('minecraft:obsidian', 10, 4, 10), e('minecraft:blaze_rod', 10, 2, 6), e('minecraft:gold_block', 4)],
-       'still_spire': [e('minecraft:blue_ice', 10, 4, 12), e('minecraft:lapis_block', 8, 1, 4), e('minecraft:diamond', 8, 1, 3)],
+       'still_spire': [e('minecraft:prismarine_crystals', 10, 4, 12), e('minecraft:lapis_block', 8, 1, 4), e('minecraft:diamond', 8, 1, 3)],
        'hollow_cap': [e(f'{MOD}:rot_cap', 10, 4, 12), e('minecraft:emerald', 10, 2, 6), e('minecraft:golden_apple', 6, 1, 2)],
        'empty_seat': [e('minecraft:cake', 8), e('minecraft:black_dye', 6, 2, 6), e('minecraft:diamond', 8, 1, 3)]}
+# only the way to the white palace is hidden, so everybody else's chests may hold a word about it
+NOTE = [{'function': 'minecraft:set_name', 'name': {'translate': f'item.{MOD}.blanc_note'}, 'target': 'item_name'},
+        {'function': 'minecraft:set_lore', 'mode': 'append', 'lore': [{'translate': f'item.{MOD}.blanc_note.{i}', 'color': 'gray'} for i in range(3)]}]
+def note(k): return [] if k == 'white_palace' else [{'rolls': 1, 'bonus_rolls': 0.0, 'entries': [
+    *([] if k == 'empty_seat' else [{'type': 'minecraft:empty', 'weight': 1}]), e('minecraft:paper', 1, fn=NOTE)]}]
 for k, own in OWN.items():
     write(D, f'{MOD}/loot_table/chests/hell/{k}', {'type': 'minecraft:chest', 'pools': [
         {'rolls': {'type': 'minecraft:uniform', 'min': 2, 'max': 4}, 'bonus_rolls': 0.0, 'entries': own},
         {'rolls': {'type': 'minecraft:uniform', 'min': 2, 'max': 3}, 'bonus_rolls': 0.0, 'entries': [
             e('tensura:magic_ore_shard', 12, 2, 6), e('tensura:daemon_essence', 10, 1, 2), e('minecraft:netherite_scrap', 4), e('tensura:magic_tome', 6, fn=TOME)]},
-        {'rolls': 1, 'bonus_rolls': 0.0, 'entries': [{'type': 'minecraft:empty', 'weight': 2}, e('minecraft:map', 1, fn=MAP)]}]})
+        {'rolls': 1, 'bonus_rolls': 0.0, 'entries': [{'type': 'minecraft:empty', 'weight': 2}, e('minecraft:map', 1, fn=MAP)]}, *note(k)]})
 print('art ok')

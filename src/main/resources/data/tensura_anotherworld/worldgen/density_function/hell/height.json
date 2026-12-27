@@ -9,563 +9,396 @@
         "argument1": {
           "type": "minecraft:add",
           "argument1": {
-            "type": "minecraft:spline",
-            "spline": {
-              "coordinate": "tensura_anotherworld:hell/temperature",
-              "points": [
-                {
-                  "location": -0.68,
-                  "value": {
-                    "coordinate": "tensura_anotherworld:hell/humidity",
-                    "points": [
-                      {
-                        "location": -0.68,
-                        "value": 96.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": -0.32,
-                        "value": 84.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.32,
-                        "value": 84.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.68,
-                        "value": 64.0,
-                        "derivative": 0.0
-                      }
-                    ]
-                  },
-                  "derivative": 0.0
-                },
-                {
-                  "location": -0.32,
-                  "value": {
-                    "coordinate": "tensura_anotherworld:hell/humidity",
-                    "points": [
-                      {
-                        "location": -0.68,
-                        "value": 90.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": -0.32,
-                        "value": 74.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.32,
-                        "value": 74.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.68,
-                        "value": 42.0,
-                        "derivative": 0.0
-                      }
-                    ]
-                  },
-                  "derivative": 0.0
-                },
-                {
-                  "location": 0.32,
-                  "value": {
-                    "coordinate": "tensura_anotherworld:hell/humidity",
-                    "points": [
-                      {
-                        "location": -0.68,
-                        "value": 90.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": -0.32,
-                        "value": 74.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.32,
-                        "value": 74.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.68,
-                        "value": 42.0,
-                        "derivative": 0.0
-                      }
-                    ]
-                  },
-                  "derivative": 0.0
-                },
-                {
-                  "location": 0.68,
-                  "value": {
-                    "coordinate": "tensura_anotherworld:hell/humidity",
-                    "points": [
-                      {
-                        "location": -0.68,
-                        "value": 70.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": -0.32,
-                        "value": 82.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.32,
-                        "value": 82.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.68,
-                        "value": 76.0,
-                        "derivative": 0.0
-                      }
-                    ]
-                  },
-                  "derivative": 0.0
-                }
-              ]
-            }
-          },
-          "argument2": {
             "type": "minecraft:mul",
             "argument1": {
+              "type": "minecraft:add",
+              "argument1": 1.0,
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": -1.0,
+                "argument2": "tensura_anotherworld:hell/inside"
+              }
+            },
+            "argument2": {
               "type": "minecraft:spline",
               "spline": {
-                "coordinate": "tensura_anotherworld:hell/temperature",
+                "coordinate": "tensura_anotherworld:hell/wild_ridges",
                 "points": [
                   {
-                    "location": -0.68,
-                    "value": {
-                      "coordinate": "tensura_anotherworld:hell/humidity",
-                      "points": [
-                        {
-                          "location": -0.68,
-                          "value": 14.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": -0.32,
-                          "value": 11.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": 0.32,
-                          "value": 11.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": 0.68,
-                          "value": 8.0,
-                          "derivative": 0.0
-                        }
-                      ]
-                    },
+                    "location": 0.05,
+                    "value": 74.0,
                     "derivative": 0.0
                   },
                   {
-                    "location": -0.32,
-                    "value": {
-                      "coordinate": "tensura_anotherworld:hell/humidity",
-                      "points": [
-                        {
-                          "location": -0.68,
-                          "value": 24.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": -0.32,
-                          "value": 12.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": 0.32,
-                          "value": 12.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": 0.68,
-                          "value": 12.0,
-                          "derivative": 0.0
-                        }
-                      ]
-                    },
-                    "derivative": 0.0
-                  },
-                  {
-                    "location": 0.32,
-                    "value": {
-                      "coordinate": "tensura_anotherworld:hell/humidity",
-                      "points": [
-                        {
-                          "location": -0.68,
-                          "value": 24.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": -0.32,
-                          "value": 12.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": 0.32,
-                          "value": 12.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": 0.68,
-                          "value": 12.0,
-                          "derivative": 0.0
-                        }
-                      ]
-                    },
-                    "derivative": 0.0
-                  },
-                  {
-                    "location": 0.68,
-                    "value": {
-                      "coordinate": "tensura_anotherworld:hell/humidity",
-                      "points": [
-                        {
-                          "location": -0.68,
-                          "value": 9.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": -0.32,
-                          "value": 12.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": 0.32,
-                          "value": 12.0,
-                          "derivative": 0.0
-                        },
-                        {
-                          "location": 0.68,
-                          "value": 8.0,
-                          "derivative": 0.0
-                        }
-                      ]
-                    },
+                    "location": 0.45,
+                    "value": 84.0,
                     "derivative": 0.0
                   }
                 ]
               }
-            },
+            }
+          },
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": "tensura_anotherworld:hell/inside",
             "argument2": {
-              "type": "minecraft:noise",
-              "noise": "tensura_anotherworld:hell/hills",
-              "xz_scale": 1.0,
-              "y_scale": 0.0
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": "tensura_anotherworld:hell/realm",
+                "points": [
+                  {
+                    "location": 0.0,
+                    "value": 74.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 1.0,
+                    "value": 84.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 2.0,
+                    "value": 82.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 3.0,
+                    "value": 62.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 4.0,
+                    "value": 66.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 5.0,
+                    "value": 80.0,
+                    "derivative": 0.0
+                  }
+                ]
+              }
             }
           }
         },
         "argument2": {
           "type": "minecraft:mul",
           "argument1": {
-            "type": "minecraft:spline",
-            "spline": {
-              "coordinate": "tensura_anotherworld:hell/temperature",
-              "points": [
-                {
-                  "location": -0.68,
-                  "value": {
-                    "coordinate": "tensura_anotherworld:hell/humidity",
-                    "points": [
-                      {
-                        "location": -0.68,
-                        "value": 34.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": -0.32,
-                        "value": 0.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.32,
-                        "value": 0.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.68,
-                        "value": 0.0,
-                        "derivative": 0.0
-                      }
-                    ]
-                  },
-                  "derivative": 0.0
-                },
-                {
-                  "location": -0.32,
-                  "value": {
-                    "coordinate": "tensura_anotherworld:hell/humidity",
-                    "points": [
-                      {
-                        "location": -0.68,
-                        "value": 95.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": -0.32,
-                        "value": 10.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.32,
-                        "value": 10.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.68,
-                        "value": 20.0,
-                        "derivative": 0.0
-                      }
-                    ]
-                  },
-                  "derivative": 0.0
-                },
-                {
-                  "location": 0.32,
-                  "value": {
-                    "coordinate": "tensura_anotherworld:hell/humidity",
-                    "points": [
-                      {
-                        "location": -0.68,
-                        "value": 95.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": -0.32,
-                        "value": 10.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.32,
-                        "value": 10.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.68,
-                        "value": 20.0,
-                        "derivative": 0.0
-                      }
-                    ]
-                  },
-                  "derivative": 0.0
-                },
-                {
-                  "location": 0.68,
-                  "value": {
-                    "coordinate": "tensura_anotherworld:hell/humidity",
-                    "points": [
-                      {
-                        "location": -0.68,
-                        "value": 16.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": -0.32,
-                        "value": 46.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.32,
-                        "value": 46.0,
-                        "derivative": 0.0
-                      },
-                      {
-                        "location": 0.68,
-                        "value": 0.0,
-                        "derivative": 0.0
-                      }
-                    ]
-                  },
-                  "derivative": 0.0
-                }
-              ]
-            }
-          },
-          "argument2": {
-            "type": "minecraft:square",
-            "argument": {
-              "type": "minecraft:clamp",
-              "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": {
                 "type": "minecraft:add",
                 "argument1": 1.0,
                 "argument2": {
                   "type": "minecraft:mul",
-                  "argument1": -2.6,
-                  "argument2": {
-                    "type": "minecraft:abs",
-                    "argument": {
-                      "type": "minecraft:noise",
-                      "noise": "tensura_anotherworld:hell/crags",
-                      "xz_scale": 1.0,
-                      "y_scale": 0.0
-                    }
-                  }
+                  "argument1": -1.0,
+                  "argument2": "tensura_anotherworld:hell/inside"
                 }
               },
-              "min": 0.0,
-              "max": 1.0
+              "argument2": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": "tensura_anotherworld:hell/wild_ridges",
+                  "points": [
+                    {
+                      "location": 0.05,
+                      "value": 14.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 0.45,
+                      "value": 20.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              }
+            },
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": "tensura_anotherworld:hell/inside",
+              "argument2": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": "tensura_anotherworld:hell/realm",
+                  "points": [
+                    {
+                      "location": 0.0,
+                      "value": 9.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 1.0,
+                      "value": 9.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 2.0,
+                      "value": 10.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 3.0,
+                      "value": 12.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 4.0,
+                      "value": 9.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 5.0,
+                      "value": 7.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              }
             }
+          },
+          "argument2": {
+            "type": "minecraft:noise",
+            "noise": "tensura_anotherworld:hell/hills",
+            "xz_scale": 1.0,
+            "y_scale": 0.0
           }
         }
       },
       "argument2": {
         "type": "minecraft:mul",
         "argument1": {
-          "type": "minecraft:spline",
-          "spline": {
-            "coordinate": "tensura_anotherworld:hell/temperature",
-            "points": [
-              {
-                "location": -0.68,
-                "value": {
-                  "coordinate": "tensura_anotherworld:hell/humidity",
-                  "points": [
-                    {
-                      "location": -0.68,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": -0.32,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": 0.32,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": 0.68,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    }
-                  ]
-                },
-                "derivative": 0.0
-              },
-              {
-                "location": -0.32,
-                "value": {
-                  "coordinate": "tensura_anotherworld:hell/humidity",
-                  "points": [
-                    {
-                      "location": -0.68,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": -0.32,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": 0.32,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": 0.68,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    }
-                  ]
-                },
-                "derivative": 0.0
-              },
-              {
-                "location": 0.32,
-                "value": {
-                  "coordinate": "tensura_anotherworld:hell/humidity",
-                  "points": [
-                    {
-                      "location": -0.68,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": -0.32,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": 0.32,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": 0.68,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    }
-                  ]
-                },
-                "derivative": 0.0
-              },
-              {
-                "location": 0.68,
-                "value": {
-                  "coordinate": "tensura_anotherworld:hell/humidity",
-                  "points": [
-                    {
-                      "location": -0.68,
-                      "value": 9.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": -0.32,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": 0.32,
-                      "value": 0.0,
-                      "derivative": 0.0
-                    },
-                    {
-                      "location": 0.68,
-                      "value": 15.0,
-                      "derivative": 0.0
-                    }
-                  ]
-                },
-                "derivative": 0.0
-              }
-            ]
+          "type": "minecraft:add",
+          "argument1": 1.0,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -1.0,
+            "argument2": "tensura_anotherworld:hell/even"
           }
         },
         "argument2": {
-          "type": "minecraft:clamp",
-          "input": {
+          "type": "minecraft:add",
+          "argument1": {
             "type": "minecraft:add",
-            "argument1": 1.0,
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": {
+                    "type": "minecraft:add",
+                    "argument1": 1.0,
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": -1.0,
+                      "argument2": "tensura_anotherworld:hell/inside"
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": "tensura_anotherworld:hell/wild_ridges",
+                      "points": [
+                        {
+                          "location": 0.05,
+                          "value": 12.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 0.45,
+                          "value": 58.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": "tensura_anotherworld:hell/inside",
+                  "argument2": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": "tensura_anotherworld:hell/realm",
+                      "points": [
+                        {
+                          "location": 0.0,
+                          "value": 16.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 1.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 2.0,
+                          "value": 34.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 3.0,
+                          "value": 18.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 4.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 5.0,
+                          "value": 9.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "argument2": {
+                "type": "minecraft:square",
+                "argument": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:add",
+                    "argument1": 1.0,
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": -2.6,
+                      "argument2": {
+                        "type": "minecraft:abs",
+                        "argument": {
+                          "type": "minecraft:noise",
+                          "noise": "tensura_anotherworld:hell/crags",
+                          "xz_scale": 1.0,
+                          "y_scale": 0.0
+                        }
+                      }
+                    }
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                }
+              }
+            },
             "argument2": {
               "type": "minecraft:mul",
-              "argument1": -2.0,
-              "argument2": {
-                "type": "minecraft:abs",
-                "argument": {
-                  "type": "minecraft:noise",
-                  "noise": "tensura_anotherworld:hell/dunes",
-                  "xz_scale": 0.7,
-                  "y_scale": 0.0
+              "argument1": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": {
+                    "type": "minecraft:add",
+                    "argument1": 1.0,
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": -1.0,
+                      "argument2": "tensura_anotherworld:hell/inside"
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": "tensura_anotherworld:hell/wild_ridges",
+                      "points": [
+                        {
+                          "location": 0.05,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 0.45,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": "tensura_anotherworld:hell/inside",
+                  "argument2": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": "tensura_anotherworld:hell/realm",
+                      "points": [
+                        {
+                          "location": 0.0,
+                          "value": 9.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 1.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 2.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 3.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 4.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 5.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  }
                 }
+              },
+              "argument2": {
+                "type": "minecraft:clamp",
+                "input": {
+                  "type": "minecraft:add",
+                  "argument1": 1.0,
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": -2.0,
+                    "argument2": {
+                      "type": "minecraft:abs",
+                      "argument": {
+                        "type": "minecraft:noise",
+                        "noise": "tensura_anotherworld:hell/dunes",
+                        "xz_scale": 0.7,
+                        "y_scale": 0.0
+                      }
+                    }
+                  }
+                },
+                "min": 0.0,
+                "max": 1.0
               }
             }
           },
-          "min": 0.0,
-          "max": 1.0
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 34.0,
+              "argument2": "tensura_anotherworld:hell/inside"
+            },
+            "argument2": {
+              "type": "minecraft:noise",
+              "noise": "tensura_anotherworld:hell/isle_height",
+              "xz_scale": 2.6,
+              "y_scale": 0.0
+            }
+          }
         }
       }
     }

@@ -26,9 +26,9 @@
     },
     "particle": {
       "options": {
-        "type": "minecraft:white_ash"
+        "type": "minecraft:ash"
       },
-      "probability": 0.008
+      "probability": 0.012
     }
   },
   "carvers": {
@@ -52,7 +52,9 @@
     [],
     [],
     [],
-    []
+    [
+      "tensura_anotherworld:hell/veil"
+    ]
   ],
   "spawn_costs": {
     "tensura:hound_dog": {

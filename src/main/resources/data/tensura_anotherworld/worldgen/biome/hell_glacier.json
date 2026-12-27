@@ -1,16 +1,16 @@
 {
   "has_precipitation": false,
-  "temperature": 0.0,
-  "downfall": 0.2,
+  "temperature": 0.6,
+  "downfall": 0.9,
   "effects": {
-    "fog_color": 1458302,
-    "sky_color": 1458302,
-    "water_color": 3112900,
-    "water_fog_color": 664392,
+    "fog_color": 1781589,
+    "sky_color": 1781589,
+    "water_color": 2050706,
+    "water_fog_color": 662076,
     "ambient_sound": "minecraft:ambient.soul_sand_valley.loop",
     "additions_sound": {
-      "sound": "minecraft:block.powder_snow.step",
-      "tick_chance": 0.002
+      "sound": "minecraft:block.pointed_dripstone.drip_water",
+      "tick_chance": 0.008
     },
     "mood_sound": {
       "sound": "minecraft:ambient.cave",
@@ -19,16 +19,10 @@
       "offset": 2.5
     },
     "music": {
-      "sound": "minecraft:music.overworld.frozen_peaks",
+      "sound": "minecraft:music.overworld.lush_caves",
       "min_delay": 10000,
       "max_delay": 23000,
       "replace_current_music": false
-    },
-    "particle": {
-      "options": {
-        "type": "minecraft:snowflake"
-      },
-      "probability": 0.006
     }
   },
   "carvers": {
@@ -39,9 +33,11 @@
   },
   "features": [
     [],
-    [],
     [
-      "tensura_anotherworld:hell/ice_spires"
+      "tensura_anotherworld:hell/still_water"
+    ],
+    [
+      "tensura_anotherworld:hell/rain_spires"
     ],
     [],
     [],
@@ -52,7 +48,9 @@
     [],
     [],
     [],
-    []
+    [
+      "tensura_anotherworld:hell/veil"
+    ]
   ],
   "spawn_costs": {
     "tensura:hound_dog": {
@@ -67,9 +65,9 @@
       "charge": 7.5,
       "energy_budget": 6.375
     },
-    "minecraft:stray": {
-      "charge": 1.2,
-      "energy_budget": 1.02
+    "tensura:arch_daemon": {
+      "charge": 13.0,
+      "energy_budget": 11.05
     }
   },
   "spawners": {
@@ -89,21 +87,21 @@
       },
       {
         "type": "tensura:lesser_daemon",
-        "weight": 38,
+        "weight": 34,
         "minCount": 1,
         "maxCount": 1
       },
       {
         "type": "tensura:greater_daemon",
-        "weight": 6,
+        "weight": 40,
         "minCount": 1,
         "maxCount": 1
       },
       {
-        "type": "minecraft:stray",
-        "weight": 8,
+        "type": "tensura:arch_daemon",
+        "weight": 14,
         "minCount": 1,
-        "maxCount": 2
+        "maxCount": 1
       }
     ]
   }

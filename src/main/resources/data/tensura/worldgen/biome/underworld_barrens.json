@@ -53,7 +53,9 @@
     [],
     [],
     [],
-    []
+    [
+      "tensura_anotherworld:hell/veil"
+    ]
   ],
   "spawn_costs": {
     "tensura:hound_dog": {

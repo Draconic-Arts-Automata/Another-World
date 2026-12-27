@@ -15,7 +15,7 @@ import net.minecraft.world.level.block.state.properties.Half;
 import net.minecraft.world.level.block.state.properties.SlabType;
 import net.minecraft.world.phys.Vec3;
 
-/** The drawings of the seven places. y 0 is the ground's top block. */
+/** The drawings of the six seats and of the old battlefield's middle. y 0 is the ground's top block. */
 final class HellPlaces {
    /** How high the white palace hangs over the meadow. */
    private static final int LIFT = 58;
@@ -501,7 +501,7 @@ final class HellPlaces {
       s.mark(3, 1, 15, "servant");
    }
 
-   // --- Our own: a hollow spire of blue ice with a stair inside -------------------------------------------------------------
+   // --- Our own: a hollow spire of rainstone, with slits of blue glass, with a stair inside -------------------------------------------------------------
    private static void stillSpire(Sketch s, RandomSource random) {
       s.founded = 14;
       double phase = random.nextDouble() * 6.0;
@@ -513,8 +513,8 @@ final class HellPlaces {
                double d = Math.sqrt(x * x + z * z);
                double facet = r * (1.0 + 0.16 * Math.abs(Math.sin(a * 3.0 + phase)) - 0.06);
                if (d <= facet) {
-                  boolean vein = Math.sin(a * 6.0 + y * 0.35) > 0.55;
-                  s.set(x, y, z, of(vein ? Blocks.BLUE_ICE : Blocks.PACKED_ICE));
+                  boolean vein = Math.sin(a * 6.0 + y * 0.35) > 0.8;
+                  s.set(x, y, z, of(vein ? Blocks.BLUE_STAINED_GLASS : HellBlocks.RAINSTONE.get()));
                }
                if (y >= 1 && y <= 33 && d <= 5.4) {
                   s.set(x, y, z, Sketch.AIR);
@@ -522,34 +522,46 @@ final class HellPlaces {
             }
          }
       }
-      s.disc(0, 0, 0, 5.6, of(Blocks.POLISHED_DIORITE));
+      s.disc(0, 0, 0, 5.6, of(Blocks.POLISHED_DEEPSLATE));
       for (int y = 1; y < 24; y++) { // the stair: one step up for every eighth of a turn
          double a = y * Math.PI / 6.0;
          for (double r = 2.6; r <= 5.4; r += 0.5) {
             for (double w = 0.0; w <= Math.PI / 6.0; w += 0.08) {
-               s.set((int)Math.round(Math.cos(a + w) * r), y, (int)Math.round(Math.sin(a + w) * r), of(Blocks.BLUE_ICE));
+               s.set((int)Math.round(Math.cos(a + w) * r), y, (int)Math.round(Math.sin(a + w) * r), of(HellBlocks.RAINSTONE.get()));
             }
          }
       }
-      s.disc(0, 24, 0, 5.4, of(Blocks.POLISHED_DIORITE));
+      s.disc(0, 24, 0, 5.4, of(Blocks.POLISHED_DEEPSLATE));
       for (int y = 21; y <= 24; y++) { // the last quarter turn stays open
          double a = y * Math.PI / 6.0;
          for (double r = 2.6; r <= 5.4; r += 0.5) {
             for (double w = 0.0; w <= Math.PI / 6.0; w += 0.08) {
                int x = (int)Math.round(Math.cos(a + w) * r);
                int z = (int)Math.round(Math.sin(a + w) * r);
-               s.set(x, y, z, of(Blocks.BLUE_ICE));
+               s.set(x, y, z, of(HellBlocks.RAINSTONE.get()));
                for (int up = 1; up <= 3; up++) {
                   s.set(x, y + up, z, Sketch.AIR);
                }
             }
          }
       }
-      s.set(0, 1, 0, of(Blocks.SEA_LANTERN));
+      s.disc(0, 0, 0, 2.2, of(Blocks.WATER)); // a still pool, lit from below
+      s.disc(0, -1, 0, 2.2, of(HellBlocks.RAINSTONE.get()));
+      s.set(0, -1, 0, of(Blocks.SEA_LANTERN));
       s.set(0, 34, 0, of(Blocks.SEA_LANTERN));
       s.set(0, 24, 0, of(Blocks.SEA_LANTERN));
       s.box(-1, 1, 5, 1, 4, 14, Sketch.AIR); // the way in
-      s.box(-1, 0, 5, 1, 0, 14, of(Blocks.POLISHED_DIORITE));
+      s.box(-1, 0, 5, 1, 0, 14, of(Blocks.POLISHED_DEEPSLATE));
+      // Bleu's seat, against the wall away from the stair
+      s.set(-3, 25, 0, stairs(Blocks.POLISHED_DEEPSLATE_STAIRS, Direction.WEST));
+      for (int side = -1; side <= 1; side++) {
+         if (side != 0) {
+            s.set(-3, 25, side, of(Blocks.CHISELED_DEEPSLATE));
+         }
+         for (int up = 0; up < (side == 0 ? 5 : 3); up++) {
+            s.set(-4, 25 + up, side, of(side == 0 && up > 0 ? Blocks.LAPIS_BLOCK : HellBlocks.RAINSTONE.get()));
+         }
+      }
       chest(s, 0, 25, -3, Direction.SOUTH);
       for (int i = 0; i < 7; i++) { // smaller shards around the foot
          double a = Math.PI * 2.0 * i / 7.0 + 0.9;
@@ -557,11 +569,11 @@ final class HellPlaces {
             continue;
          }
          Vec3 foot = new Vec3(Math.cos(a) * 12.5, -3, Math.sin(a) * 12.5);
-         s.line(foot, foot.add(Math.cos(a) * 5.0, 9 + random.nextInt(12), Math.sin(a) * 5.0), 2.2, 0.3, of(Blocks.BLUE_ICE));
+         s.line(foot, foot.add(Math.cos(a) * 5.0, 9 + random.nextInt(12), Math.sin(a) * 5.0), 2.2, 0.3, of(HellBlocks.RAINSTONE.get()));
       }
       s.mark(1, 25, 1, "lord");
-      s.mark(-2, 1, 9, "guard");
-      s.mark(0, 1, 2, "guard");
+      s.mark(0, 1, 11, "guard");
+      s.mark(0, 1, 4, "guard");
    }
 
    // --- Our own: a giant rot cap, hollowed out -------------------------------------------------------------------------------
@@ -642,14 +654,13 @@ final class HellPlaces {
          }
          s.set(x, 4, z, of(Blocks.SHROOMLIGHT));
       }
-      throne(s, 0, 1, -2, Blocks.POLISHED_BLACKSTONE_STAIRS, Blocks.BLACK_CONCRETE, 4);
-      s.set(0, 1, 1, of(Blocks.DARK_OAK_FENCE));
-      s.set(0, 2, 1, of(Blocks.RED_CARPET));
-      s.set(2, 1, 1, of(Blocks.POLISHED_BLACKSTONE_SLAB));
-      s.set(2, 2, 1, of(Blocks.CANDLE_CAKE));
+      // nobody sits here: a blade as tall as a tower, broken and left standing where the battle ended
+      BlockState steel = of(Blocks.POLISHED_BASALT);
+      s.line(new Vec3(0.5, -3, -0.5), new Vec3(4.5, 17, -2.5), 1.6, 1.3, of(Blocks.POLISHED_DEEPSLATE));
+      s.line(new Vec3(-1.2, -3, -0.5), new Vec3(2.9, 14, -2.5), 0.7, 0.5, steel);
+      s.line(new Vec3(-8, 1, 5), new Vec3(-1, 1.5, 7), 1.2, 0.6, of(Blocks.POLISHED_DEEPSLATE)); // its tip
       chest(s, 0, 1, -4, Direction.NORTH);
-      s.mark(-5, 1, 4, "guard");
-      s.mark(5, 1, 4, "guard");
+      s.mark(-5, 1, 3, "servant");
       s.mark(0, 1, 6, "servant");
    }
 }

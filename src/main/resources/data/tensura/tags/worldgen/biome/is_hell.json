@@ -1,10 +1,10 @@
 {
   "values": [
-    "tensura_anotherworld:hell_glacier",
     "tensura_anotherworld:hell_blood_meadow",
     "tensura_anotherworld:hell_yellow_wastes",
-    "tensura_anotherworld:hell_green_rot",
     "tensura_anotherworld:hell_thorn_depths",
+    "tensura_anotherworld:hell_green_rot",
+    "tensura_anotherworld:hell_glacier",
     "tensura_anotherworld:hell_abyss"
   ]
 }

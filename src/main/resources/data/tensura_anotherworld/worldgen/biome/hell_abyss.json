@@ -50,7 +50,9 @@
     [],
     [],
     [],
-    []
+    [
+      "tensura_anotherworld:hell/veil"
+    ]
   ],
   "spawn_costs": {
     "tensura:lesser_daemon": {
@@ -60,6 +62,10 @@
     "tensura:greater_daemon": {
       "charge": 7.5,
       "energy_budget": 6.75
+    },
+    "tensura:arch_daemon": {
+      "charge": 13.0,
+      "energy_budget": 11.7
     }
   },
   "spawners": {
@@ -73,13 +79,19 @@
     "monster": [
       {
         "type": "tensura:lesser_daemon",
-        "weight": 27,
+        "weight": 34,
         "minCount": 1,
         "maxCount": 1
       },
       {
         "type": "tensura:greater_daemon",
-        "weight": 4,
+        "weight": 40,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "tensura:arch_daemon",
+        "weight": 14,
         "minCount": 1,
         "maxCount": 1
       }

@@ -26,7 +26,8 @@ import org.slf4j.LoggerFactory;
  */
 public final class OldHell {
    private static final Logger LOG = LoggerFactory.getLogger(OldHell.class);
-   private static final String DONE = "tensura_anotherworld_new_hell";
+   /** Named after the last change that moved the land. A world that comes from an earlier one is marked once more. */
+   private static final String DONE = "tensura_anotherworld_rare_domains";
 
    private OldHell() {
    }

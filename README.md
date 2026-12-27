@@ -10,7 +10,8 @@ Minecraft 1.21.1 (NeoForge). It is not made or endorsed by ManasMods, who make T
   and dragonoids, and new stages in Tensura's own lines. Six of them can be chosen at the start.
 - **Ultimate skills:** 55, each reached in its own way, learned, slotted and mastered like Tensura's skills.
 - **The Spirit World:** a dimension of seven elemental lands with villages, ruins, trials and floating isles.
-- **A rebuilt Hell:** nine domains under skies of their own, the Abyss below them and seven lords' places to explore.
+- **A rebuilt Hell:** a wide wilderness of ash and slate with the Abyss below. Six rare island domains lie in it under skies
+  of their own, each with a lord's seat and daemons in its lord's colours, of higher rank the closer you come.
 - **True Dragons:** four of them, with lairs to find and fights of their own.
 - **Nations:** Tensura's peoples found, join and run settlements, with rival nations, an adventurers' guild, contests and a labyrinth.
 - **Rebirth and forms:** climb six soul grades by being reborn; your body follows your race and its transformations.
@@ -35,10 +36,10 @@ with no village or labyrinth, no calls come.
 Optional: Just Enough Items and Jade show more about magicules and forms, and Tool Forge's honed modules count as refined.
 
 ## Building
-Java 21 is needed. Draconic Arts Core and Nations are not open source and not in a public Maven repository. Take their released
-jars, in the versions `gradle.properties` names, and put them into your local Maven repository (`mvn install:install-file`) under
-the names `build.gradle` asks for; Gradle finds them there. The other mods are
-downloaded from CurseForge and Modrinth, are only compiled against and are never part of the jar.
+Java 21 is needed. Draconic Arts Core and Nations are not open source and not in a public Maven repository. Take their released jars,
+in the versions `gradle.properties` names, and put them into your local Maven repository (`mvn install:install-file`) under the names
+`build.gradle` asks for; Gradle finds them there. The other mods are downloaded from CurseForge and Modrinth, are only compiled against
+and are never part of the jar.
 
 | | |
 |---|---|

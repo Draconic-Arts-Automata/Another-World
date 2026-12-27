@@ -2,11 +2,11 @@ package nz.co.draconicartsautomata.tensura_anotherworld.hell.gen;
 
 import io.github.manasmods.tensura.entity.monster.ArchDaemonEntity;
 import io.github.manasmods.tensura.registry.entity.MonsterEntityTypes;
-import java.lang.reflect.Method;
 import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import nz.co.draconicartsautomata.tensura_anotherworld.hell.Hell;
+import nz.co.draconicartsautomata.tensura_anotherworld.hell.world.HellDaemons;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.Registries;
@@ -32,11 +32,8 @@ import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import net.minecraft.world.level.levelgen.structure.StructurePiece;
 import net.minecraft.world.level.levelgen.structure.pieces.StructurePieceSerializationContext;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
 public class HellPiece extends StructurePiece {
-   private static final Logger LOG = LoggerFactory.getLogger(HellPiece.class);
    /** A building is drawn once and then used by every chunk it touches. */
    private static final Map<Long, Sketch> DRAWN = Collections.synchronizedMap(new LinkedHashMap<>(16, 0.75F, true) {
       @Override
@@ -139,7 +136,7 @@ public class HellPiece extends StructurePiece {
             for (int y = land + 1; y <= this.middle.getY() - step && level.getBlockState(pos.setY(y)).canBeReplaced(); y++) {
                level.setBlock(pos, top, Block.UPDATE_CLIENTS);
             }
-            int cut = this.middle.getY() + step;
+            int cut = Math.max(this.middle.getY() + step, rim(level, pos, land));
             if (land > cut && level.getBlockState(pos.setY(land + 1)).canBeReplaced()) {
                for (int y = land + 1; y > cut; y--) {
                   level.setBlock(pos.setY(y), Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS);
@@ -148,6 +145,18 @@ public class HellPiece extends StructurePiece {
             }
          }
       }
+   }
+
+   /** How high the ground has to stay here so that no water beside it runs out. */
+   private static int rim(WorldGenLevel level, BlockPos at, int land) {
+      for (int y = land; y > land - BANK * 2; y--) {
+         for (Direction side : Direction.Plane.HORIZONTAL) {
+            if (!level.getFluidState(new BlockPos(at.getX() + side.getStepX(), y, at.getZ() + side.getStepZ())).isEmpty()) {
+               return y;
+            }
+         }
+      }
+      return Integer.MIN_VALUE;
    }
 
    private static void foundation(WorldGenLevel level, BlockPos floor, BlockState state) {
@@ -169,7 +178,7 @@ public class HellPiece extends StructurePiece {
          case "lord" -> {
             ArchDaemonEntity lord = (ArchDaemonEntity)this.stand(level, at, MonsterEntityTypes.ARCH_DAEMON.get());
             if (lord != null) {
-               ofLine(lord, this.kind.line);
+               HellDaemons.dress(lord, this.kind.line);
                level.addFreshEntityWithPassengers(lord);
             }
          }
@@ -191,19 +200,5 @@ public class HellPiece extends StructurePiece {
          mob.setPersistenceRequired();
       }
       return mob;
-   }
-
-   /** Tensura rolls a daemon's line together with all its looks, so roll again until the line is the one that rules here. */
-   private static void ofLine(ArchDaemonEntity lord, int line) {
-      try {
-         Method roll = ArchDaemonEntity.class.getDeclaredMethod("applyRandomVariant");
-         roll.setAccessible(true);
-         for (int i = 0; i < 200 && lord.getVariant().getId() != line; i++) {
-            roll.invoke(lord);
-         }
-      } catch (ReflectiveOperationException e) {
-         LOG.warn("Tensura changed how it dresses arch daemons; only the line is set", e);
-      }
-      lord.setVariant(line);
    }
 }

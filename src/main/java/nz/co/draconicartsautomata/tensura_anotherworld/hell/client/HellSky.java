@@ -9,11 +9,16 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.Tesselator;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import nz.co.draconicartsautomata.tensura_anotherworld.hell.Hell;
+import java.util.HashMap;
+import java.util.Map;
 import net.minecraft.Util;
 import net.minecraft.client.Camera;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.DimensionSpecialEffects;
 import net.minecraft.client.renderer.GameRenderer;
+import net.minecraft.client.renderer.LightTexture;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Holder;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
@@ -33,7 +38,15 @@ public final class HellSky extends DimensionSpecialEffects {
    private static final float SECONDS = 2.5F;
    private final float[][] stars = stars();
    private final float[][] shards = shards();
+   private static final ResourceLocation HIDDEN = VeilView.DOMAIN;
+   private static final int AWAY = 84;
+   private static final int STEP = 12;
+   private static final long PAUSE = 150L;
    private HellLook now;
+   private HellLook goal;
+   private Vec3 fog;
+   private Vec3 fogGoal;
+   private long measured;
    private long last;
 
    public HellSky() {
@@ -42,7 +55,7 @@ public final class HellSky extends DimensionSpecialEffects {
 
    @Override
    public Vec3 getBrightnessDependentFogColor(Vec3 colour, float brightness) {
-      return colour;
+      return this.fog == null ? colour : this.fog;
    }
 
    @Override
@@ -50,13 +63,74 @@ public final class HellSky extends DimensionSpecialEffects {
       return false;
    }
 
+   /** Hell has no weather but the rain over Bleu's domain. */
+   @Override
+   public boolean renderSnowAndRain(ClientLevel level, int ticks, float partial, LightTexture light, double x, double y, double z) {
+      if (this.now != null && this.now.rain() > 0.02F) {
+         HellRain.draw(level, ticks, partial, light, x, y, z, this.now.rain());
+      }
+      return true;
+   }
+
+   @Override
+   public boolean tickRain(ClientLevel level, int ticks, Camera camera) {
+      if (this.now != null && this.now.rain() > 0.02F) {
+         HellRain.tick(level, ticks, camera, this.now.rain());
+      }
+      return true;
+   }
+
    private HellLook look(ClientLevel level, Vec3 at) {
-      HellLook goal = HellLook.of(level.getBiome(net.minecraft.core.BlockPos.containing(at)).unwrapKey().map(ResourceKey<Biome>::location).orElse(ID));
       long time = Util.getMillis();
+      if (this.goal == null || time - this.measured > PAUSE) {
+         this.measured = time;
+         this.measure(level, at);
+      }
       float passed = (time - this.last) / 1000.0F;
       this.last = time;
-      this.now = this.now == null || passed > 5.0F ? goal : this.now.towards(goal, 1.0F - (float)Math.exp(-passed / SECONDS * 2.0F));
+      boolean arrived = this.now == null || this.fog == null || passed > 5.0F;
+      float step = arrived ? 1.0F : 1.0F - (float)Math.exp(-passed / SECONDS * 2.0F);
+      this.now = arrived ? this.goal : this.now.towards(this.goal, step);
+      this.fog = arrived ? this.fogGoal : this.fog.lerp(this.fogGoal, step);
       return this.now;
+   }
+
+   /** Sky and fog are the mean of the land around, near land counting most, so they change over the same wide strip as the ground. */
+   private void measure(ClientLevel level, Vec3 at) {
+      Map<Holder<Biome>, Float> seen = new HashMap<>();
+      BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
+      boolean hidden = level.getBiome(BlockPos.containing(at)).is(HIDDEN);
+      float all = 0.0F;
+      for (int x = -AWAY; x <= AWAY; x += STEP) {
+         for (int z = -AWAY; z <= AWAY; z += STEP) {
+            pos.set(at.x + x, at.y, at.z + z);
+            float d = (x * x + z * z) / (float)(AWAY * AWAY);
+            if (d > 1.0F || !level.hasChunk(pos.getX() >> 4, pos.getZ() >> 4)) {
+               continue;
+            }
+            Holder<Biome> biome = level.getBiome(pos);
+            if (biome.is(HIDDEN) != hidden) {
+               continue; // the mountain over Blanc's domain gives nothing away, and nothing of the wilds is seen from under it
+            }
+            float weight = (1.0F - d) * (1.0F - d);
+            seen.merge(biome, weight, Float::sum);
+            all += weight;
+         }
+      }
+      if (all == 0.0F) {
+         seen.put(level.getBiome(BlockPos.containing(at)), 1.0F);
+      }
+      HellLook look = null;
+      float before = 0.0F;
+      for (Map.Entry<Holder<Biome>, Float> one : seen.entrySet()) {
+         float share = one.getValue();
+         HellLook its = HellLook.of(one.getKey().unwrapKey().map(ResourceKey<Biome>::location).orElse(ID));
+         before += share;
+         look = look == null ? its : look.towards(its, share / before);
+      }
+      this.goal = look;
+      // far land fades into the horizon behind it
+      this.fogGoal = new Vec3(look.horizon()[0] * 0.8, look.horizon()[1] * 0.8, look.horizon()[2] * 0.8);
    }
 
    @Override

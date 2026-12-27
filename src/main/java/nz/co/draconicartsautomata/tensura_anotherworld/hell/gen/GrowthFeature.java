@@ -29,6 +29,8 @@ import net.minecraft.world.phys.Vec3;
 /** The big shapes that stand in Hell's domains: fallen columns, crags, thorn towers, ribs, craters and rot caps. */
 public class GrowthFeature extends Feature<GrowthFeature.Growth> {
    private static final int REACH = 15;
+   /** Up to this height above its foot a growth keeps off the way to a seat. */
+   private static final int HEADROOM = 12;
 
    public enum Shape implements StringRepresentable {
       SPIRE, COLUMNS, RUBBLE, ROOTS, ARCH, RIBS, CRATER, CAP;
@@ -57,8 +59,8 @@ public class GrowthFeature extends Feature<GrowthFeature.Growth> {
       super(Growth.CODEC);
    }
 
-   /** One placement: where it may write and what it is made of. */
-   private record Site(WorldGenLevel level, BlockPos origin, Growth growth, RandomSource random, List<HellPiece> places) {
+   /** One placement: where it may write and what it is made of. Way is the map if a way to a seat runs near, or null. */
+   private record Site(WorldGenLevel level, BlockPos origin, Growth growth, RandomSource random, List<HellPiece> places, double size, HellMap way) {
       void put(int x, int y, int z, BlockState state, boolean overGround) {
          int dx = x - this.origin.getX();
          int dz = z - this.origin.getZ();
@@ -69,6 +71,9 @@ public class GrowthFeature extends Feature<GrowthFeature.Growth> {
             if (place.covers(x, z)) {
                return;
             }
+         }
+         if (this.way != null && y < this.origin.getY() + HEADROOM && this.way.onWay(x, z, 0.0)) {
+            return;
          }
          BlockPos pos = new BlockPos(x, y, z);
          BlockState here = this.level.getBlockState(pos);
@@ -106,11 +111,11 @@ public class GrowthFeature extends Feature<GrowthFeature.Growth> {
       }
 
       int height() {
-         return this.random.nextIntBetweenInclusive(this.growth.minHeight, this.growth.maxHeight);
+         return Math.max(2, (int)Math.round(this.size * this.random.nextIntBetweenInclusive(this.growth.minHeight, this.growth.maxHeight)));
       }
 
       int width() {
-         return this.random.nextIntBetweenInclusive(this.growth.minWidth, this.growth.maxWidth);
+         return Math.max(1, (int)Math.round(this.size * this.random.nextIntBetweenInclusive(this.growth.minWidth, this.growth.maxWidth)));
       }
 
       Vec3 middle() {
@@ -152,8 +157,27 @@ public class GrowthFeature extends Feature<GrowthFeature.Growth> {
 
    @Override
    public boolean place(FeaturePlaceContext<Growth> context) {
-      Site site = new Site(context.level(), context.origin(), context.config(), context.random(), placesAround(context.level(), context.origin()));
       Growth growth = context.config();
+      double size = 1.0;
+      HellMap map = HellMap.of(context.level().getLevel().getChunkSource().randomState());
+      int x = context.origin().getX();
+      int z = context.origin().getZ();
+      if (map.onWay(x, z, 4.0)) {
+         return false;
+      }
+      HellRealm realm = HellRealm.of(context.level().getBiome(context.origin()));
+      if (realm != null && !realm.wild()) {
+         // outwards from a domain's middle they grow smaller and further apart
+         double inside = map.inside(x, z);
+         // and the seat stands on open ground, to be seen from afar
+         double open = Mth.clamp((map.away(x, z) - 48.0) / 60.0, 0.0, 1.0);
+         if (context.random().nextDouble() > (0.05 + inside) * open) {
+            return false;
+         }
+         size = 0.3 + 0.7 * inside;
+      }
+      Site site = new Site(context.level(), context.origin(), growth, context.random(), placesAround(context.level(), context.origin()), size,
+         map.onWay(x, z, 2.0 * REACH) ? map : null);
       if (growth.shape != Shape.RUBBLE) {
          BlockPos below = context.origin().below();
          // nothing grows in the rifts or on the rims of the floating isles

@@ -1423,7 +1423,14 @@
   "biome.tensura_anotherworld.hell_yellow_wastes": "Yellow Wastes",
   "biome.tensura_anotherworld.hell_blood_meadow": "Blood Lotus Meadow",
   "biome.tensura_anotherworld.hell_thorn_depths": "Thorn Depths",
-  "biome.tensura_anotherworld.hell_glacier": "Still Glacier",
+  "biome.tensura_anotherworld.hell_glacier": "Still Rain",
   "biome.tensura_anotherworld.hell_green_rot": "Green Rot",
-  "biome.tensura_anotherworld.hell_abyss": "Abyss"
+  "biome.tensura_anotherworld.hell_abyss": "Abyss",
+  "block.tensura_anotherworld.rainstone": "Rainstone",
+  "block.tensura_anotherworld.rain_shingle": "Rain Shingle",
+  "block.tensura_anotherworld.veil": "Veil",
+  "item.tensura_anotherworld.blanc_note": "A Daemon's Note",
+  "item.tensura_anotherworld.blanc_note.0": "Blanc's domain is on no map.",
+  "item.tensura_anotherworld.blanc_note.1": "Look for a mountain with red lotuses at its foot.",
+  "item.tensura_anotherworld.blanc_note.2": "The mountain is not there. Walk on."
 }

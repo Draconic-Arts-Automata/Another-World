@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "nz.co.draconicartsautomata.tensura_anotherworld.hell.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlendingDataMixin"
+  ],
+  "client": [
+    "ClientApiMixin",
+    "LodRendererMixin"
+  ]
+}
